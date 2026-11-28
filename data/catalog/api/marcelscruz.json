@@ -7,7 +7,7 @@
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-11), set only when the item has no other metric. Used only for sorting."
   },
   "fetchedAt": "2026-11-28",
-  "count": 954,
+  "count": 960,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -6170,7 +6170,7 @@
       "kind": "open-data",
       "category": "api",
       "summary": "Search and read Edgepedia, a free and growing encyclopedia with citations. No key.",
-      "url": "https://www.edgechat.ai/edgepedia",
+      "url": "https://www.edgepedia.org/",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
@@ -6186,10 +6186,7 @@
         "cors": "yes",
         "listCategory": "Open Data"
       },
-      "fetchedAt": "2026-11-10",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-11-28"
     },
     {
       "id": "marcelscruz:edgrapi",
@@ -6356,6 +6353,29 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:emailverifier",
+      "name": "Emailverifier",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Email verification API for deliverability, disposable and temp-mail detection, role addresses and typo suggestions",
+      "url": "https://emailverifier.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-11-28"
     },
     {
       "id": "marcelscruz:endzoneapi",
@@ -11082,6 +11102,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:llmtr",
+      "name": "LLMTR",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI- and Anthropic-compatible LLM API gateway with one prepaid key for models from many vendors",
+      "url": "https://llmtr.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-11-28"
+    },
+    {
       "id": "marcelscruz:logbrew",
       "name": "LogBrew",
       "kind": "dev",
@@ -11692,6 +11735,30 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "marcelscruz:melega-space",
+      "name": "Melega Space",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Public beta reads for Web3 project discovery, with an endpoint catalogue and platform status",
+      "url": "https://www.melega.space/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-11-28"
     },
     {
       "id": "marcelscruz:memesio",
@@ -14471,30 +14538,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:peptidecompare",
-      "name": "PeptideCompare",
-      "kind": "life",
-      "category": "api",
-      "summary": "Prices US online clinics charge for prescribed peptides and NAD+, each with its source page and date",
-      "url": "https://peptidecompare.co/developers",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "health"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Health"
-      },
-      "fetchedAt": "2026-11-28"
-    },
-    {
       "id": "marcelscruz:perle-romanesti",
       "name": "Perle Românești",
       "kind": "entertainment",
@@ -14545,6 +14588,29 @@
       "metrics": {
         "siteRank": 50000
       }
+    },
+    {
+      "id": "marcelscruz:petrolcast",
+      "name": "PetrolCast",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Official fuel prices by country, with history, forecasts and their accuracy record",
+      "url": "https://petrolcast.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-11-28"
     },
     {
       "id": "marcelscruz:pic2svg",
@@ -19449,6 +19515,33 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:taro-s-tarot-card-data",
+      "name": "Taro's Tarot Card Data",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Tarot card API: all 78 cards with filters, one card by id or a random draw. Meanings, keywords, yes or no answers, astrology, public-domain images",
+      "url": "https://tarostarot.com/tarot-card-data",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "personality"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Personality"
+      },
+      "fetchedAt": "2026-11-28",
+      "metrics": {
+        "siteRank": 1000000
+      }
+    },
+    {
       "id": "marcelscruz:tcgapi",
       "name": "TCGApi",
       "kind": "entertainment",
@@ -19528,6 +19621,30 @@
       "category": "api",
       "summary": "Free, zero-signup disposable email REST API with automatic OTP & link extraction across .com, .org.uk & .edu.pl pools",
       "url": "https://temp-mail.agency",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-11-28"
+    },
+    {
+      "id": "marcelscruz:tempboxy",
+      "name": "Tempboxy",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Free disposable .com and .edu.pl temporary email API with automatic OTP code extraction, attachment access and custom TTLs",
+      "url": "https://tempboxy.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
@@ -20052,6 +20169,30 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-11-26"
+    },
+    {
+      "id": "marcelscruz:tokencalc-ai",
+      "name": "TokenCalc AI",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Public REST endpoints for LLM token pricing JSON (/api/price-index), live Claude/OpenAI latency probes (/api/status), and dynamic SVG/JSON cost badges",
+      "url": "https://tokencalcai.com/api-docs",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-none",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-11-28"
     },
     {
       "id": "marcelscruz:tolgee",

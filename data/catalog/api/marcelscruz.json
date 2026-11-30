@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-11), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-11-28",
-  "count": 960,
+  "fetchedAt": "2026-11-30",
+  "count": 971,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -3769,7 +3769,7 @@
       "name": "cloro",
       "kind": "dev",
       "category": "api",
-      "summary": "Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode and Gemini answers with their cited sources, by country",
+      "summary": "Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, by country",
       "url": "https://cloro.dev",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -3786,7 +3786,7 @@
         "cors": "yes",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "id": "marcelscruz:cnpj-aberto",
@@ -3953,33 +3953,6 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-11-10"
-    },
-    {
-      "id": "marcelscruz:coinstats",
-      "name": "CoinStats",
-      "kind": "finance",
-      "category": "api",
-      "summary": "Blockchain and DeFi across 120+ chains, market, historical data, portfolio tracking, news, sentiment, MCP, and agent skills",
-      "url": "https://coinstats.app/api-docs/",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "cryptocurrency"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Cryptocurrency"
-      },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 500000
-      }
     },
     {
       "id": "marcelscruz:coinxview",
@@ -8465,6 +8438,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:google-trends-explore",
+      "name": "Google Trends Explore",
+      "kind": "business",
+      "category": "api",
+      "summary": "Unofficial Google Trends data as JSON: interest over time, interest by region and related queries for up to 5 compared terms, any country",
+      "url": "https://rapidapi.com/librevlad/api/google-trends-explore",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:greynoise",
       "name": "GreyNoise",
       "kind": "auth-security",
@@ -9737,6 +9734,30 @@
       "fetchedAt": "2026-11-28"
     },
     {
+      "id": "marcelscruz:ipidb",
+      "name": "IPIDB",
+      "kind": "maps",
+      "category": "api",
+      "summary": "IP geolocation, ASN, blacklist and MAC vendor lookup",
+      "url": "https://ipidb.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "geocoding"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:ipkit",
       "name": "IPKit",
       "kind": "maps",
@@ -10424,6 +10445,29 @@
         "listCategory": "Transportation"
       },
       "fetchedAt": "2026-11-13"
+    },
+    {
+      "id": "marcelscruz:karoto",
+      "name": "Karoto",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Used car valuations, de-duplicated listings, import costs and market data for France and Germany",
+      "url": "https://karoto.fr/data",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "vehicle"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Vehicle"
+      },
+      "fetchedAt": "2026-11-30"
     },
     {
       "id": "marcelscruz:kashrock",
@@ -12095,6 +12139,30 @@
       "fetchedAt": "2026-11-23"
     },
     {
+      "id": "marcelscruz:moed",
+      "name": "Moed",
+      "kind": "business",
+      "category": "api",
+      "summary": "Shabbat candle lighting and Havdalah times, zmanim and Jewish holidays by city, as JSON and iCal",
+      "url": "https://moedcal.com/en/widget/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "calendar",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:moltnode",
       "name": "MoltNode",
       "kind": "finance",
@@ -13158,6 +13226,30 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "marcelscruz:oaio",
+      "name": "OAIO",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Live market sentiment scores (0-100) for stocks and cryptocurrencies",
+      "url": "https://oaio.io/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-11-30"
     },
     {
       "id": "marcelscruz:obscurify-ai",
@@ -14804,6 +14896,29 @@
       }
     },
     {
+      "id": "marcelscruz:pitchapi",
+      "name": "PitchAPI",
+      "kind": "life",
+      "category": "api",
+      "summary": "Football data: 77 leagues, shots with xG, lineups, momentum and per-half player stats",
+      "url": "https://pitchapi.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:pixelvault",
       "name": "PixelVault",
       "kind": "media",
@@ -14919,6 +15034,29 @@
       "fetchedAt": "2026-11-18"
     },
     {
+      "id": "marcelscruz:playscan",
+      "name": "PlayScan",
+      "kind": "media",
+      "category": "api",
+      "summary": "Convert photos, scans and PDFs of printed sheet music to MusicXML, MXL and MIDI (optical music recognition)",
+      "url": "https://developer.playscan.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "music"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Music"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:podcastindex",
       "name": "PodcastIndex",
       "kind": "media",
@@ -14990,6 +15128,33 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:pokeinvest",
+      "name": "PokeInvest",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Pokémon card prices from real sales by grade, PSA populations and a card scanner",
+      "url": "https://www.pokeinvest.io/data-api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "games-comics"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-11-30",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:poker-odds-equity-ev-calculator-advice",
@@ -17781,6 +17946,29 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "marcelscruz:shopify-products",
+      "name": "Shopify Products",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Product catalogue, variants, prices and stock for any Shopify storefront, up to 100 products a call",
+      "url": "https://rapidapi.com/luzivanlt/api/shopify-product-scraper3",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-11-30"
     },
     {
       "id": "marcelscruz:shortdramakit",
@@ -20713,6 +20901,29 @@
       "fetchedAt": "2026-11-23"
     },
     {
+      "id": "marcelscruz:tubepull",
+      "name": "TubePull",
+      "kind": "media",
+      "category": "api",
+      "summary": "Turn public video URLs from YouTube, TikTok, Instagram, X, Reddit and 9 more platforms into MP4 (up to 4K) or MP3 files on signed links",
+      "url": "https://tubepull.com/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "video"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Video"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:tweetapi",
       "name": "TweetAPI",
       "kind": "news-social",
@@ -21127,6 +21338,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:us-rn-labor-market",
+      "name": "US RN Labor Market",
+      "kind": "life",
+      "category": "api",
+      "summary": "US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1",
+      "url": "https://roundlyhq.com/data/api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-11-30"
+    },
+    {
       "id": "marcelscruz:usa-caller-lookup",
       "name": "USA Caller Lookup",
       "kind": "messaging",
@@ -21411,6 +21646,29 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:venunite",
+      "name": "VenuNite",
+      "kind": "life",
+      "category": "api",
+      "summary": "U.S. local events by city or radius, with source links and cursor pagination; limited free trial, paid ongoing access",
+      "url": "https://venunite.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "events"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Events"
+      },
+      "fetchedAt": "2026-11-30"
     },
     {
       "id": "marcelscruz:veriapi-pro",

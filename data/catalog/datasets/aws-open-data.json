@@ -4,11 +4,11 @@
     "name": "Registry of Open Data on AWS",
     "url": "https://registry.opendata.aws/",
     "license": "Registry entries from awslabs/open-data-registry (Apache-2.0 registry repository); each dataset keeps the license named by its provider.",
-    "total": 1503,
+    "total": 1508,
     "cut": "폐기(Deprecated) 0개 제외"
   },
-  "fetchedAt": "2026-11-24",
-  "count": 1496,
+  "fetchedAt": "2026-12-01",
+  "count": 1501,
   "items": [
     {
       "id": "aws-open-data:1000-genomes",
@@ -10765,6 +10765,74 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "aws-open-data:deafrica-sentinel-3-lst",
+      "name": "Digital Earth Africa Sentinel-3 SLSTR Land Surface Temperature",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "Digital Earth Africa (DE Africa) provides free and open access to Sentinel-3 SLSTR Level-2 Land Surface Temperature data over Africa. These products are generated through the European Space Agency (ESA) land processing branch of the Copernicus Sentinel-3 mission.",
+      "url": "https://registry.opendata.aws/deafrica-sentinel-3_lst/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "air-quality",
+        "aws",
+        "aws-pds",
+        "deafrica",
+        "earth-observation",
+        "geospatial",
+        "natural-resource",
+        "satellite-imagery",
+        "stac"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "DE Africa makes this data available under the Creative Commons Attribute 4.0 license https://creativecommons.org/licenses/by/4.0/.",
+        "managedBy": "Digital Earth Africa",
+        "updateFrequency": "New data are added regularly, usually within a few hours of them being available."
+      },
+      "use": {
+        "docs": "https://docs.digitalearthafrica.org/en/latest/data_specs/Sentinel-3_Land_Surface_Temperature_specs.html"
+      },
+      "fetchedAt": "2026-12-01"
+    },
+    {
+      "id": "aws-open-data:deafrica-sentinel-3-water",
+      "name": "Digital Earth Africa Sentinel-3 OLCI L2 Water",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "The Sentinel-3 OLCI Level-2 Water Full Resolution (OL_2_WFR) product delivers satellite-derived observations for monitoring the optical properties, biological characteristics, and quality of marine and inland waters.",
+      "url": "https://registry.opendata.aws/deafrica-sentinel-3_water/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "aws",
+        "aws-pds",
+        "cog",
+        "deafrica",
+        "earth-observation",
+        "geospatial",
+        "natural-resource",
+        "satellite-imagery",
+        "stac"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "DE Africa makes this data available under the Creative Commons Attribute 4.0 license https://creativecommons.org/licenses/by/4.0/.",
+        "managedBy": "Digital Earth Africa",
+        "updateFrequency": "New data are added regularly, usually within a few hours of them being available."
+      },
+      "use": {
+        "docs": "https://docs.digitalearthafrica.org/en/latest/data_specs/Sentinel-3_OLCI_L2_WATER_specs.html"
+      },
+      "fetchedAt": "2026-12-01"
+    },
+    {
       "id": "aws-open-data:deafrica-sentinel5p",
       "name": "Digital Earth Africa Sentinel-5P TROPOMI Level-2",
       "kind": "open-data",
@@ -12111,6 +12179,72 @@
         "docs": "https://dynamical.org/catalog/"
       },
       "fetchedAt": "2026-11-17"
+    },
+    {
+      "id": "aws-open-data:dynamical-noaa-rtma",
+      "name": "NOAA RTMA - dynamical.org Icechunk Zarr",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "The Real-Time Mesoscale Analysis (RTMA) is NOAA's analysis of near-surface weather conditions, combining observations with a model background. NOAA publishes hourly RTMA analyses about an hour after analysis time.",
+      "url": "https://registry.opendata.aws/dynamical-noaa-rtma/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "license": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "tags": [
+        "atmosphere",
+        "aws",
+        "aws-pds",
+        "climate",
+        "forecast",
+        "meteorological",
+        "weather",
+        "zarr"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "managedBy": "dynamical.org",
+        "updateFrequency": "NOAA RTMA analysis, virtual: 1 hour; NOAA RTMA-RU analysis, virtual: 15 minutes"
+      },
+      "use": {
+        "docs": "https://dynamical.org/catalog/"
+      },
+      "fetchedAt": "2026-12-01"
+    },
+    {
+      "id": "aws-open-data:dynamical-noaa-urma",
+      "name": "NOAA URMA - dynamical.org Icechunk Zarr",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "The Unrestricted Mesoscale Analysis (URMA) is NOAA's analysis of near-surface weather conditions incorporating observations that arrive too late for RTMA.",
+      "url": "https://registry.opendata.aws/dynamical-noaa-urma/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "license": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "tags": [
+        "atmosphere",
+        "aws",
+        "aws-pds",
+        "climate",
+        "forecast",
+        "meteorological",
+        "weather",
+        "zarr"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "managedBy": "dynamical.org",
+        "updateFrequency": "NOAA URMA analysis, virtual: 1 hour"
+      },
+      "use": {
+        "docs": "https://dynamical.org/catalog/"
+      },
+      "fetchedAt": "2026-12-01"
     },
     {
       "id": "aws-open-data:dynamical-tj-nwp",
@@ -41562,6 +41696,40 @@
         "docs": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021210384"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "aws-open-data:subspatial-cryoet",
+      "name": "Subspatial Cryo-Electron Tomography Open Data (EMPIAR-11830)",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "Subspatial hosts cloud-accessible cryo-electron tomography (cryo-ET) datasets on Amazon S3 for integrative structural cell biology and method development.",
+      "url": "https://registry.opendata.aws/subspatial-cryoet/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "aws",
+        "aws-pds",
+        "cell-biology",
+        "cryo-electron-tomography",
+        "electron-microscopy",
+        "electron-tomography",
+        "life-sciences",
+        "microscopy",
+        "structural-biology"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "CC0 1.0 Universal (Public Domain Dedication)",
+        "managedBy": "Subspatial",
+        "updateFrequency": "As new datasets and curated releases become available."
+      },
+      "use": {
+        "docs": "https://github.com/subspatial-org/open-data"
+      },
+      "fetchedAt": "2026-12-01"
     },
     {
       "id": "aws-open-data:sucho",

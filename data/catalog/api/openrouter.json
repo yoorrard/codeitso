@@ -4,11 +4,42 @@
     "name": "OpenRouter providers (AI inference companies)",
     "url": "https://openrouter.ai/docs/api-reference/providers/list-providers",
     "license": "Facts (provider names, links) from OpenRouter's public providers endpoint; one-line descriptions are each company's own homepage meta description",
-    "note": "OpenRouter lists 124 providers; kept the 33 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-11), set only when the item has no other metric. Used only for sorting."
+    "note": "OpenRouter lists 124 providers; kept the 35 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-11-27",
-  "count": 33,
+  "fetchedAt": "2026-12-01",
+  "count": 35,
   "items": [
+    {
+      "id": "openrouter:ai21",
+      "name": "AI21",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "AI21's Forward-Deployed Researchers post-train specialized models for your task, creating an AI edge your competitors can’t buy.",
+      "url": "https://www.ai21.com",
+      "source": {
+        "name": "OpenRouter providers",
+        "url": "https://openrouter.ai/api/v1/providers"
+      },
+      "tags": [
+        "ai",
+        "hq-il",
+        "inference",
+        "server-key",
+        "via-openrouter"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "headquarters": "IL",
+        "keyServerSide": true,
+        "privacyPolicy": "https://www.ai21.com/privacy-policy/",
+        "statusPage": "https://status.ai21.com/",
+        "summarySource": "official page meta description",
+        "terms": "https://www.ai21.com/terms-of-service/",
+        "viaOpenRouter": "https://openrouter.ai/provider/ai21"
+      },
+      "fetchedAt": "2026-12-01"
+    },
     {
       "id": "openrouter:aion-labs",
       "name": "AionLabs",
@@ -159,6 +190,39 @@
         "viaOpenRouter": "https://openrouter.ai/provider/cirrascale"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "openrouter:clarifai",
+      "name": "Clarifai",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "Clarifai: model provider listed by OpenRouter (headquarters: US; datacenters: US).",
+      "url": "https://www.clarifai.com",
+      "source": {
+        "name": "OpenRouter providers",
+        "url": "https://openrouter.ai/api/v1/providers"
+      },
+      "tags": [
+        "ai",
+        "hq-us",
+        "inference",
+        "server-key",
+        "via-openrouter"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "datacenters": [
+          "US"
+        ],
+        "headquarters": "US",
+        "keyServerSide": true,
+        "privacyPolicy": "https://www.clarifai.com/company/privacy-policy",
+        "summarySource": "OpenRouter data",
+        "terms": "https://www.clarifai.com/company/terms",
+        "viaOpenRouter": "https://openrouter.ai/provider/clarifai"
+      },
+      "fetchedAt": "2026-12-01"
     },
     {
       "id": "openrouter:darkbloom",

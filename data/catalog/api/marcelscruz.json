@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-01",
-  "count": 984,
+  "fetchedAt": "2026-12-02",
+  "count": 990,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -1020,30 +1020,6 @@
       }
     },
     {
-      "id": "marcelscruz:animica",
-      "name": "Animica",
-      "kind": "finance",
-      "category": "api",
-      "summary": "Post-quantum proof-of-work L1 blockchain explorer REST API and node JSON-RPC, with OpenAPI and OpenRPC documents",
-      "url": "https://explorer.animica.org",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "blockchain",
-        "cors"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Blockchain"
-      },
-      "fetchedAt": "2026-10-20"
-    },
-    {
       "id": "marcelscruz:anon-li",
       "name": "anon.li",
       "kind": "messaging",
@@ -1566,6 +1542,30 @@
         "listCategory": "Transportation"
       },
       "fetchedAt": "2026-11-25"
+    },
+    {
+      "id": "marcelscruz:arbifold",
+      "name": "Arbifold",
+      "kind": "life",
+      "category": "api",
+      "summary": "Australian sports and racing odds: head to head, lines, totals, player props, each bookmaker's own same game multi price, closing prices and results",
+      "url": "https://arbifold.com/api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:argentinadatos",
@@ -2641,6 +2641,29 @@
       "fetchedAt": "2026-10-24"
     },
     {
+      "id": "marcelscruz:blokbay",
+      "name": "Blokbay",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Non-custodial crypto payment API: USDT, USDC, BTC, ETH and SOL paid straight to the merchant's wallet, 1% per payment, signed webhooks",
+      "url": "https://blokbay.com/crypto-payment-gateway",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-02"
+    },
+    {
       "id": "marcelscruz:bluesky-bot-directory",
       "name": "Bluesky Bot Directory",
       "kind": "news-social",
@@ -3450,6 +3473,29 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "marcelscruz:cerulean",
+      "name": "Cerulean",
+      "kind": "business",
+      "category": "api",
+      "summary": "Search luxury job openings by role, brand and location",
+      "url": "https://ceruleanjobs.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:change-image-background-api",
@@ -5262,8 +5308,8 @@
       "fetchedAt": "2026-11-24"
     },
     {
-      "id": "marcelscruz:datasports",
-      "name": "DataSports",
+      "id": "marcelscruz:datasportsapi",
+      "name": "DataSportsAPI",
       "kind": "life",
       "category": "api",
       "summary": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
@@ -5283,7 +5329,7 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:datastream",
@@ -6136,6 +6182,29 @@
         "listCategory": "Anti-Malware"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:dynamic-document",
+      "name": "Dynamic Document",
+      "kind": "business",
+      "category": "api",
+      "summary": "Turn HTML, URLs, Markdown or templates plus JSON into PDFs and images; free tier, ZUGFeRD/XRechnung e-invoices on paid plans",
+      "url": "https://dynamicdocumentapi.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:e-commerce-apis",
@@ -7507,30 +7576,6 @@
       "fetchedAt": "2026-11-24"
     },
     {
-      "id": "marcelscruz:fluentedi",
-      "name": "FluentEDI",
-      "kind": "dev",
-      "category": "api",
-      "summary": "Deterministic tools for AI agents: X12 EDI, check digits, time, cron, JSON repair",
-      "url": "https://fluentedi.com",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "development"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Development"
-      },
-      "fetchedAt": "2026-10-20"
-    },
-    {
       "id": "marcelscruz:flyitalyadsb",
       "name": "FlyItalyADSB",
       "kind": "maps",
@@ -8387,6 +8432,30 @@
         "listCategory": "Blockchain"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:getfreecarcheck",
+      "name": "GetFreeCarCheck",
+      "kind": "maps",
+      "category": "api",
+      "summary": "UK car reliability, MOT history, mileage, recalls, ULEZ and car tax",
+      "url": "https://getfreecarcheck.co.uk/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "vehicle"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Vehicle"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:getgenai-packaging-compliance-review",
@@ -13651,30 +13720,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:oilpriceapi",
-      "name": "OilPriceAPI",
-      "kind": "finance",
-      "category": "api",
-      "summary": "Crude oil, natural gas, refined product and marine fuel prices, each with its source timestamp",
-      "url": "https://www.oilpriceapi.com",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "finance"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Finance"
-      },
-      "fetchedAt": "2026-10-20"
-    },
-    {
       "id": "marcelscruz:okdata",
       "name": "okdata",
       "kind": "news-social",
@@ -14320,6 +14365,30 @@
         "listCategory": "Science & Math"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:ourea",
+      "name": "Ourea",
+      "kind": "weather",
+      "category": "api",
+      "summary": "Probabilistic US weather and snow forecasts from blended ensembles; no key for named places",
+      "url": "https://oureawx.com/weather-api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "weather"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Weather"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:outcometick",
@@ -18347,6 +18416,29 @@
       "fetchedAt": "2026-11-23"
     },
     {
+      "id": "marcelscruz:signalkin",
+      "name": "Signalkin",
+      "kind": "business",
+      "category": "api",
+      "summary": "Open jobs and hiring companies from company career sites in Germany, Austria and Switzerland, filterable by technology and seniority",
+      "url": "https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-02"
+    },
+    {
       "id": "marcelscruz:signals",
       "name": "Signals",
       "kind": "news-social",
@@ -18393,6 +18485,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:simgate",
+      "name": "SimGate",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Send and receive SMS through your own Android phone and SIM: REST API, webhooks, bulk sending. Needs the SimGate app on the phone. Free plan: 250 SMS a month",
+      "url": "https://www.simgate.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-02"
+    },
+    {
       "id": "marcelscruz:simpleverifier",
       "name": "SimpleVerifier",
       "kind": "messaging",
@@ -18414,6 +18529,30 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-11-18"
+    },
+    {
+      "id": "marcelscruz:sirenic",
+      "name": "Sirenic",
+      "kind": "business",
+      "category": "api",
+      "summary": "French and European company data from official registers: search, filed accounts, officers, KYB files, sanctions screening, VAT and IBAN checks",
+      "url": "https://api.sirenic.eu/en",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:site-shot",
@@ -18589,7 +18728,7 @@
       "kind": "weather",
       "category": "api",
       "summary": "Calculators for home energy cost, lighting, air quality limits and GS1 barcode prefixes, in Swedish",
-      "url": "https://smartatest.se/api",
+      "url": "https://smartatest.se",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
@@ -18605,7 +18744,7 @@
         "cors": "yes",
         "listCategory": "Environment"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-02"
     },
     {
       "id": "marcelscruz:smarterdividends",

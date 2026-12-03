@@ -4,10 +4,10 @@
     "name": "OpenRouter providers (AI inference companies)",
     "url": "https://openrouter.ai/docs/api-reference/providers/list-providers",
     "license": "Facts (provider names, links) from OpenRouter's public providers endpoint; one-line descriptions are each company's own homepage meta description",
-    "note": "OpenRouter lists 124 providers; kept the 35 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
+    "note": "OpenRouter lists 126 providers; kept the 37 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-02",
-  "count": 35,
+  "fetchedAt": "2026-12-03",
+  "count": 37,
   "items": [
     {
       "id": "openrouter:ai21",
@@ -86,6 +86,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "inference",
         "server-key",
         "via-openrouter"
@@ -93,13 +94,14 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://akashml.com/privacy",
         "summarySource": "official page meta description",
         "terms": "https://akashml.com/terms",
         "viaOpenRouter": "https://openrouter.ai/provider/akashml"
       },
-      "fetchedAt": "2026-11-17"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:atlas-cloud",
@@ -162,6 +164,34 @@
         "viaOpenRouter": "https://openrouter.ai/provider/avian"
       },
       "fetchedAt": "2026-11-24"
+    },
+    {
+      "id": "openrouter:celeris",
+      "name": "Celeris",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "Celeris is an AI research lab building frontier language models with ultra-low latency for voice, agents, and real-time AI applications.",
+      "url": "https://celeris.ai",
+      "source": {
+        "name": "OpenRouter providers",
+        "url": "https://openrouter.ai/api/v1/providers"
+      },
+      "tags": [
+        "ai",
+        "inference",
+        "server-key",
+        "via-openrouter"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "keyServerSide": true,
+        "privacyPolicy": "https://celeris.ai/privacy",
+        "summarySource": "official page meta description",
+        "terms": "https://celeris.ai/terms",
+        "viaOpenRouter": "https://openrouter.ai/provider/celeris"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:cirrascale",
@@ -237,6 +267,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "inference",
         "server-key",
         "via-openrouter"
@@ -244,13 +275,14 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://www.darkbloom.dev/privacy.html",
         "summarySource": "official page meta description",
         "terms": "https://www.darkbloom.dev/terms.html",
         "viaOpenRouter": "https://openrouter.ai/provider/darkbloom"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:decart",
@@ -475,6 +507,40 @@
       "fetchedAt": "2026-11-03"
     },
     {
+      "id": "openrouter:langchain",
+      "name": "LangChain",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "LangChain enables every company to own their intelligence. Control, govern, and compound intelligence with an open agent engineering platform.",
+      "url": "https://www.langchain.com",
+      "source": {
+        "name": "OpenRouter providers",
+        "url": "https://openrouter.ai/api/v1/providers"
+      },
+      "tags": [
+        "ai",
+        "hq-us",
+        "inference",
+        "server-key",
+        "via-openrouter"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "headquarters": "US",
+        "keyServerSide": true,
+        "privacyPolicy": "https://www.langchain.com/privacy-policy",
+        "statusPage": "https://status.smith.langchain.com/",
+        "summarySource": "official page meta description",
+        "terms": "https://www.langchain.com/terms-of-service",
+        "viaOpenRouter": "https://openrouter.ai/provider/langchain"
+      },
+      "fetchedAt": "2026-12-03",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "openrouter:mancer",
       "name": "Mancer 2",
       "kind": "ai-inference",
@@ -635,7 +701,7 @@
       "name": "Parasail",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Parasail: model provider listed by OpenRouter (headquarters: US).",
+      "summary": "Parasail is the inference cloud for AI-native startups. Run any open model with production reliability, flexible scaling, and per-token pricing.",
       "url": "https://www.parasail.io",
       "source": {
         "name": "OpenRouter providers",
@@ -654,11 +720,11 @@
         "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://www.parasail.io/legal/privacy-policy",
-        "summarySource": "OpenRouter data",
+        "summarySource": "official page meta description",
         "terms": "https://parasail.io/legal/terms-of-service",
         "viaOpenRouter": "https://openrouter.ai/provider/parasail"
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:pareto-alpha",
@@ -840,6 +906,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "llm",
         "server-key",
         "via-openrouter"
@@ -847,6 +914,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://relace.ai/legal/privacy-policy",
         "statusPage": "https://status.relace.ai/",
@@ -854,7 +922,7 @@
         "terms": "https://relace.ai/legal/terms-of-use",
         "viaOpenRouter": "https://openrouter.ai/provider/relace"
       },
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:respan",
@@ -923,7 +991,7 @@
       "name": "Sail Research",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Sail is the most cost-efficient API for the best open-source models. Sail now has the best direct API pricing in the world for DeepSeek V4.1 Flash: 3.3x less for realtime, 6x less for async vs. other providers. Start with $5 in monthly free credits.",
+      "summary": "Efficient open-model inference, model customization, and massive TPM. Always priced per token, self-serve, and serverless. Always significantly cheaper than other providers like Fireworks, Baseten, Together, and Modal, with discounts up to 10x for Flex (the async service tier).",
       "url": "https://www.sailresearch.com",
       "source": {
         "name": "OpenRouter providers",
@@ -947,7 +1015,7 @@
         "terms": "https://www.sailresearch.com/terms",
         "viaOpenRouter": "https://openrouter.ai/provider/sail-research"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:scaledown",
@@ -962,6 +1030,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "inference",
         "server-key",
         "via-openrouter"
@@ -969,13 +1038,14 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://scaledown.ai/privacy",
         "summarySource": "official page meta description",
         "terms": "https://scaledown.ai/terms",
         "viaOpenRouter": "https://openrouter.ai/provider/scaledown"
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:sourceful",
@@ -990,6 +1060,7 @@
       },
       "tags": [
         "ai",
+        "hq-gb",
         "image",
         "server-key",
         "via-openrouter"
@@ -997,13 +1068,14 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "GB",
         "keyServerSide": true,
         "privacyPolicy": "https://www.sourceful.com/legal/privacy-policy",
         "summarySource": "official page meta description",
         "terms": "https://www.sourceful.com/legal/spring-terms-of-use",
         "viaOpenRouter": "https://openrouter.ai/provider/sourceful"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "openrouter:speechify",
@@ -1082,6 +1154,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "inference",
         "server-key",
         "via-openrouter"
@@ -1089,13 +1162,14 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://typesafe.ai/legal/privacy-policy",
         "summarySource": "official page meta description",
         "terms": "https://typesafe.ai/legal/terms",
         "viaOpenRouter": "https://openrouter.ai/provider/typesafe"
       },
-      "fetchedAt": "2026-11-10",
+      "fetchedAt": "2026-12-03",
       "metrics": {
         "siteRank": 500000
       }

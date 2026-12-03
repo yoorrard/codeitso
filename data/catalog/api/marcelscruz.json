@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-02",
-  "count": 990,
+  "fetchedAt": "2026-12-03",
+  "count": 1007,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -725,6 +725,30 @@
         "listCategory": "Text Analysis"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:ai-training-pay",
+      "name": "AI Training Pay",
+      "kind": "business",
+      "category": "api",
+      "summary": "Open AI training and data annotation jobs from 16 platforms, with hourly pay, plus a pay index by platform and field. CC BY 4.0",
+      "url": "https://www.aitrainingpay.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:ai-translate-text-api",
@@ -2783,6 +2807,29 @@
       "fetchedAt": "2026-11-27"
     },
     {
+      "id": "marcelscruz:bordfeed",
+      "name": "Bordfeed",
+      "kind": "business",
+      "category": "api",
+      "summary": "Job postings from employer career sites and ATS boards, via REST API, feeds and MCP",
+      "url": "https://bordfeed.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:bowmark",
       "name": "Bowmark",
       "kind": "dev",
@@ -2904,6 +2951,29 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-12-01"
+    },
+    {
+      "id": "marcelscruz:breach-house",
+      "name": "Breach House",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Search ransomware and breach posts from leak sites, with the source and discovery date of each post",
+      "url": "https://breach.house",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:breakreach",
@@ -5164,6 +5234,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:cve-day",
+      "name": "cve.day",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Public vulnerability records merged from the CVE List, NVD, GitHub Advisories, OSV, CISA KEV and EPSS, with semantic search",
+      "url": "https://cve.day",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:daily-dev",
       "name": "daily.dev",
       "kind": "news-social",
@@ -5849,6 +5943,29 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:diotp",
+      "name": "DiOTP",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Send and verify OTPs to Indian mobile numbers by SMS or WhatsApp in two REST calls, no DLT registration needed. 10 free test messages",
+      "url": "https://diotp.diorbit.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:discord-timestamp-generator",
@@ -6841,6 +6958,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:fair-appraisers",
+      "name": "FAIR Appraisers",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Read-only directory of 6,400+ U.S. art, antique and personal-property appraiser profiles, plus CC BY 4.0 fee benchmarks",
+      "url": "https://fairappraisers.org",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:fairvalid",
       "name": "FairValid",
       "kind": "messaging",
@@ -7387,6 +7527,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:finhot",
+      "name": "FinHot",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Near-real-time bilingual financial news and market intelligence, hot topics, curated items, reports and event timelines",
+      "url": "https://finhot.wangdada8208.xyz/en/agent",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:finsignals",
       "name": "FinSignals",
       "kind": "finance",
@@ -7763,6 +7927,29 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:foxapis",
+      "name": "FoxAPIs",
+      "kind": "business",
+      "category": "api",
+      "summary": "Company data from one key: Form D raises, layoff notices, executive changes, vendor risk. Free sample lists need no key",
+      "url": "https://foxapis.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:free-news-api",
@@ -8599,6 +8786,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:giky",
+      "name": "Giky",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Asynchronous image and video generation over REST, with a public model and pricing catalog and prepaid credits.",
+      "url": "https://gikyapi.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:gistda",
       "name": "GISTDA",
       "kind": "weather",
@@ -8972,6 +9182,29 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:have-i-been-ransomed",
+      "name": "Have I Been Ransomed?",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Check if an email, phone, username or domain appears in ransomware gang leaks, stealer logs or data breaches",
+      "url": "https://haveibeenransom.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:hermoso",
@@ -9613,6 +9846,29 @@
       }
     },
     {
+      "id": "marcelscruz:importly",
+      "name": "Importly",
+      "kind": "media",
+      "category": "api",
+      "summary": "Turn a video, podcast or audio link into downloadable files, transcripts and metadata",
+      "url": "https://www.importly.io",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "video"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Video"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:inboxsink",
       "name": "inboxsink",
       "kind": "messaging",
@@ -9775,6 +10031,29 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:intelliacore",
+      "name": "Intelliacore",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Fraud intelligence API for URLs, IBANs, 7-chain crypto wallets (OFAC + 5-chain RPC), lookalikes and RAM PDF forensics",
+      "url": "https://intelliacore.fr/en/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:internetdata",
@@ -9941,6 +10220,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:ipcheckhq",
+      "name": "IPCheckHQ",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Free IP and ASN lookups with approximate location, ISP and network type, plus the caller's own IP, as JSON or plain text",
+      "url": "https://ipcheckhq.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "geocoding"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:ipdatum",
@@ -12560,6 +12863,29 @@
         "listCategory": "Vehicle"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:movekit",
+      "name": "MoveKit",
+      "kind": "life",
+      "category": "api",
+      "summary": "588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps (12-exercise keyless sample)",
+      "url": "https://movekit.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:moviodds",
@@ -19465,6 +19791,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:squeezybridge",
+      "name": "SqueezyBridge",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Drop-in Lemon Squeezy /v1/licenses/{activate,validate,deactivate} compatibility API backed by Stripe webhooks, with a keyless curl demo sandbox",
+      "url": "https://tools.intellifin.org/squeezy-bridge",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-03"
+    },
+    {
       "id": "marcelscruz:stackscan",
       "name": "StackScan",
       "kind": "business",
@@ -19582,6 +19932,29 @@
         "listCategory": "Food & Drink"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:stavice-private-credit",
+      "name": "Stavice Private Credit",
+      "kind": "finance",
+      "category": "api",
+      "summary": "US BDC private credit cross-lender fair-value mark dispersion (560 same-date pairs), SEC debt maturity walls, and active SOX 404 material weaknesses; permanent free RapidAPI tier (50 req/mo)",
+      "url": "https://stavice.com/research/bdc-private-credit/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:stayingapi",
@@ -19794,6 +20167,30 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-11-05"
+    },
+    {
+      "id": "marcelscruz:strompreis-morgen-de",
+      "name": "strompreis-morgen.de",
+      "kind": "weather",
+      "category": "api",
+      "summary": "German (DE-LU) day-ahead electricity spot prices for today and tomorrow in 15-minute intervals, with the cheapest 1–4 hour windows",
+      "url": "https://strompreis-morgen.de/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "environment"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Environment"
+      },
+      "fetchedAt": "2026-12-03"
     },
     {
       "id": "marcelscruz:substack-api-wrapper",

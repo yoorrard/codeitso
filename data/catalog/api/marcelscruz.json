@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-03",
-  "count": 1007,
+  "fetchedAt": "2026-12-05",
+  "count": 1024,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -2617,6 +2617,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:blockchain-academics",
+      "name": "Blockchain Academics",
+      "kind": "finance",
+      "category": "api",
+      "summary": "API of an independent crypto news, research, data and education publication. A free key gives 2,000 calls a month",
+      "url": "https://blockchainacademics.com/crypto-api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:blockscout",
       "name": "Blockscout",
       "kind": "finance",
@@ -2830,6 +2853,29 @@
       "fetchedAt": "2026-12-03"
     },
     {
+      "id": "marcelscruz:bouncenot",
+      "name": "BounceNot",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Single and batch email verification with SMTP reachability, MX records, and disposable, role and catch-all flags",
+      "url": "https://bouncenot.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:bowmark",
       "name": "Bowmark",
       "kind": "dev",
@@ -2997,6 +3043,29 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:bricktrack",
+      "name": "BrickTrack",
+      "kind": "payments",
+      "category": "api",
+      "summary": "LEGO set search by name, theme or number, price history by set number and price-drop alerts",
+      "url": "https://www.bricktrack.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:browsersolver",
@@ -5406,7 +5475,7 @@
       "name": "DataSportsAPI",
       "kind": "life",
       "category": "api",
-      "summary": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
+      "summary": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial",
       "url": "https://datasportsapi.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -5423,7 +5492,7 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:datastream",
@@ -6910,6 +6979,52 @@
         "listCategory": "Video"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:ez-catalog",
+      "name": "EZ Catalog",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata",
+      "url": "https://huggian.com/ez-catalog/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
+      "id": "marcelscruz:ez-rails",
+      "name": "EZ Rails",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API",
+      "url": "https://huggian.com/ez-rails/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:face-api-js",
@@ -8807,6 +8922,29 @@
         "listCategory": "AI"
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "marcelscruz:gimmepage",
+      "name": "GimmePage",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Fetch public pages as HTML or Markdown with optional browser rendering and prepaid credits",
+      "url": "https://gimmepage.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:gistda",
@@ -11848,6 +11986,30 @@
         "listCategory": "Art & Design"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:long-events",
+      "name": "LONG Events",
+      "kind": "life",
+      "category": "api",
+      "summary": "Search events, schedules, artists and venues through REST or MCP. Free discovery, then pay per call over x402 or with an API key",
+      "url": "https://long.events",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "events"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Events"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:longevity-world-cup",
@@ -15095,6 +15257,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:pdfcraft",
+      "name": "PDFCraft",
+      "kind": "business",
+      "category": "api",
+      "summary": "Layout-aware OCR API to convert scanned PDFs into Markdown or EPUB and translate PDF/EPUB books across 22 languages",
+      "url": "https://pdfcraft.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:pdfgate",
       "name": "PDFGate",
       "kind": "business",
@@ -16173,6 +16358,30 @@
       "fetchedAt": "2026-11-17"
     },
     {
+      "id": "marcelscruz:productguru",
+      "name": "ProductGuru",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Consumer product-safety recall notices from 43 public registers, lookup by product barcode",
+      "url": "https://myproduct.guru/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:proofread-and-grammar-check-api",
       "name": "Proofread and Grammar Check API",
       "kind": "text",
@@ -16195,6 +16404,30 @@
         "listCategory": "Text Analysis"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:propheus-digital-atlas",
+      "name": "Propheus Digital Atlas",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes",
+      "url": "https://propheus.com/digital-atlas/api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:proweblook-email-checker",
@@ -16983,6 +17216,29 @@
         "listCategory": "Food & Drink"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:red5-pro-server-api",
+      "name": "Red5 Pro Server API",
+      "kind": "media",
+      "category": "api",
+      "summary": "Red5 Pro Server API provides REST endpoints for managing and monitoring Red5 Pro streaming servers",
+      "url": "https://red5.net",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "video"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Video"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:reefapi",
@@ -20672,6 +20928,29 @@
       }
     },
     {
+      "id": "marcelscruz:tempmailo",
+      "name": "TempMailo",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Create temporary receive-only email addresses and read the mail they get as JSON, for sign-up and end-to-end tests. Free tier, signed webhooks included",
+      "url": "https://tempmailo.co/api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:temporary-and-disposable-emails-api",
       "name": "Temporary and Disposable emails API",
       "kind": "messaging",
@@ -21129,6 +21408,30 @@
       }
     },
     {
+      "id": "marcelscruz:tivrin",
+      "name": "Tivrin",
+      "kind": "business",
+      "category": "api",
+      "summary": "Live global job search and employer-stated salary benchmarks via Streamable HTTP MCP",
+      "url": "https://tivrin.com/connector",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:todo-resuelto",
       "name": "Todo Resuelto",
       "kind": "open-data",
@@ -21529,6 +21832,29 @@
         "listCategory": "Transportation"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:traql",
+      "name": "traql",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Crypto AML risk scoring: screen addresses and transactions on Ethereum, BSC, TRON, TON and Bitcoin against sanctions, mixer and scam data",
+      "url": "https://traql.io",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:travel-risk",
@@ -22251,6 +22577,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:uuidgen",
+      "name": "uuidgen",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Generate, decode and validate UUIDs of all RFC 9562 versions (v1 to v8, Nil, Max), as plain text or JSON",
+      "url": "https://uuidgen.net/en/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "test-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Test Data"
+      },
+      "fetchedAt": "2026-12-05"
+    },
+    {
       "id": "marcelscruz:validalatam",
       "name": "ValidaLatam",
       "kind": "dev",
@@ -22845,6 +23195,29 @@
         "listCategory": "Data Validation"
       },
       "fetchedAt": "2026-11-03"
+    },
+    {
+      "id": "marcelscruz:waltrack",
+      "name": "Waltrack",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts",
+      "url": "https://www.waltrack.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:wandbox",
@@ -23876,6 +24249,29 @@
         "listCategory": "Cloud Storage & File Sharing"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:zaltrack",
+      "name": "ZalTrack",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Zalando product search and price history by article reference, with stock, coupons and price-drop alerts",
+      "url": "https://www.zaltrack.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-05"
     },
     {
       "id": "marcelscruz:zelda",

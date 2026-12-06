@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-06",
   "count": 225,
   "items": [
     {
@@ -55,7 +55,7 @@
         "url": "https://docs.adyen.com"
       },
       "metrics": {
-        "downloads": 424912
+        "downloads": 477766
       },
       "tags": [
         "auth-apikey",
@@ -196,7 +196,7 @@
         "url": "https://docs.aws.amazon.com/rekognition/"
       },
       "metrics": {
-        "downloads": 1362561
+        "downloads": 1526444
       },
       "tags": [
         "ai",
@@ -207,7 +207,7 @@
         "type": "api",
         "auth": "cloud IAM",
         "downloadsOf": "npm:@aws-sdk/client-rekognition",
-        "freeTierCheckedAt": "2026-12-03",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "As part of the AWS Free Tier, you can get started with Amazon Rekognition Image for free.",
         "keyServerSide": true,
         "pricingUrl": "https://aws.amazon.com/rekognition/pricing/",
@@ -270,7 +270,7 @@
         "url": "https://docs.aws.amazon.com/textract/"
       },
       "metrics": {
-        "downloads": 2190725
+        "downloads": 2462222
       },
       "tags": [
         "ai",
@@ -281,7 +281,7 @@
         "type": "api",
         "auth": "cloud IAM",
         "downloadsOf": "npm:@aws-sdk/client-textract",
-        "freeTierCheckedAt": "2026-11-23",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "As part of the AWS Free Tier, you can get started with Amazon Textract Core for free.",
         "keyServerSide": true,
         "pricingUrl": "https://aws.amazon.com/textract/pricing/",
@@ -384,9 +384,6 @@
         "name": "docs.apify.com",
         "url": "https://docs.apify.com/api/v2"
       },
-      "metrics": {
-        "downloads": 583191
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -395,9 +392,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:apify-client",
-        "freeTierCheckedAt": "2026-12-03",
-        "freeTierQuote": "$5 free usage, renews monthly Full Apify Store access.",
+        "freeTierCheckedAt": "2026-12-06",
+        "freeTierQuote": "Enjoy $500 worth of free usage to build your own Actors and AI agents along with other benefits for 6 months.",
         "keyServerSide": true,
         "pricingUrl": "https://apify.com/pricing",
         "sdk": "apify-client",
@@ -407,7 +403,10 @@
         "install": "npm install apify-client",
         "docs": "https://docs.apify.com/api/v2"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 100000
+      }
     },
     {
       "id": "official:assemblyai",
@@ -422,9 +421,6 @@
         "name": "assemblyai.com",
         "url": "https://www.assemblyai.com/docs"
       },
-      "metrics": {
-        "downloads": 754412
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -433,8 +429,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:assemblyai",
-        "freeTierCheckedAt": "2026-12-05",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "The free tier includes up to 185 hours of pre-recorded transcription and up to 333 hours of streaming transcription.",
         "keyServerSide": true,
         "pricingUrl": "https://www.assemblyai.com/pricing",
@@ -445,7 +440,10 @@
         "install": "npm install assemblyai",
         "docs": "https://www.assemblyai.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:audioshake",
@@ -489,9 +487,6 @@
         "name": "auth0.com",
         "url": "https://auth0.com/docs"
       },
-      "metrics": {
-        "downloads": 2986900
-      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -499,8 +494,7 @@
       "preview": {
         "type": "api",
         "auth": "OAuth / OIDC",
-        "downloadsOf": "npm:auth0",
-        "freeTierCheckedAt": "2026-12-03",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+ Start building for free.",
         "keyServerSide": true,
         "pricingUrl": "https://auth0.com/pricing",
@@ -511,14 +505,17 @@
         "install": "npm install auth0",
         "docs": "https://auth0.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:azure-ai-language",
       "name": "Azure AI Language",
       "kind": "ai-other",
       "category": "api",
-      "summary": "Explore Azure Language in Foundry Tools (formerly Azure AI Language) to apply AI-powered language models, conversational AI and multilingual NLP.",
+      "summary": "Check the current Azure health status.",
       "summaryKo": "글 요약·감정·개체 분석을 하는 Azure AI Language",
       "written": "codeshopper",
       "url": "https://azure.microsoft.com/products/ai-services/ai-language",
@@ -826,9 +823,6 @@
         "name": "developer.paypal.com",
         "url": "https://developer.paypal.com/braintree/docs"
       },
-      "metrics": {
-        "downloads": 230055
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -836,7 +830,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:braintree",
         "keyServerSide": true,
         "sdk": "braintree",
         "summarySource": "https://www.braintreepayments.com"
@@ -845,7 +838,10 @@
         "install": "npm install braintree",
         "docs": "https://developer.paypal.com/braintree/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000
+      }
     },
     {
       "id": "official:brave-search",
@@ -1028,7 +1024,7 @@
         "url": "https://docs.browserbase.com"
       },
       "metrics": {
-        "downloads": 2960286
+        "downloads": 3446238
       },
       "tags": [
         "ai",
@@ -1039,7 +1035,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@browserbasehq/sdk",
-        "freeTierCheckedAt": "2026-11-30",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Browserbase Pricing: Free, $20, $99, or Custom",
         "keyServerSide": true,
         "pricingUrl": "https://www.browserbase.com/pricing",
@@ -1232,7 +1228,7 @@
         "url": "https://clerk.com/docs"
       },
       "metrics": {
-        "downloads": 7412230
+        "downloads": 8270363
       },
       "tags": [
         "auth-apikey",
@@ -1242,7 +1238,7 @@
         "type": "api",
         "auth": "secret key",
         "downloadsOf": "npm:@clerk/backend",
-        "freeTierCheckedAt": "2026-11-28",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Pricing — Free Up to 50K Users",
         "keyServerSide": true,
         "pricingUrl": "https://clerk.com/pricing",
@@ -1459,9 +1455,6 @@
         "name": "docs.cohere.com",
         "url": "https://docs.cohere.com/docs/embeddings"
       },
-      "metrics": {
-        "downloads": 667222
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -1470,7 +1463,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:cohere-ai",
         "keyServerSide": true,
         "pricingUrl": "https://cohere.com/pricing",
         "sdk": "cohere-ai",
@@ -1480,7 +1472,10 @@
         "install": "npm install cohere-ai",
         "docs": "https://docs.cohere.com/docs/embeddings"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:contextual-ai",
@@ -1688,9 +1683,6 @@
         "name": "developers.deepl.com",
         "url": "https://developers.deepl.com/docs"
       },
-      "metrics": {
-        "downloads": 732206
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -1700,7 +1692,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:deepl-node",
         "keyServerSide": true,
         "pricingUrl": "https://www.deepl.com/pro-api",
         "sdk": "deepl-node",
@@ -1710,7 +1701,10 @@
         "install": "npm install deepl-node",
         "docs": "https://developers.deepl.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 5000
+      }
     },
     {
       "id": "official:descope",
@@ -1854,9 +1848,6 @@
         "name": "docs.exa.ai",
         "url": "https://docs.exa.ai"
       },
-      "metrics": {
-        "downloads": 1395303
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -1865,8 +1856,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:exa-js",
-        "freeTierCheckedAt": "2026-12-05",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Get up to $15,000 in free credits.",
         "keyServerSide": true,
         "pricingUrl": "https://exa.ai/pricing",
@@ -1877,7 +1867,10 @@
         "install": "npm install exa-js",
         "docs": "https://docs.exa.ai"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:face-plus-plus",
@@ -1989,9 +1982,6 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/auth"
       },
-      "metrics": {
-        "downloads": 15969698
-      },
       "tags": [
         "auth-cloud-iam",
         "firebase"
@@ -1999,7 +1989,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey (public) / service account",
-        "downloadsOf": "npm:firebase",
         "pricingUrl": "https://firebase.google.com/pricing",
         "sdk": "firebase",
         "summarySource": "https://firebase.google.com/docs/auth"
@@ -2008,7 +1997,10 @@
         "install": "npm install firebase",
         "docs": "https://firebase.google.com/docs/auth"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:firebase-cloud-messaging",
@@ -2023,9 +2015,6 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "metrics": {
-        "downloads": 15007079
-      },
       "tags": [
         "auth-oauth",
         "push",
@@ -2034,7 +2023,6 @@
       "preview": {
         "type": "api",
         "auth": "service account (OAuth)",
-        "downloadsOf": "npm:firebase-admin",
         "keyServerSide": true,
         "sdk": "firebase-admin",
         "summarySource": "https://firebase.google.com/docs/cloud-messaging"
@@ -2043,7 +2031,10 @@
         "install": "npm install firebase-admin",
         "docs": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:firecrawl",
@@ -2156,7 +2147,7 @@
         "url": "https://ai.google.dev/gemini-api/docs/embeddings"
       },
       "metrics": {
-        "downloads": 34158057
+        "downloads": 37789846
       },
       "tags": [
         "ai",
@@ -2190,7 +2181,7 @@
         "url": "https://ai.google.dev/gemini-api/docs/imagen"
       },
       "metrics": {
-        "downloads": 34158057
+        "downloads": 37789846
       },
       "tags": [
         "ai",
@@ -2224,7 +2215,7 @@
         "url": "https://ai.google.dev/gemini-api/docs/video"
       },
       "metrics": {
-        "downloads": 34158057
+        "downloads": 37789846
       },
       "tags": [
         "ai",
@@ -2460,7 +2451,7 @@
         "url": "https://cloud.google.com/document-ai/docs"
       },
       "metrics": {
-        "downloads": 625839
+        "downloads": 707749
       },
       "tags": [
         "ai",
@@ -2600,7 +2591,7 @@
         "url": "https://cloud.google.com/speech-to-text/docs"
       },
       "metrics": {
-        "downloads": 1195760
+        "downloads": 1373033
       },
       "tags": [
         "ai",
@@ -2611,7 +2602,7 @@
         "type": "api",
         "auth": "cloud IAM / apiKey",
         "downloadsOf": "npm:@google-cloud/speech",
-        "freeTierCheckedAt": "2026-12-02",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "$0.00 (Free) / 1 minute, per 1 month / account.",
         "keyServerSide": true,
         "pricingUrl": "https://cloud.google.com/speech-to-text/pricing",
@@ -3185,7 +3176,8 @@
       "name": "키움 REST API",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "키움증권 주식 시세·주문 REST API",
+      "summary": "대한민국 주식시장 점유율 1위, 키움증권에서 국내주식,해외주식, 금융상품 등 폭넓은 투자를 함께 하세요.",
+      "summaryKo": "키움증권 주식 시세·주문 REST API",
       "written": "codeshopper",
       "url": "https://openapi.kiwoom.com",
       "source": {
@@ -3201,7 +3193,8 @@
       "preview": {
         "type": "api",
         "auth": "app key / secret",
-        "keyServerSide": true
+        "keyServerSide": true,
+        "summarySource": "https://openapi.kiwoom.com"
       },
       "use": {
         "docs": "https://openapi.kiwoom.com"
@@ -3711,9 +3704,6 @@
         "name": "dev.mailjet.com",
         "url": "https://dev.mailjet.com"
       },
-      "metrics": {
-        "downloads": 254808
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3722,7 +3712,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
-        "downloadsOf": "npm:node-mailjet",
         "keyServerSide": true,
         "pricingUrl": "https://www.mailjet.com/pricing/",
         "sdk": "node-mailjet",
@@ -3732,7 +3721,10 @@
         "install": "npm install node-mailjet",
         "docs": "https://dev.mailjet.com"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:mapbox",
@@ -3748,7 +3740,7 @@
         "url": "https://docs.mapbox.com/api/overview/"
       },
       "metrics": {
-        "downloads": 429636
+        "downloads": 484305
       },
       "tags": [
         "auth-apikey",
@@ -3758,7 +3750,7 @@
         "type": "api",
         "auth": "access token",
         "downloadsOf": "npm:@mapbox/mapbox-sdk",
-        "freeTierCheckedAt": "2026-11-28",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Sign up and start building with meaningful free tiers for most products.",
         "keyServerSide": true,
         "pricingUrl": "https://www.mapbox.com/pricing",
@@ -3914,9 +3906,6 @@
         "name": "docs.mindee.com",
         "url": "https://docs.mindee.com"
       },
-      "metrics": {
-        "downloads": 57978
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -3926,7 +3915,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:mindee",
         "keyServerSide": true,
         "pricingUrl": "https://www.mindee.com/pricing",
         "sdk": "mindee",
@@ -4659,7 +4647,7 @@
         "url": "https://developer.paddle.com"
       },
       "metrics": {
-        "downloads": 280268
+        "downloads": 308992
       },
       "tags": [
         "auth-apikey",
@@ -4763,7 +4751,7 @@
         "url": "https://developer.paypal.com/api/rest/"
       },
       "metrics": {
-        "downloads": 147027
+        "downloads": 164032
       },
       "tags": [
         "auth-oauth",
@@ -4957,7 +4945,7 @@
         "url": "https://docs.polar.sh"
       },
       "metrics": {
-        "downloads": 670548
+        "downloads": 584036
       },
       "tags": [
         "auth-apikey",
@@ -5063,7 +5051,7 @@
         "url": "https://postmarkapp.com/developer"
       },
       "metrics": {
-        "downloads": 1598300
+        "downloads": 1782197
       },
       "tags": [
         "auth-apikey",
@@ -5074,7 +5062,7 @@
         "type": "api",
         "auth": "server token",
         "downloadsOf": "npm:postmark",
-        "freeTierCheckedAt": "2026-12-03",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Start Free Trial No Credit Card Required.",
         "keyServerSide": true,
         "pricingUrl": "https://postmarkapp.com/pricing",
@@ -5357,7 +5345,7 @@
         "url": "https://replicate.com/docs"
       },
       "metrics": {
-        "downloads": 618946
+        "downloads": 697885
       },
       "tags": [
         "ai",
@@ -5720,7 +5708,7 @@
         "url": "https://runware.ai/docs"
       },
       "metrics": {
-        "downloads": 4499
+        "downloads": 5086
       },
       "tags": [
         "ai",
@@ -5731,7 +5719,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@runware/sdk",
-        "freeTierCheckedAt": "2026-12-05",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "New users who sign up with a business email receive $2 in free credits to explore the platform and test various models.",
         "keyServerSide": true,
         "pricingUrl": "https://runware.ai/pricing",
@@ -5757,9 +5745,6 @@
         "name": "docs.dev.runwayml.com",
         "url": "https://docs.dev.runwayml.com"
       },
-      "metrics": {
-        "downloads": 137795
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5768,7 +5753,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@runwayml/sdk",
         "keyServerSide": true,
         "pricingUrl": "https://docs.dev.runwayml.com/guides/pricing/",
         "sdk": "@runwayml/sdk",
@@ -5778,7 +5762,10 @@
         "install": "npm install @runwayml/sdk",
         "docs": "https://docs.dev.runwayml.com"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:scrapingbee",
@@ -5861,7 +5848,7 @@
         "url": "https://www.twilio.com/docs/sendgrid"
       },
       "metrics": {
-        "downloads": 6512125
+        "downloads": 7195962
       },
       "tags": [
         "auth-apikey",
@@ -5895,6 +5882,9 @@
         "name": "serpapi.com",
         "url": "https://serpapi.com/search-api"
       },
+      "metrics": {
+        "downloads": 211139
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5903,6 +5893,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:serpapi",
         "keyServerSide": true,
         "pricingUrl": "https://serpapi.com/pricing",
         "sdk": "serpapi",
@@ -5912,10 +5903,7 @@
         "install": "npm install serpapi",
         "docs": "https://serpapi.com/search-api"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 100000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:serper",
@@ -6254,9 +6242,6 @@
         "name": "developer.squareup.com",
         "url": "https://developer.squareup.com/docs"
       },
-      "metrics": {
-        "downloads": 480723
-      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -6264,7 +6249,6 @@
       "preview": {
         "type": "api",
         "auth": "access token / OAuth",
-        "downloadsOf": "npm:square",
         "keyServerSide": true,
         "sdk": "square",
         "summarySource": "https://developer.squareup.com"
@@ -6273,7 +6257,10 @@
         "install": "npm install square",
         "docs": "https://developer.squareup.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:stability-ai",
@@ -6412,7 +6399,7 @@
         "url": "https://docs.stripe.com/api"
       },
       "metrics": {
-        "downloads": 31397171
+        "downloads": 35409706
       },
       "tags": [
         "auth-apikey",
@@ -6652,7 +6639,7 @@
         "url": "https://developers.telnyx.com"
       },
       "metrics": {
-        "downloads": 545333
+        "downloads": 615334
       },
       "tags": [
         "auth-apikey",
@@ -6844,9 +6831,6 @@
         "name": "docs.twelvelabs.io",
         "url": "https://docs.twelvelabs.io"
       },
-      "metrics": {
-        "downloads": 19383
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -6856,8 +6840,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:twelvelabs-js",
-        "freeTierCheckedAt": "2026-12-03",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "If you don’t choose a plan, your account will move to the new Free plan automatically.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twelvelabs.io/pricing",
@@ -6884,7 +6867,7 @@
         "url": "https://www.twilio.com/docs"
       },
       "metrics": {
-        "downloads": 8672435
+        "downloads": 10011691
       },
       "tags": [
         "auth-apikey",
@@ -6894,7 +6877,7 @@
         "type": "api",
         "auth": "account SID / auth token",
         "downloadsOf": "npm:twilio",
-        "freeTierCheckedAt": "2026-12-02",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "Sign up for a free trial—no credit card required.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twilio.com/en-us/pricing",
@@ -7178,7 +7161,7 @@
         "url": "https://docs.voyageai.com"
       },
       "metrics": {
-        "downloads": 294734
+        "downloads": 340294
       },
       "tags": [
         "ai",
@@ -7189,7 +7172,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:voyageai",
-        "freeTierCheckedAt": "2026-11-28",
+        "freeTierCheckedAt": "2026-12-06",
         "freeTierQuote": "The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, and voyage-code-4, or the first 50 million tokens for voyage-finance-2, and voyage-law-2are free for every account.",
         "keyServerSide": true,
         "pricingUrl": "https://docs.voyageai.com/docs/pricing",
@@ -7340,7 +7323,7 @@
         "url": "https://dev.writer.com"
       },
       "metrics": {
-        "downloads": 6165
+        "downloads": 8138
       },
       "tags": [
         "ai",

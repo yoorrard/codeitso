@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-05",
-  "count": 1024,
+  "fetchedAt": "2026-12-06",
+  "count": 1030,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -1088,6 +1088,29 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:apex-flow-web-scraper",
+      "name": "Apex Flow Web Scraper",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Firecrawl-compatible web scraping: pages to clean Markdown, site crawl and map, web search with page content, change tracking",
+      "url": "https://webscraper.apexflowlabs.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "marcelscruz:apexverify",
@@ -3469,6 +3492,29 @@
       "fetchedAt": "2026-11-12"
     },
     {
+      "id": "marcelscruz:cardapi",
+      "name": "CardAPI",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Credit card fees, reward rates, welcome offers and benefits for US and Canadian cards",
+      "url": "https://cardapi.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:carrier-ledger",
       "name": "Carrier Ledger",
       "kind": "maps",
@@ -3755,30 +3801,6 @@
       "metrics": {
         "siteRank": 1000000
       }
-    },
-    {
-      "id": "marcelscruz:checkleaked",
-      "name": "CheckLeaked",
-      "kind": "auth-security",
-      "category": "api",
-      "summary": "Data breach search by email, username, phone, domain, password or hash, with the source breach named",
-      "url": "https://checkleaked.cc/developers",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "security"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Security"
-      },
-      "fetchedAt": "2026-11-27"
     },
     {
       "id": "marcelscruz:checkthatphone",
@@ -7451,6 +7473,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:feedmcp",
+      "name": "FeedMCP",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Public social media, creator, ad library & trend data across 21 global and Chinese platforms",
+      "url": "https://feedmcp.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:femtos",
       "name": "Femtos",
       "kind": "finance",
@@ -10883,6 +10928,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:jobo",
+      "name": "Jobo",
+      "kind": "business",
+      "category": "api",
+      "summary": "Live jobs read from employer career sites across 200+ applicant tracking systems, with search, feeds, company data and hiring signals",
+      "url": "https://jobo.world",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:jobs-every-hour",
       "name": "Jobs Every Hour",
       "kind": "business",
@@ -12740,30 +12809,6 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
-    },
-    {
-      "id": "marcelscruz:meteosource",
-      "name": "Meteosource",
-      "kind": "weather",
-      "category": "api",
-      "summary": "Weather forecasts, official alerts, 20 years of history, air quality, and solar and wind production for any location",
-      "url": "https://www.meteosource.com/",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "weather"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Weather"
-      },
-      "fetchedAt": "2026-11-26"
     },
     {
       "id": "marcelscruz:minecraft-serverhub",
@@ -16358,30 +16403,6 @@
       "fetchedAt": "2026-11-17"
     },
     {
-      "id": "marcelscruz:productguru",
-      "name": "ProductGuru",
-      "kind": "open-data",
-      "category": "api",
-      "summary": "Consumer product-safety recall notices from 43 public registers, lookup by product barcode",
-      "url": "https://myproduct.guru/developers",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "open-data"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Open Data"
-      },
-      "fetchedAt": "2026-12-05"
-    },
-    {
       "id": "marcelscruz:proofread-and-grammar-check-api",
       "name": "Proofread and Grammar Check API",
       "kind": "text",
@@ -18352,6 +18373,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:selfping",
+      "name": "SelfPing",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Send an SMS to your own verified phone with one POST request and no recipient field",
+      "url": "https://www.selfping.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:send21",
       "name": "send21",
       "kind": "finance",
@@ -19949,6 +19993,30 @@
         "listCategory": "Sports & Fitness"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:sportsdatahq",
+      "name": "SportsDataHQ",
+      "kind": "life",
+      "category": "api",
+      "summary": "Stats, play-by-play and sportsbook odds for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket",
+      "url": "https://sportsdatahq.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "marcelscruz:sportsdataio",
@@ -21927,6 +21995,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:tronixrent",
+      "name": "TronixRent",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Read TRON Energy and Bandwidth package sizes and their total quoted prices in TRX",
+      "url": "https://tronix.rent/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "blockchain"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Blockchain"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:trueguard",
       "name": "Trueguard",
       "kind": "messaging",
@@ -22862,6 +22953,29 @@
       "fetchedAt": "2026-11-08"
     },
     {
+      "id": "marcelscruz:veribulk",
+      "name": "VeriBulk",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Verify single emails or bulk lists (CSV, TSV, TXT, XLSX) with mailbox, MX, disposable, role and catch-all checks, filtered CSV results and signed webhooks",
+      "url": "https://veribulk.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-06"
+    },
+    {
       "id": "marcelscruz:verified-supplement-data",
       "name": "Verified Supplement Data",
       "kind": "life",
@@ -23336,6 +23450,29 @@
         "listCategory": "Authentication & Authorization"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:watchlog",
+      "name": "Watchlog",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Luxury watch search with the lowest asking price per reference, price history and price-drop alerts",
+      "url": "https://www.watchlog.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-06"
     },
     {
       "id": "marcelscruz:watson-natural-language-understanding",

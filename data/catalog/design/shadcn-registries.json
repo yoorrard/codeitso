@@ -4,10 +4,10 @@
     "name": "shadcn/ui registry directory",
     "url": "https://ui.shadcn.com/docs/directory",
     "license": "Directory data from ui.shadcn.com/r/registries.json (shadcn/ui, MIT). Each registry's components keep their own license — check the registry site.",
-    "note": "642 registries listed; 60 marked unavailable by the directory's health check were skipped. Individual components of community registries (173236 in total) are not listed one by one: the directory gives no per-component popularity, so each registry is one item with preview.itemCount. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
+    "note": "642 registries listed; 62 marked unavailable by the directory's health check were skipped. Individual components of community registries (172733 in total) are not listed one by one: the directory gives no per-component popularity, so each registry is one item with preview.itemCount. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-05",
-  "count": 582,
+  "fetchedAt": "2026-12-06",
+  "count": 580,
   "items": [
     {
       "id": "shadcn-registry:000h-cojeev",
@@ -1102,6 +1102,41 @@
       }
     },
     {
+      "id": "shadcn-registry:approvals-ui",
+      "name": "@approvals-ui",
+      "kind": "ui-registries",
+      "category": "design",
+      "summary": "Approval workflow components for React Flow: quorum gates, amount thresholds, a policy lint (segregation of duties, single approver on high value), and plain-language editing behind a human review gate.",
+      "url": "https://approvals-ui.vercel.app",
+      "source": {
+        "name": "shadcn/ui registry directory",
+        "url": "https://ui.shadcn.com/docs/directory"
+      },
+      "tags": [
+        "degraded",
+        "react",
+        "registry",
+        "shadcn"
+      ],
+      "preview": {
+        "type": "site",
+        "url": "https://approvals-ui.vercel.app",
+        "registryUrl": "https://approvals-ui.vercel.app/r/{name}.json",
+        "itemCount": 6,
+        "healthScore": 36.756,
+        "rankingScore": 35.665,
+        "health": "degraded"
+      },
+      "use": {
+        "install": "npx shadcn@latest add @approvals-ui/<component>",
+        "docs": "https://ui.shadcn.com/docs/directory"
+      },
+      "fetchedAt": "2026-12-06",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "shadcn-registry:ark-cn",
       "name": "@ark-cn",
       "kind": "ui-registries",
@@ -1676,41 +1711,6 @@
         "docs": "https://ui.shadcn.com/docs/directory"
       },
       "fetchedAt": "2026-10-27",
-      "metrics": {
-        "siteRank": 500000
-      }
-    },
-    {
-      "id": "shadcn-registry:balick",
-      "name": "@balick",
-      "kind": "ui-registries",
-      "category": "design",
-      "summary": "Blocks for shadcn/ui designed to fit together: compose a page, then install it with one command.",
-      "url": "https://ui.balick.me",
-      "source": {
-        "name": "shadcn/ui registry directory",
-        "url": "https://ui.shadcn.com/docs/directory"
-      },
-      "tags": [
-        "degraded",
-        "react",
-        "registry",
-        "shadcn"
-      ],
-      "preview": {
-        "type": "site",
-        "url": "https://ui.balick.me",
-        "registryUrl": "https://ui.balick.me/r/{name}.json",
-        "itemCount": 137,
-        "healthScore": 86.935,
-        "rankingScore": 85.4,
-        "health": "degraded"
-      },
-      "use": {
-        "install": "npx shadcn@latest add @balick/<component>",
-        "docs": "https://ui.shadcn.com/docs/directory"
-      },
-      "fetchedAt": "2026-12-01",
       "metrics": {
         "siteRank": 500000
       }
@@ -5004,16 +5004,16 @@
         "type": "site",
         "url": "https://bydot.co",
         "registryUrl": "https://bydot.co/r/{name}.json",
-        "itemCount": 20,
-        "healthScore": 92.209,
-        "rankingScore": 83.562,
+        "itemCount": 24,
+        "healthScore": 88.43,
+        "rankingScore": 81.1,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @dot/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-26",
+      "fetchedAt": "2026-12-06",
       "metrics": {
         "siteRank": 500000
       }
@@ -6427,6 +6427,7 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
+        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -6436,15 +6437,15 @@
         "url": "https://fluent2-react-kit.graund.io",
         "registryUrl": "https://fluent2-react-kit.graund.io/r/{name}.json",
         "itemCount": 37,
-        "healthScore": 98.566,
-        "rankingScore": 90.556,
-        "health": "healthy"
+        "healthScore": 94.298,
+        "rankingScore": 87.141,
+        "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @fluent2-react-kit/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-12-06",
       "metrics": {
         "siteRank": 500000
       }
@@ -6581,41 +6582,6 @@
         "docs": "https://ui.shadcn.com/docs/directory"
       },
       "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 500000
-      }
-    },
-    {
-      "id": "shadcn-registry:formetry",
-      "name": "@formetry",
-      "kind": "ui-registries",
-      "category": "design",
-      "summary": "React components and blocks for Tailwind CSS: forms, overlays, motion, animated text and backgrounds. Install with the shadcn CLI.",
-      "url": "https://formetry.dev",
-      "source": {
-        "name": "shadcn/ui registry directory",
-        "url": "https://ui.shadcn.com/docs/directory"
-      },
-      "tags": [
-        "degraded",
-        "react",
-        "registry",
-        "shadcn"
-      ],
-      "preview": {
-        "type": "site",
-        "url": "https://formetry.dev",
-        "registryUrl": "https://formetry.dev/r/{name}.json",
-        "itemCount": 134,
-        "healthScore": 91.977,
-        "rankingScore": 89.363,
-        "health": "degraded"
-      },
-      "use": {
-        "install": "npx shadcn@latest add @formetry/<component>",
-        "docs": "https://ui.shadcn.com/docs/directory"
-      },
-      "fetchedAt": "2026-11-28",
       "metrics": {
         "siteRank": 500000
       }
@@ -11104,15 +11070,15 @@
         "url": "https://navui.dev",
         "registryUrl": "https://navui.dev/r/{name}.json",
         "itemCount": 66,
-        "healthScore": 64.437,
-        "rankingScore": 65.077,
+        "healthScore": 72.408,
+        "rankingScore": 71.454,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @navui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-03",
+      "fetchedAt": "2026-12-06",
       "metrics": {
         "siteRank": 500000
       }
@@ -12253,6 +12219,7 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
+        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -12261,16 +12228,16 @@
         "type": "site",
         "url": "https://ui.pacekit.dev",
         "registryUrl": "https://ui.pacekit.dev/r/{name}.json",
-        "itemCount": 307,
-        "healthScore": 89.968,
-        "rankingScore": 90.409,
-        "health": "healthy"
+        "itemCount": 304,
+        "healthScore": 90.864,
+        "rankingScore": 91.095,
+        "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @pacekit/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-01",
+      "fetchedAt": "2026-12-06",
       "metrics": {
         "siteRank": 500000
       }
@@ -16147,16 +16114,16 @@
         "type": "site",
         "url": "https://spotcheckui.com",
         "registryUrl": "https://spotcheckui.com/r/{name}.json",
-        "itemCount": 69,
-        "healthScore": 95.16,
-        "rankingScore": 89.796,
+        "itemCount": 88,
+        "healthScore": 98.408,
+        "rankingScore": 93.167,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @spotcheck/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-12",
+      "fetchedAt": "2026-12-06",
       "metrics": {
         "siteRank": 500000
       }
@@ -18745,41 +18712,6 @@
         "docs": "https://ui.shadcn.com/docs/directory"
       },
       "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 500000
-      }
-    },
-    {
-      "id": "shadcn-registry:venusui",
-      "name": "@venusui",
-      "kind": "ui-registries",
-      "category": "design",
-      "summary": "React components, blocks and page templates for shadcn/ui and Tailwind CSS v4, free under the MIT license.",
-      "url": "https://venusui.com",
-      "source": {
-        "name": "shadcn/ui registry directory",
-        "url": "https://ui.shadcn.com/docs/directory"
-      },
-      "tags": [
-        "degraded",
-        "react",
-        "registry",
-        "shadcn"
-      ],
-      "preview": {
-        "type": "site",
-        "url": "https://venusui.com",
-        "registryUrl": "https://venusui.com/r/{name}.json",
-        "itemCount": 304,
-        "healthScore": 94.98,
-        "rankingScore": 94.387,
-        "health": "degraded"
-      },
-      "use": {
-        "install": "npx shadcn@latest add @venusui/<component>",
-        "docs": "https://ui.shadcn.com/docs/directory"
-      },
-      "fetchedAt": "2026-12-05",
       "metrics": {
         "siteRank": 500000
       }

@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-06",
+  "fetchedAt": "2026-12-07",
   "count": 225,
   "items": [
     {
@@ -515,7 +515,7 @@
       "name": "Azure AI Language",
       "kind": "ai-other",
       "category": "api",
-      "summary": "Check the current Azure health status.",
+      "summary": "Explore Azure Language in Foundry Tools (formerly Azure AI Language) to apply AI-powered language models, conversational AI and multilingual NLP.",
       "summaryKo": "글 요약·감정·개체 분석을 하는 Azure AI Language",
       "written": "codeshopper",
       "url": "https://azure.microsoft.com/products/ai-services/ai-language",
@@ -687,10 +687,9 @@
       "name": "Baichuan API",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "百川大模型系列API，支持搜索增强+企业知识库，实现互联网实时信息+企业完整知识的融合，并能最多支持192k上下文窗口，解决大部分定制化场景。",
-      "summaryKo": "Baichuan 모델 API (중국)",
+      "summary": "Baichuan 모델 API (중국)",
       "written": "codeshopper",
-      "url": "https://platform.baichuan-ai.com",
+      "url": "https://platform.baichuan-ai.com/docs/api",
       "source": {
         "name": "platform.baichuan-ai.com",
         "url": "https://platform.baichuan-ai.com/docs/api"
@@ -704,8 +703,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "keyServerSide": true,
-        "summarySource": "https://platform.baichuan-ai.com"
+        "keyServerSide": true
       },
       "use": {
         "docs": "https://platform.baichuan-ai.com/docs/api"
@@ -815,7 +813,7 @@
       "name": "Braintree",
       "kind": "payments",
       "category": "api",
-      "summary": "Explore PayPal Braintree and how our end-to-end payment platform can help drive growth. Learn more about PayPal Braintree on the PayPal website.",
+      "summary": "Our mission is to empower developers with the tools, resources, and simple-to-use SDKs and APIs to build on one platform, so they can serve merchants from around the world.",
       "summaryKo": "PayPal의 카드 결제 API (Braintree)",
       "written": "codeshopper",
       "url": "https://www.braintreepayments.com",
@@ -832,7 +830,7 @@
         "auth": "apiKey",
         "keyServerSide": true,
         "sdk": "braintree",
-        "summarySource": "https://www.braintreepayments.com"
+        "summarySource": "https://developer.paypal.com/braintree/docs"
       },
       "use": {
         "install": "npm install braintree",
@@ -1455,6 +1453,9 @@
         "name": "docs.cohere.com",
         "url": "https://docs.cohere.com/docs/embeddings"
       },
+      "metrics": {
+        "downloads": 729743
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -1463,6 +1464,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:cohere-ai",
         "keyServerSide": true,
         "pricingUrl": "https://cohere.com/pricing",
         "sdk": "cohere-ai",
@@ -1472,10 +1474,7 @@
         "install": "npm install cohere-ai",
         "docs": "https://docs.cohere.com/docs/embeddings"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:contextual-ai",
@@ -2050,7 +2049,7 @@
         "url": "https://docs.firecrawl.dev"
       },
       "metrics": {
-        "downloads": 1320662
+        "downloads": 1464446
       },
       "tags": [
         "ai",
@@ -2061,7 +2060,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@mendable/firecrawl-js",
-        "freeTierCheckedAt": "2026-12-01",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Free tier1,000 credits every month, refreshed monthly, no credit card required..",
         "keyServerSide": true,
         "pricingUrl": "https://www.firecrawl.dev/pricing",
@@ -2343,7 +2342,7 @@
         "url": "https://cloud.google.com/translate/docs"
       },
       "metrics": {
-        "downloads": 648693
+        "downloads": 724877
       },
       "tags": [
         "ai",
@@ -2355,7 +2354,7 @@
         "type": "api",
         "auth": "cloud IAM / apiKey",
         "downloadsOf": "npm:@google-cloud/translate",
-        "freeTierCheckedAt": "2026-11-28",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Free (applied as $10 credit every month).",
         "keyServerSide": true,
         "pricingUrl": "https://cloud.google.com/translate/pricing",
@@ -3533,6 +3532,9 @@
         "name": "loops.so",
         "url": "https://loops.so/docs/api-reference"
       },
+      "metrics": {
+        "downloads": 500558
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3541,7 +3543,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-02",
+        "downloadsOf": "npm:loops",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Pricing: Free Plan and Contact-Based Plans",
         "keyServerSide": true,
         "pricingUrl": "https://loops.so/pricing",
@@ -3597,6 +3600,9 @@
         "name": "docs.lumalabs.ai",
         "url": "https://docs.lumalabs.ai"
       },
+      "metrics": {
+        "downloads": 17270
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -3605,6 +3611,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:lumaai",
         "keyServerSide": true,
         "pricingUrl": "https://lumalabs.ai/api/pricing",
         "sdk": "lumaai",
@@ -3614,10 +3621,7 @@
         "install": "npm install lumaai",
         "docs": "https://docs.lumalabs.ai"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 100000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mailchimp-transactional",
@@ -3667,6 +3671,9 @@
         "name": "documentation.mailgun.com",
         "url": "https://documentation.mailgun.com"
       },
+      "metrics": {
+        "downloads": 1711005
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3675,7 +3682,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-05",
+        "downloadsOf": "npm:mailgun.js",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Free plans are limited to 1 user per account.",
         "keyServerSide": true,
         "pricingUrl": "https://www.mailgun.com/pricing/",
@@ -3686,10 +3694,7 @@
         "install": "npm install mailgun.js",
         "docs": "https://documentation.mailgun.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mailjet",
@@ -4441,7 +4446,7 @@
         "url": "https://documentation.onesignal.com"
       },
       "metrics": {
-        "downloads": 284552
+        "downloads": 318154
       },
       "tags": [
         "auth-apikey",
@@ -4476,9 +4481,6 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/speech-to-text"
       },
-      "metrics": {
-        "downloads": 61292332
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4487,7 +4489,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4497,7 +4498,10 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/speech-to-text"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 5000
+      }
     },
     {
       "id": "official:openai-embeddings",
@@ -4512,9 +4516,6 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/embeddings"
       },
-      "metrics": {
-        "downloads": 61292332
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4523,7 +4524,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4533,7 +4533,10 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/embeddings"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 5000
+      }
     },
     {
       "id": "official:openai-images",
@@ -4548,9 +4551,6 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/image-generation"
       },
-      "metrics": {
-        "downloads": 61292332
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4559,7 +4559,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4569,7 +4568,10 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/image-generation"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 5000
+      }
     },
     {
       "id": "official:openai-video",
@@ -4584,9 +4586,6 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/video-generation"
       },
-      "metrics": {
-        "downloads": 61292332
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4595,7 +4594,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4605,7 +4603,10 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/video-generation"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 5000
+      }
     },
     {
       "id": "official:openrouteservice",
@@ -4910,9 +4911,6 @@
         "name": "plivo.com",
         "url": "https://www.plivo.com/docs/"
       },
-      "metrics": {
-        "downloads": 75553
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -4920,7 +4918,6 @@
       "preview": {
         "type": "api",
         "auth": "auth id / token",
-        "downloadsOf": "npm:plivo",
         "keyServerSide": true,
         "sdk": "plivo",
         "summarySource": "https://www.plivo.com"
@@ -4929,7 +4926,10 @@
         "install": "npm install plivo",
         "docs": "https://www.plivo.com/docs/"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:polar",
@@ -5446,6 +5446,9 @@
         "name": "docs.retellai.com",
         "url": "https://docs.retellai.com"
       },
+      "metrics": {
+        "downloads": 337922
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5454,7 +5457,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-05",
+        "downloadsOf": "npm:retell-sdk",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Go live in minutes with $10 in free credits.",
         "keyServerSide": true,
         "pricingUrl": "https://www.retellai.com/pricing",
@@ -5465,10 +5469,7 @@
         "install": "npm install retell-sdk",
         "docs": "https://docs.retellai.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:rev-ai",
@@ -5483,6 +5484,9 @@
         "name": "docs.rev.ai",
         "url": "https://docs.rev.ai"
       },
+      "metrics": {
+        "downloads": 8838
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5491,7 +5495,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-05",
+        "downloadsOf": "npm:revai-node-sdk",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "Free credits equivalent to 5 hours of Reverb ASR (free credits can be used for all products).",
         "keyServerSide": true,
         "pricingUrl": "https://www.rev.ai/pricing",
@@ -5707,9 +5712,6 @@
         "name": "runware.ai",
         "url": "https://runware.ai/docs"
       },
-      "metrics": {
-        "downloads": 5086
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5718,8 +5720,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@runware/sdk",
-        "freeTierCheckedAt": "2026-12-06",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "New users who sign up with a business email receive $2 in free credits to explore the platform and test various models.",
         "keyServerSide": true,
         "pricingUrl": "https://runware.ai/pricing",
@@ -5730,7 +5731,10 @@
         "install": "npm install @runware/sdk",
         "docs": "https://runware.ai/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:runway",
@@ -5847,9 +5851,6 @@
         "name": "twilio.com",
         "url": "https://www.twilio.com/docs/sendgrid"
       },
-      "metrics": {
-        "downloads": 7195962
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5858,7 +5859,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@sendgrid/mail",
         "keyServerSide": true,
         "sdk": "@sendgrid/mail",
         "summarySource": "https://sendgrid.com"
@@ -5867,7 +5867,10 @@
         "install": "npm install @sendgrid/mail",
         "docs": "https://www.twilio.com/docs/sendgrid"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:serpapi",
@@ -6050,9 +6053,6 @@
         "name": "docs.slack.dev",
         "url": "https://docs.slack.dev"
       },
-      "metrics": {
-        "downloads": 20005863
-      },
       "tags": [
         "auth-oauth",
         "chat",
@@ -6061,7 +6061,6 @@
       "preview": {
         "type": "api",
         "auth": "OAuth / bot token",
-        "downloadsOf": "npm:@slack/web-api",
         "keyServerSide": true,
         "sdk": "@slack/web-api"
       },
@@ -6069,7 +6068,10 @@
         "install": "npm install @slack/web-api",
         "docs": "https://docs.slack.dev"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:smallest-ai",
@@ -6113,6 +6115,9 @@
         "name": "solapi.com",
         "url": "https://solapi.com/developers"
       },
+      "metrics": {
+        "downloads": 35815
+      },
       "tags": [
         "auth-apikey",
         "messaging",
@@ -6122,6 +6127,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
+        "downloadsOf": "npm:solapi",
         "keyServerSide": true,
         "sdk": "solapi",
         "summarySource": "https://solapi.com"
@@ -6242,6 +6248,9 @@
         "name": "developer.squareup.com",
         "url": "https://developer.squareup.com/docs"
       },
+      "metrics": {
+        "downloads": 558364
+      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -6249,6 +6258,7 @@
       "preview": {
         "type": "api",
         "auth": "access token / OAuth",
+        "downloadsOf": "npm:square",
         "keyServerSide": true,
         "sdk": "square",
         "summarySource": "https://developer.squareup.com"
@@ -6257,10 +6267,7 @@
         "install": "npm install square",
         "docs": "https://developer.squareup.com/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:stability-ai",
@@ -6434,7 +6441,7 @@
         "url": "https://stytch.com/docs"
       },
       "metrics": {
-        "downloads": 341595
+        "downloads": 383537
       },
       "tags": [
         "auth-apikey",
@@ -6444,7 +6451,7 @@
         "type": "api",
         "auth": "project id / secret",
         "downloadsOf": "npm:stytch",
-        "freeTierCheckedAt": "2026-12-05",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "If you surpass the 10,000 MAUs, 5 SSO or SCIM connections, 1000 M2M tokens, or 10,000 fingerprints included in our free tier, you'll pay for only what you use at the rates outlined above.",
         "keyServerSide": true,
         "pricingUrl": "https://stytch.com/pricing",
@@ -6831,6 +6838,9 @@
         "name": "docs.twelvelabs.io",
         "url": "https://docs.twelvelabs.io"
       },
+      "metrics": {
+        "downloads": 24261
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -6840,7 +6850,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-06",
+        "downloadsOf": "npm:twelvelabs-js",
+        "freeTierCheckedAt": "2026-12-07",
         "freeTierQuote": "If you don’t choose a plan, your account will move to the new Free plan automatically.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twelvelabs.io/pricing",
@@ -7322,9 +7333,6 @@
         "name": "dev.writer.com",
         "url": "https://dev.writer.com"
       },
-      "metrics": {
-        "downloads": 8138
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -7333,7 +7341,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:writer-sdk",
         "keyServerSide": true,
         "pricingUrl": "https://writer.com/pricing/",
         "sdk": "writer-sdk",

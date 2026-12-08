@@ -6,8 +6,8 @@
     "license": "MIT (models.dev data); each provider has its own terms",
     "note": "Every provider in api.json. summary = the provider page's own meta description when readable, otherwise a line built from models.dev data. Korean lines (summaryKo) for the big providers are written by 코드잇소. Per-model facts (prices per 1M tokens, limits, modalities, dates) are copied as-is into data/catalog-models/models-dev.json with the collection date (D141); freeTierQuote is a sentence copied as-is from the official pricing page; limitsUrl is the official rate-limit / usage-tier page, hand-checked on limitsCheckedAt and checked alive on every import. metrics.downloads = npm weekly downloads of the official SDK or of the provider's own AI SDK package (named by models.dev, or @ai-sdk/<provider id> when that package exists), whichever is larger (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-07",
-  "count": 327,
+  "fetchedAt": "2026-12-08",
+  "count": 329,
   "items": [
     {
       "id": "models-dev:302ai",
@@ -692,7 +692,7 @@
           "AIMLAPI_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 154,
+        "modelCount": 151,
         "models": [
           "GPT-6.1 Terra",
           "Claude Haiku 5.5",
@@ -703,7 +703,7 @@
           "Claude Opus 5.5",
           "GPT-6 Luna"
         ],
-        "openWeightModels": 63,
+        "openWeightModels": 60,
         "outputs": [
           "image",
           "text"
@@ -715,7 +715,7 @@
         "snippet": "AIMLAPI_API_KEY=",
         "docs": "https://docs.aimlapi.com"
       },
-      "fetchedAt": "2026-12-03",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 1000000
       }
@@ -725,7 +725,7 @@
       "name": "ainetcafe",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Kimi K3 in Claude Code, Cline, Kilo Code, OpenCode, pi, Hermes Agent and OpenHands.",
+      "summary": "ainetcafe: 1 model listed on models.dev (newest: Kimi K3).",
       "url": "https://ainetcafe.com/k3/guides/",
       "source": {
         "name": "models.dev",
@@ -754,14 +754,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "official page meta description"
+        "summarySource": "models.dev data"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "AINETCAFE_API_KEY=",
         "docs": "https://ainetcafe.com/k3/guides/"
       },
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:aipg",
@@ -1021,7 +1021,7 @@
       "name": "Alibaba (China)",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "Supported Models and Capabilities Overview - Model Studio - Alibaba Cloud_Alibaba Cloud Model Studio(Model Studio),Alibaba Cloud Model Studio:Alibaba Cloud Model Studio offers Qwen and third-party models for text, image, audio, and video. Complex reasoning and coding",
+      "summary": "Alibaba Cloud Model Studio provides Qwen and third-party model services, covering multiple modalities such as text, image, audio, and video.",
       "url": "https://www.alibabacloud.com/help/en/model-studio/models",
       "source": {
         "name": "models.dev",
@@ -1044,7 +1044,7 @@
           "DASHSCOPE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 66,
+        "modelCount": 71,
         "models": [
           "Qwen4 35B-A3B",
           "MiniMax-M4",
@@ -1055,7 +1055,7 @@
           "Kimi K3.1 Pro",
           "Kimi K3.1 Pro Highspeed"
         ],
-        "openWeightModels": 38,
+        "openWeightModels": 41,
         "outputs": [
           "audio",
           "text"
@@ -1067,7 +1067,7 @@
         "snippet": "DASHSCOPE_API_KEY=",
         "docs": "https://www.alibabacloud.com/help/en/model-studio/models"
       },
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 100000
       }
@@ -1308,7 +1308,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 25332737
+        "downloads": 27460030
       },
       "tags": [
         "ai",
@@ -1326,21 +1326,21 @@
           "AWS_REGION",
           "AWS_BEARER_TOKEN_BEDROCK"
         ],
-        "freeTierCheckedAt": "2026-12-05",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15.",
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html",
-        "modelCount": 213,
+        "modelCount": 218,
         "models": [
           "Ergo 1.0 (Global)",
           "Ergo 1.0 (US)",
+          "GLM-5.4 (Global)",
+          "GLM-5.4 (US)",
           "GPT-6.2 Astra",
           "GPT-6.2 Astra (Global)",
           "GPT-6.2 Astra (US)",
-          "GPT-6.2 Sol",
-          "GPT-6.2 Sol (Global)",
-          "GPT-6.2 Sol (US)"
+          "GPT-6.2 Sol"
         ],
         "openWeightModels": 65,
         "outputs": [
@@ -1355,7 +1355,7 @@
         "snippet": "AWS_ACCESS_KEY_ID=\nAWS_SECRET_ACCESS_KEY=\nAWS_REGION=\nAWS_BEARER_TOKEN_BEDROCK=",
         "docs": "https://docs.aws.amazon.com/bedrock/"
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:ambient",
@@ -2748,7 +2748,7 @@
       "name": "Chutes",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Chutes: 29 models listed on models.dev (newest: Qwen4 35B A3B TEE, Ergo TEE, Inkling 2 Mini TEE).",
+      "summary": "Chutes: 28 models listed on models.dev (newest: Qwen4 35B A3B TEE, Ergo TEE, Inkling 2 Mini TEE).",
       "url": "https://llm.chutes.ai/v1/models",
       "source": {
         "name": "models.dev",
@@ -2769,18 +2769,18 @@
           "CHUTES_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 29,
+        "modelCount": 28,
         "models": [
           "Qwen4 35B A3B TEE",
           "Ergo TEE",
           "Inkling 2 Mini TEE",
-          "Inkling 2 Mini Uncensored TEE",
           "Qwen4 Max",
           "DeepSeek V4.1 Flash 1017",
           "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
-          "Qwen3.8 Max 0902"
+          "Qwen3.8 Max 0902",
+          "GLM 5.3 Flash UNCENSORED TEE"
         ],
-        "openWeightModels": 27,
+        "openWeightModels": 26,
         "outputs": [
           "text"
         ],
@@ -2791,7 +2791,7 @@
         "snippet": "CHUTES_API_KEY=",
         "docs": "https://llm.chutes.ai/v1/models"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:claudinio",
@@ -3115,7 +3115,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1430951
+        "downloads": 735470
       },
       "tags": [
         "ai",
@@ -3126,7 +3126,7 @@
         "type": "api",
         "aiSdk": "@ai-sdk/cohere",
         "auth": "apiKey",
-        "downloadsOf": "npm:@ai-sdk/cohere",
+        "downloadsOf": "npm:cohere-ai",
         "env": [
           "COHERE_API_KEY"
         ],
@@ -3157,7 +3157,7 @@
         "snippet": "COHERE_API_KEY=",
         "docs": "https://docs.cohere.com"
       },
-      "fetchedAt": "2026-11-25"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:commandcode",
@@ -3217,7 +3217,7 @@
       "name": "Concentrate",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Concentrate: 160 models listed on models.dev (newest: MiniMax-M4, GLM-5.4, Gemini 4 Neon).",
+      "summary": "Concentrate: 162 models listed on models.dev (newest: Qwen4 35B-A3B, MiniMax-M4, Ergo 1.0).",
       "url": "https://concentrate.ai/docs",
       "source": {
         "name": "models.dev",
@@ -3237,18 +3237,18 @@
           "CONCENTRATE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 160,
+        "modelCount": 162,
         "models": [
+          "Qwen4 35B-A3B",
           "MiniMax-M4",
+          "Ergo 1.0",
           "GLM-5.4",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
-          "Qwen4 Max",
-          "Gemini 4 Hydrogen",
-          "Ultramarine 1 Flash"
+          "Qwen4 Max"
         ],
-        "openWeightModels": 74,
+        "openWeightModels": 75,
         "outputs": [
           "text"
         ],
@@ -3259,7 +3259,7 @@
         "snippet": "CONCENTRATE_API_KEY=",
         "docs": "https://concentrate.ai/docs"
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:confidential-ai",
@@ -3423,16 +3423,16 @@
           "CROSSMODEL_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 76,
+        "modelCount": 78,
         "models": [
+          "MiniMax-M4",
+          "GLM-5.4",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Hy4 flash",
           "Qwen4 Max",
-          "Gemini 4 Hydrogen",
-          "Gemini 4 Carbon",
-          "Claude Fable 5.2"
+          "Gemini 4 Hydrogen"
         ],
         "openWeightModels": 19,
         "outputs": [
@@ -3445,7 +3445,7 @@
         "snippet": "CROSSMODEL_API_KEY=",
         "docs": "https://www.crossmodel.ai/docs"
       },
-      "fetchedAt": "2026-11-25"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:crusoe",
@@ -3618,7 +3618,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 426245
+        "downloads": 412159
       },
       "tags": [
         "ai",
@@ -3636,7 +3636,7 @@
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://docs.deepinfra.com/account/rate-limits",
-        "modelCount": 80,
+        "modelCount": 81,
         "models": [
           "Inkling 2 Mini",
           "LingSante 3.1 Air VL",
@@ -3644,8 +3644,8 @@
           "Hy4 flash",
           "Qwen4 Max",
           "Inkling 2 Small",
-          "Hy4",
-          "Kimi K3.1 Pro"
+          "Ling 3.2 Flash",
+          "Hy4"
         ],
         "openWeightModels": 73,
         "outputs": [
@@ -3659,7 +3659,7 @@
         "snippet": "DEEPINFRA_API_KEY=",
         "docs": "https://deepinfra.com/docs"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:deepseek",
@@ -4951,6 +4951,51 @@
       "fetchedAt": "2026-12-06"
     },
     {
+      "id": "models-dev:gnani",
+      "name": "Gnani AI",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "Generate text with Gnani's language model through an OpenAI-compatible Chat Completions API.",
+      "url": "https://docs.gnani.ai/api/LLM/overview",
+      "source": {
+        "name": "models.dev",
+        "url": "https://models.dev"
+      },
+      "tags": [
+        "ai",
+        "inference",
+        "openai-compatible",
+        "server-key"
+      ],
+      "preview": {
+        "type": "api",
+        "aiSdk": "@ai-sdk/openai-compatible",
+        "apiBase": "https://api.vachana.ai/v1",
+        "auth": "apiKey",
+        "env": [
+          "GNANI_API_KEY"
+        ],
+        "keyServerSide": true,
+        "modelCount": 1,
+        "models": [
+          "Evon v3.5"
+        ],
+        "outputs": [
+          "text"
+        ],
+        "summarySource": "official page meta description"
+      },
+      "use": {
+        "install": "npm install @ai-sdk/openai-compatible",
+        "snippet": "GNANI_API_KEY=",
+        "docs": "https://docs.gnani.ai/api/LLM/overview"
+      },
+      "fetchedAt": "2026-12-08",
+      "metrics": {
+        "siteRank": 1000000
+      }
+    },
+    {
       "id": "models-dev:google",
       "name": "Google",
       "kind": "ai-llm",
@@ -5649,7 +5694,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 517770
+        "downloads": 522494
       },
       "tags": [
         "ai",
@@ -5667,7 +5712,7 @@
           "HF_TOKEN"
         ],
         "keyServerSide": true,
-        "modelCount": 107,
+        "modelCount": 108,
         "models": [
           "Qwen4 35B-A3B",
           "Ergo 1.0",
@@ -5678,7 +5723,7 @@
           "Inkling 2 Small",
           "Hy4"
         ],
-        "openWeightModels": 107,
+        "openWeightModels": 108,
         "outputs": [
           "text"
         ],
@@ -5691,7 +5736,7 @@
         "snippet": "HF_TOKEN=",
         "docs": "https://huggingface.co/docs/inference-providers"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:humain",
@@ -5763,16 +5808,16 @@
           "HYPER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 20,
+        "modelCount": 21,
         "models": [
           "Qwen4 35B-A3B",
+          "GLM-5.4",
           "Qwen4 Max",
           "DeepSeek V4.1 Flash 1017 (Economy)",
           "Prism Flash",
           "Prism Core",
           "Kimi K3.1 Pro",
-          "DeepSeek V4.1 Flash 1017",
-          "Muse Spark Open"
+          "DeepSeek V4.1 Flash 1017"
         ],
         "openWeightModels": 13,
         "outputs": [
@@ -5785,7 +5830,7 @@
         "snippet": "HYPER_API_KEY=",
         "docs": "https://hyper.charm.land"
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:impossibl",
@@ -5849,7 +5894,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 58
+        "downloads": 45
       },
       "tags": [
         "ai",
@@ -5884,7 +5929,7 @@
         "snippet": "INCEPTION_API_KEY=",
         "docs": "https://docs.inceptionlabs.ai/get-started/models"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:inceptron",
@@ -6053,14 +6098,13 @@
           "INFERALL_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 4,
+        "modelCount": 3,
         "models": [
           "Nemotron 3.5 Super VL 120B A12B",
-          "GLM-5.3-Flash",
           "Nemotron 3.5 Lightning 30B A3B",
           "Nemotron 3 Ultra 550B A55B"
         ],
-        "openWeightModels": 4,
+        "openWeightModels": 3,
         "outputs": [
           "text"
         ],
@@ -6071,7 +6115,7 @@
         "snippet": "INFERALL_API_KEY=",
         "docs": "https://inferall.ai/docs"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:inference",
@@ -6615,7 +6659,7 @@
       "name": "Jiekou.AI",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "按步骤登录接口AI、创建 API 密钥并充值余额，开始调用模型服务，了解如何在 AI 编程工具中使用接口AI 的 MCP 服务和 Agent Skills。",
+      "summary": "按步骤登录接口AI、创建 API 密钥并充值余额，开始调用模型服务。",
       "url": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
       "source": {
         "name": "models.dev",
@@ -6658,7 +6702,7 @@
         "snippet": "JIEKOU_API_KEY=",
         "docs": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:joingonka",
@@ -6891,18 +6935,18 @@
           "KILO_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 455,
+        "modelCount": 466,
         "models": [
           "Qwen: Qwen4 35B A3B",
+          "Qwen: Qwen4 35B A3B (TEE)",
           "Tinsel Alpha",
           "MiniMax: MiniMax M4",
           "Recursive: Flint 1.1 (free)",
           "Recursive: Flint v1.1",
           "SubQ Savant 1.4",
-          "Ergo 1.0",
-          "Reflection: Beam 1.0 Contributor"
+          "Ergo 1.0"
         ],
-        "openWeightModels": 166,
+        "openWeightModels": 174,
         "outputs": [
           "audio",
           "image",
@@ -6916,7 +6960,7 @@
         "snippet": "KILO_API_KEY=",
         "docs": "https://kilo.ai"
       },
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 500000
       }
@@ -7405,7 +7449,7 @@
     },
     {
       "id": "models-dev:liquid",
-      "name": "Liquid Inference",
+      "name": "Architect Inference",
       "kind": "ai-inference",
       "category": "api",
       "summary": "Guides, API reference and migration help for buying AI inference on the Architect Inference exchange.",
@@ -7415,7 +7459,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1663
+        "downloads": 1689
       },
       "tags": [
         "ai",
@@ -7436,7 +7480,7 @@
         "modelCount": 8,
         "models": [
           "Kimi K3.1 Pro",
-          "Liquid Auto",
+          "Architect Auto",
           "DeepSeek V4.1 Flash 1017",
           "DeepSeek V4.1 Flash",
           "GLM-5.3-Flash",
@@ -7455,7 +7499,7 @@
         "snippet": "LIQUID_API_KEY=",
         "docs": "https://liquidinference.ai/docs"
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:lithosai",
@@ -7578,18 +7622,18 @@
           "LLMGATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 521,
+        "modelCount": 522,
         "models": [
           "Amazon Ergo Abliterated (morph)",
           "DeepSeek V4.1 Flash Abliterated (morph)",
           "Kimi K3.1 Pro Abliterated (morph)",
           "Qwen4 35B A3B (Alibaba Cloud)",
+          "Qwen4 35B A3B (consensusprotocol)",
           "DeepSeek V4.1 Flash 1017 Ultra-fast (Fireworks AI)",
           "Ergo 1.0 (AWS Bedrock)",
-          "Ergo 1.0 (Inference.net)",
-          "Ergo 1.0 (morph)"
+          "Ergo 1.0 (Inference.net)"
         ],
-        "openWeightModels": 261,
+        "openWeightModels": 262,
         "outputs": [
           "text"
         ],
@@ -7600,7 +7644,7 @@
         "snippet": "LLMGATEWAY_API_KEY=",
         "docs": "https://llmgateway.io/docs"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:llmtr",
@@ -8181,7 +8225,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1472
+        "downloads": 1135
       },
       "tags": [
         "ai",
@@ -8222,7 +8266,7 @@
         "snippet": "MERGE_GATEWAY_API_KEY=",
         "docs": "https://docs.merge.dev/merge-gateway"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:meta",
@@ -9275,16 +9319,16 @@
           "NANO_GPT_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 618,
+        "modelCount": 624,
         "models": [
+          "GLM 5.3 Flash Uncensored Roleplay (RouterHub)",
+          "Gemma 4 26B Uncensored (RouterHub)",
+          "Qwen4 35B A3B Uncensored Fast by Heabsy",
+          "Qwen4 35B A3B Uncensored TEE",
+          "Qwen4 Abliterated (RouterHub)",
+          "Qwen4 Uncensored Roleplay (RouterHub)",
           "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
-          "Kimi K3.1 Pro Uncensored (Astorias)",
-          "Qwen4 35B A3B Abliterated",
-          "Qwen4 35B A3B",
-          "Qwen4 35B A3B Uncensored",
-          "Sillying Beta",
-          "Sillying Beta Thinking",
-          "Ling 3.2 Air"
+          "Kimi K3.1 Pro Uncensored (Astorias)"
         ],
         "openWeightModels": 350,
         "outputs": [
@@ -9297,7 +9341,7 @@
         "snippet": "NANO_GPT_API_KEY=",
         "docs": "https://docs.nano-gpt.com"
       },
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 500000
       }
@@ -9719,18 +9763,18 @@
           "NOVITA_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 73,
+        "modelCount": 75,
         "models": [
+          "Qwen4 35B-A3B",
+          "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Hy4 flash",
           "Qwen4 Max",
           "Hy4",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "Kimi K3.1 Pro Highspeed"
+          "Ling 3.1 Flash 1019"
         ],
-        "openWeightModels": 62,
+        "openWeightModels": 63,
         "outputs": [
           "text"
         ],
@@ -9741,7 +9785,7 @@
         "snippet": "NOVITA_API_KEY=",
         "docs": "https://novita.ai/docs/guides/introduction"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:nvidia",
@@ -9979,16 +10023,16 @@
           "OFOX_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 102,
+        "modelCount": 103,
         "models": [
+          "MiniMax-M4",
           "GLM-5.4",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Qwen4 Max",
           "Gemini 4 Hydrogen",
           "Claude Fable 5.2",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro"
+          "GPT-6.1 Terra"
         ],
         "openWeightModels": 24,
         "outputs": [
@@ -10001,7 +10045,7 @@
         "snippet": "OFOX_API_KEY=",
         "docs": "https://ofox.ai/docs"
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:ollama-cloud",
@@ -10072,7 +10116,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 26139082
+        "downloads": 68717269
       },
       "tags": [
         "ai",
@@ -10084,7 +10128,7 @@
         "type": "api",
         "aiSdk": "@ai-sdk/openai",
         "auth": "apiKey",
-        "downloadsOf": "npm:@ai-sdk/openai",
+        "downloadsOf": "npm:openai",
         "env": [
           "OPENAI_API_KEY"
         ],
@@ -10115,7 +10159,7 @@
         "snippet": "OPENAI_API_KEY=",
         "docs": "https://platform.openai.com/docs"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:opencode",
@@ -10143,18 +10187,18 @@
           "OPENCODE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 148,
+        "modelCount": 150,
         "models": [
+          "DeepSeek V4.1 Flash Ultra Fast",
           "SubQ Savant 1.4 Free",
           "Tinsel Alpha Free",
+          "Amazon Ergo 1.0",
           "Seaglass Alpha Free",
           "Gemini 4 Neon",
           "Tidepool Alpha Free",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "Hy4 flash Free"
+          "GPT-6.2 Astra"
         ],
-        "openWeightModels": 58,
+        "openWeightModels": 60,
         "outputs": [
           "text"
         ],
@@ -10165,7 +10209,7 @@
         "snippet": "OPENCODE_API_KEY=",
         "docs": "https://opencode.ai/v2/docs/console/models/"
       },
-      "fetchedAt": "2026-12-05",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 50000
       }
@@ -10282,7 +10326,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 5037133
+        "downloads": 4998603
       },
       "tags": [
         "ai",
@@ -10301,23 +10345,23 @@
         "env": [
           "OPENROUTER_API_KEY"
         ],
-        "freeTierCheckedAt": "2026-12-07",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits.",
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://openrouter.ai/docs/api_reference/limits",
-        "modelCount": 362,
+        "modelCount": 368,
         "models": [
+          "Qwen4 35B A3B (TEE)",
           "Qwen4 35B-A3B",
           "Tinsel Alpha",
           "MiniMax-M4",
           "Flint 1.1 (free)",
           "Ergo 1.0",
           "Step 5",
-          "Toolcall (free)",
-          "Gemini Carbon Latest"
+          "Toolcall (free)"
         ],
-        "openWeightModels": 156,
+        "openWeightModels": 161,
         "outputs": [
           "audio",
           "image",
@@ -10332,7 +10376,7 @@
         "snippet": "OPENROUTER_API_KEY=",
         "docs": "https://openrouter.ai/docs"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:opper",
@@ -10410,16 +10454,16 @@
           "ORCAROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 138,
+        "modelCount": 139,
         "models": [
+          "MiniMax-M4",
           "Ergo 1.0",
           "GLM-5.4",
           "Inkling 2 Mini",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Hy4 flash",
-          "Qwen4 Max",
-          "Gemini 4 Carbon"
+          "Qwen4 Max"
         ],
         "openWeightModels": 49,
         "outputs": [
@@ -10432,7 +10476,7 @@
         "snippet": "ORCAROUTER_API_KEY=",
         "docs": "https://docs.orcarouter.ai"
       },
-      "fetchedAt": "2026-12-03",
+      "fetchedAt": "2026-12-08",
       "metrics": {
         "siteRank": 500000
       }
@@ -10679,7 +10723,7 @@
       "name": "Perplexity",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "Build with the best AI answer engine API, created by Perplexity. Power your products with the fastest, cheapest offering out there. Delivering unparalleled real-time, web-wide research and Q&A capabilities. Get started in minutes.",
+      "summary": "Perplexity API Platform - build with the Orchestrator, Agent, Search, Embeddings, Decisions, Monitor, and Context APIs. Real-time, web-wide research and Q&A capabilities for your products.",
       "summaryKo": "웹 검색을 곁들여 답하는 Perplexity Sonar API",
       "written": "codeshopper",
       "url": "https://www.perplexity.ai/api-platform",
@@ -10688,7 +10732,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1875564
+        "downloads": 1937960
       },
       "tags": [
         "ai",
@@ -10724,7 +10768,7 @@
         "snippet": "PERPLEXITY_API_KEY=",
         "docs": "https://docs.perplexity.ai"
       },
-      "fetchedAt": "2026-12-06"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:perplexity-agent",
@@ -12188,6 +12232,58 @@
       }
     },
     {
+      "id": "models-dev:saygm",
+      "name": "SayGM",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "An LLM gateway for Claude, GPT, Gemini and open models at or below list price. Works with your OpenAI or Anthropic SDK. Get a key in a minute.",
+      "url": "https://saygm.com",
+      "source": {
+        "name": "models.dev",
+        "url": "https://models.dev"
+      },
+      "tags": [
+        "ai",
+        "inference",
+        "openai-compatible",
+        "output-image",
+        "server-key"
+      ],
+      "preview": {
+        "type": "api",
+        "aiSdk": "@ai-sdk/openai-compatible",
+        "apiBase": "https://api.saygm.com/v1",
+        "auth": "apiKey",
+        "env": [
+          "SAYGM_API_KEY"
+        ],
+        "keyServerSide": true,
+        "modelCount": 54,
+        "models": [
+          "Gemini 4 Carbon",
+          "Claude Fable 5.2",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "DeepSeek V4.1 Flash 1017",
+          "Gemini 4 Argon",
+          "Claude Haiku 5.5",
+          "GPT-6.1 Sol"
+        ],
+        "openWeightModels": 19,
+        "outputs": [
+          "image",
+          "text"
+        ],
+        "summarySource": "official page meta description"
+      },
+      "use": {
+        "install": "npm install @ai-sdk/openai-compatible",
+        "snippet": "SAYGM_API_KEY=",
+        "docs": "https://saygm.com"
+      },
+      "fetchedAt": "2026-12-08"
+    },
+    {
       "id": "models-dev:scaleway",
       "name": "Scaleway",
       "kind": "ai-inference",
@@ -13239,7 +13335,7 @@
       "name": "Synthetic",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Chat with open-source models privately",
+      "summary": "Synthetic: 7 models listed on models.dev (newest: Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017, GLM-5.3-Flash).",
       "url": "https://synthetic.new/pricing",
       "source": {
         "name": "models.dev",
@@ -13274,14 +13370,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "official page meta description"
+        "summarySource": "models.dev data"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "SYNTHETIC_API_KEY=",
         "docs": "https://synthetic.new/pricing"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:synthorai",
@@ -14976,8 +15072,9 @@
           "VERDA_INFERENCE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 2,
+        "modelCount": 3,
         "models": [
+          "GLM-5.4",
           "Kimi K3.1 Pro",
           "DeepSeek V4.1 Flash 1017"
         ],
@@ -14992,7 +15089,7 @@
         "snippet": "VERDA_INFERENCE_API_KEY=",
         "docs": "https://docs.verda.com/inference/quickstart/"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:vispark",
@@ -15458,7 +15555,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 952
+        "downloads": 648
       },
       "tags": [
         "ai",
@@ -15494,7 +15591,7 @@
         "snippet": "WATSONX_AI_APIKEY=\nWATSONX_AI_PROJECT_ID=",
         "docs": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models"
       },
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "models-dev:watt",
@@ -16315,7 +16412,7 @@
       "name": "Zro",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Zro by MoonMath.ai serves GLM and DeepSeek coding models across multiple regions, with zero request retention on requests paid for by a plan or usage pack.",
+      "summary": "Zro by MoonMath.ai serves GLM and DeepSeek coding models across multiple regions for coding agents.",
       "url": "https://zro.moonmath.ai/",
       "source": {
         "name": "models.dev",
@@ -16355,7 +16452,7 @@
         "snippet": "ZRO_API_KEY=",
         "docs": "https://zro.moonmath.ai/"
       },
-      "fetchedAt": "2026-12-03"
+      "fetchedAt": "2026-12-08"
     }
   ]
 }

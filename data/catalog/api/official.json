@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-08",
   "count": 225,
   "items": [
     {
@@ -392,8 +392,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-06",
-        "freeTierQuote": "Enjoy $500 worth of free usage to build your own Actors and AI agents along with other benefits for 6 months.",
+        "freeTierCheckedAt": "2026-12-08",
+        "freeTierQuote": "$5 free usage, renews monthly Full Apify Store access.",
         "keyServerSide": true,
         "pricingUrl": "https://apify.com/pricing",
         "sdk": "apify-client",
@@ -421,6 +421,9 @@
         "name": "assemblyai.com",
         "url": "https://www.assemblyai.com/docs"
       },
+      "metrics": {
+        "downloads": 827661
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -429,7 +432,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-06",
+        "downloadsOf": "npm:assemblyai",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "The free tier includes up to 185 hours of pre-recorded transcription and up to 333 hours of streaming transcription.",
         "keyServerSide": true,
         "pricingUrl": "https://www.assemblyai.com/pricing",
@@ -440,10 +444,7 @@
         "install": "npm install assemblyai",
         "docs": "https://www.assemblyai.com/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:audioshake",
@@ -487,6 +488,9 @@
         "name": "auth0.com",
         "url": "https://auth0.com/docs"
       },
+      "metrics": {
+        "downloads": 3442503
+      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -494,7 +498,8 @@
       "preview": {
         "type": "api",
         "auth": "OAuth / OIDC",
-        "freeTierCheckedAt": "2026-12-06",
+        "downloadsOf": "npm:auth0",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+ Start building for free.",
         "keyServerSide": true,
         "pricingUrl": "https://auth0.com/pricing",
@@ -505,10 +510,7 @@
         "install": "npm install auth0",
         "docs": "https://auth0.com/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:azure-ai-language",
@@ -622,6 +624,9 @@
         "name": "learn.microsoft.com",
         "url": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
+      "metrics": {
+        "downloads": 795459
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -630,7 +635,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / Entra ID",
-        "freeTierCheckedAt": "2026-12-03",
+        "downloadsOf": "npm:microsoft-cognitiveservices-speech-sdk",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Real-time Transcription: 5 audio hours free per month2.",
         "keyServerSide": true,
         "pricingUrl": "https://azure.microsoft.com/pricing/details/cognitive-services/speech-services/",
@@ -641,10 +647,7 @@
         "install": "npm install microsoft-cognitiveservices-speech-sdk",
         "docs": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:azure-translator",
@@ -687,9 +690,10 @@
       "name": "Baichuan API",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "Baichuan 모델 API (중국)",
+      "summary": "百川大模型系列API，支持搜索增强+企业知识库，实现互联网实时信息+企业完整知识的融合，并能最多支持192k上下文窗口，解决大部分定制化场景。",
+      "summaryKo": "Baichuan 모델 API (중국)",
       "written": "codeshopper",
-      "url": "https://platform.baichuan-ai.com/docs/api",
+      "url": "https://platform.baichuan-ai.com",
       "source": {
         "name": "platform.baichuan-ai.com",
         "url": "https://platform.baichuan-ai.com/docs/api"
@@ -703,7 +707,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "keyServerSide": true
+        "keyServerSide": true,
+        "summarySource": "https://platform.baichuan-ai.com"
       },
       "use": {
         "docs": "https://platform.baichuan-ai.com/docs/api"
@@ -821,6 +826,9 @@
         "name": "developer.paypal.com",
         "url": "https://developer.paypal.com/braintree/docs"
       },
+      "metrics": {
+        "downloads": 246916
+      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -828,6 +836,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:braintree",
         "keyServerSide": true,
         "sdk": "braintree",
         "summarySource": "https://developer.paypal.com/braintree/docs"
@@ -836,10 +845,7 @@
         "install": "npm install braintree",
         "docs": "https://developer.paypal.com/braintree/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 1000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:brave-search",
@@ -1575,8 +1581,7 @@
       "name": "Daum 우편번호 서비스",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "우편번호 검색과 도로명 주소 입력 기능을 너무 간단하게 적용할 수 있는 방법. Kakao 우편번호 서비스를 이용해보세요. 어느 사이트에서나 무료로 제약없이 사용 가능하답니다.",
-      "summaryKo": "주소 검색 창을 무료로 붙이는 카카오 우편번호 서비스",
+      "summary": "주소 검색 창을 무료로 붙이는 카카오 우편번호 서비스",
       "written": "codeshopper",
       "url": "https://postcode.map.daum.net/guide",
       "source": {
@@ -1590,8 +1595,7 @@
       ],
       "preview": {
         "type": "api",
-        "auth": "none",
-        "summarySource": "https://postcode.map.daum.net/guide"
+        "auth": "none"
       },
       "use": {
         "docs": "https://postcode.map.daum.net/guide"
@@ -1693,11 +1697,9 @@
         "auth": "apiKey",
         "keyServerSide": true,
         "pricingUrl": "https://www.deepl.com/pro-api",
-        "sdk": "deepl-node",
         "summarySource": "https://www.deepl.com/pro-api"
       },
       "use": {
-        "install": "npm install deepl-node",
         "docs": "https://developers.deepl.com/docs"
       },
       "fetchedAt": "2026-10-14",
@@ -1847,6 +1849,9 @@
         "name": "docs.exa.ai",
         "url": "https://docs.exa.ai"
       },
+      "metrics": {
+        "downloads": 1617890
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -1855,7 +1860,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-06",
+        "downloadsOf": "npm:exa-js",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Get up to $15,000 in free credits.",
         "keyServerSide": true,
         "pricingUrl": "https://exa.ai/pricing",
@@ -1866,10 +1872,7 @@
         "install": "npm install exa-js",
         "docs": "https://docs.exa.ai"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:face-plus-plus",
@@ -1981,6 +1984,9 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/auth"
       },
+      "metrics": {
+        "downloads": 16941382
+      },
       "tags": [
         "auth-cloud-iam",
         "firebase"
@@ -1988,6 +1994,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey (public) / service account",
+        "downloadsOf": "npm:firebase",
         "pricingUrl": "https://firebase.google.com/pricing",
         "sdk": "firebase",
         "summarySource": "https://firebase.google.com/docs/auth"
@@ -1996,10 +2003,7 @@
         "install": "npm install firebase",
         "docs": "https://firebase.google.com/docs/auth"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:firebase-cloud-messaging",
@@ -2014,6 +2018,9 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/cloud-messaging"
       },
+      "metrics": {
+        "downloads": 15997428
+      },
       "tags": [
         "auth-oauth",
         "push",
@@ -2022,6 +2029,7 @@
       "preview": {
         "type": "api",
         "auth": "service account (OAuth)",
+        "downloadsOf": "npm:firebase-admin",
         "keyServerSide": true,
         "sdk": "firebase-admin",
         "summarySource": "https://firebase.google.com/docs/cloud-messaging"
@@ -2030,10 +2038,7 @@
         "install": "npm install firebase-admin",
         "docs": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:firecrawl",
@@ -3113,8 +3118,7 @@
       "name": "카카오 로컬 API",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "이 문서는 로컬(Local) API 구현 방법을 소개합니다.",
-      "summaryKo": "주소 검색·좌표 변환·장소 검색을 하는 카카오 로컬 API",
+      "summary": "주소 검색·좌표 변환·장소 검색을 하는 카카오 로컬 API",
       "written": "codeshopper",
       "url": "https://developers.kakao.com/docs/latest/ko/local/dev-guide",
       "source": {
@@ -3130,8 +3134,7 @@
       "preview": {
         "type": "api",
         "auth": "REST API key",
-        "keyServerSide": true,
-        "summarySource": "https://developers.kakao.com/docs/latest/ko/local/dev-guide"
+        "keyServerSide": true
       },
       "use": {
         "docs": "https://developers.kakao.com/docs/latest/ko/local/dev-guide"
@@ -3600,9 +3603,6 @@
         "name": "docs.lumalabs.ai",
         "url": "https://docs.lumalabs.ai"
       },
-      "metrics": {
-        "downloads": 17270
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -3611,7 +3611,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:lumaai",
         "keyServerSide": true,
         "pricingUrl": "https://lumalabs.ai/api/pricing",
         "sdk": "lumaai",
@@ -3621,7 +3620,10 @@
         "install": "npm install lumaai",
         "docs": "https://docs.lumalabs.ai"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 100000
+      }
     },
     {
       "id": "official:mailchimp-transactional",
@@ -4481,6 +4483,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/speech-to-text"
       },
+      "metrics": {
+        "downloads": 68717269
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4489,6 +4494,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4498,10 +4504,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/speech-to-text"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-embeddings",
@@ -4516,6 +4519,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/embeddings"
       },
+      "metrics": {
+        "downloads": 68717269
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4524,6 +4530,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4533,10 +4540,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/embeddings"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-images",
@@ -4551,6 +4555,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/image-generation"
       },
+      "metrics": {
+        "downloads": 68717269
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4559,6 +4566,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4568,10 +4576,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/image-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-video",
@@ -4586,6 +4591,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/video-generation"
       },
+      "metrics": {
+        "downloads": 68717269
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4594,6 +4602,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4603,10 +4612,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/video-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openrouteservice",
@@ -4874,7 +4880,7 @@
       "name": "Picsart Creative APIs",
       "kind": "ai-image",
       "category": "api",
-      "summary": "One API for 260+ AI models: image, video, audio and LLMs, plus Picsart's own photo editing like background removal. SDK, REST, CLI, MCP and playground.",
+      "summary": "One API for 270+ AI models: image, video, audio and LLMs, plus Picsart's own photo editing like background removal. SDK, REST, CLI, MCP and playground.",
       "summaryKo": "사진 편집·배경 지우기·이미지 생성을 하는 Picsart API",
       "written": "codeshopper",
       "url": "https://picsart.io",
@@ -4911,6 +4917,9 @@
         "name": "plivo.com",
         "url": "https://www.plivo.com/docs/"
       },
+      "metrics": {
+        "downloads": 83281
+      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -4918,6 +4927,7 @@
       "preview": {
         "type": "api",
         "auth": "auth id / token",
+        "downloadsOf": "npm:plivo",
         "keyServerSide": true,
         "sdk": "plivo",
         "summarySource": "https://www.plivo.com"
@@ -4926,10 +4936,7 @@
         "install": "npm install plivo",
         "docs": "https://www.plivo.com/docs/"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:polar",
@@ -5050,9 +5057,6 @@
         "name": "postmarkapp.com",
         "url": "https://postmarkapp.com/developer"
       },
-      "metrics": {
-        "downloads": 1782197
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5061,8 +5065,7 @@
       "preview": {
         "type": "api",
         "auth": "server token",
-        "downloadsOf": "npm:postmark",
-        "freeTierCheckedAt": "2026-12-06",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Start Free Trial No Credit Card Required.",
         "keyServerSide": true,
         "pricingUrl": "https://postmarkapp.com/pricing",
@@ -5073,7 +5076,10 @@
         "install": "npm install postmark",
         "docs": "https://postmarkapp.com/developer"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:publicai",
@@ -5344,9 +5350,6 @@
         "name": "replicate.com",
         "url": "https://replicate.com/docs"
       },
-      "metrics": {
-        "downloads": 697885
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5355,7 +5358,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:replicate",
         "keyServerSide": true,
         "pricingUrl": "https://replicate.com/pricing",
         "sdk": "replicate",
@@ -5365,7 +5367,10 @@
         "install": "npm install replicate",
         "docs": "https://replicate.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 100000
+      }
     },
     {
       "id": "official:resemble",
@@ -5438,7 +5443,7 @@
       "name": "Retell AI",
       "kind": "ai-audio",
       "category": "api",
-      "summary": "Build and test AI voice agents for inbound and outbound calls. Book appointments, update Salesforce or HubSpot during calls, and transfer callers to your team.",
+      "summary": "Build, test, and deploy AI voice agents for inbound and outbound calls. Book appointments, qualify leads, and hand off to a human with full context.",
       "summaryKo": "전화 음성 상담 봇을 만드는 Retell AI API",
       "written": "codeshopper",
       "url": "https://www.retellai.com",
@@ -5447,7 +5452,7 @@
         "url": "https://docs.retellai.com"
       },
       "metrics": {
-        "downloads": 337922
+        "downloads": 335629
       },
       "tags": [
         "ai",
@@ -5458,7 +5463,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:retell-sdk",
-        "freeTierCheckedAt": "2026-12-07",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "Go live in minutes with $10 in free credits.",
         "keyServerSide": true,
         "pricingUrl": "https://www.retellai.com/pricing",
@@ -5712,6 +5717,9 @@
         "name": "runware.ai",
         "url": "https://runware.ai/docs"
       },
+      "metrics": {
+        "downloads": 5111
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5720,7 +5728,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-07",
+        "downloadsOf": "npm:@runware/sdk",
+        "freeTierCheckedAt": "2026-12-08",
         "freeTierQuote": "New users who sign up with a business email receive $2 in free credits to explore the platform and test various models.",
         "keyServerSide": true,
         "pricingUrl": "https://runware.ai/pricing",
@@ -5731,10 +5740,7 @@
         "install": "npm install @runware/sdk",
         "docs": "https://runware.ai/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:runway",
@@ -5749,6 +5755,9 @@
         "name": "docs.dev.runwayml.com",
         "url": "https://docs.dev.runwayml.com"
       },
+      "metrics": {
+        "downloads": 139265
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5757,6 +5766,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:@runwayml/sdk",
         "keyServerSide": true,
         "pricingUrl": "https://docs.dev.runwayml.com/guides/pricing/",
         "sdk": "@runwayml/sdk",
@@ -5766,10 +5776,7 @@
         "install": "npm install @runwayml/sdk",
         "docs": "https://docs.dev.runwayml.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:scrapingbee",
@@ -5824,8 +5831,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-11-10",
-        "freeTierQuote": "Sign up for 100 free requests.",
+        "freeTierCheckedAt": "2026-12-08",
+        "freeTierQuote": "Sign up for 100 free searches.",
         "keyServerSide": true,
         "pricingUrl": "https://www.searchapi.io/pricing",
         "summarySource": "https://www.searchapi.io"
@@ -5851,6 +5858,9 @@
         "name": "twilio.com",
         "url": "https://www.twilio.com/docs/sendgrid"
       },
+      "metrics": {
+        "downloads": 7333884
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5859,6 +5869,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:@sendgrid/mail",
         "keyServerSide": true,
         "sdk": "@sendgrid/mail",
         "summarySource": "https://sendgrid.com"
@@ -5867,10 +5878,7 @@
         "install": "npm install @sendgrid/mail",
         "docs": "https://www.twilio.com/docs/sendgrid"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:serpapi",
@@ -6053,6 +6061,9 @@
         "name": "docs.slack.dev",
         "url": "https://docs.slack.dev"
       },
+      "metrics": {
+        "downloads": 21980477
+      },
       "tags": [
         "auth-oauth",
         "chat",
@@ -6061,6 +6072,7 @@
       "preview": {
         "type": "api",
         "auth": "OAuth / bot token",
+        "downloadsOf": "npm:@slack/web-api",
         "keyServerSide": true,
         "sdk": "@slack/web-api"
       },
@@ -6068,10 +6080,7 @@
         "install": "npm install @slack/web-api",
         "docs": "https://docs.slack.dev"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:smallest-ai",
@@ -6248,9 +6257,6 @@
         "name": "developer.squareup.com",
         "url": "https://developer.squareup.com/docs"
       },
-      "metrics": {
-        "downloads": 558364
-      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -6258,7 +6264,6 @@
       "preview": {
         "type": "api",
         "auth": "access token / OAuth",
-        "downloadsOf": "npm:square",
         "keyServerSide": true,
         "sdk": "square",
         "summarySource": "https://developer.squareup.com"
@@ -6267,7 +6272,10 @@
         "install": "npm install square",
         "docs": "https://developer.squareup.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:stability-ai",
@@ -6645,9 +6653,6 @@
         "name": "developers.telnyx.com",
         "url": "https://developers.telnyx.com"
       },
-      "metrics": {
-        "downloads": 615334
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -6655,7 +6660,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:telnyx",
         "keyServerSide": true,
         "sdk": "telnyx",
         "summarySource": "https://telnyx.com"
@@ -6664,7 +6668,10 @@
         "install": "npm install telnyx",
         "docs": "https://developers.telnyx.com"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:tencent-hunyuan",
@@ -7263,7 +7270,7 @@
       "category": "api",
       "summary": "채용·직업훈련 정보를 주는 고용노동부 고용24 API",
       "written": "codeshopper",
-      "url": "https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do",
+      "url": "https://www.work24.go.kr",
       "source": {
         "name": "work24.go.kr",
         "url": "https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do"
@@ -7333,6 +7340,9 @@
         "name": "dev.writer.com",
         "url": "https://dev.writer.com"
       },
+      "metrics": {
+        "downloads": 9595
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -7341,6 +7351,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:writer-sdk",
         "keyServerSide": true,
         "pricingUrl": "https://writer.com/pricing/",
         "sdk": "writer-sdk",

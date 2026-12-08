@@ -4,11 +4,11 @@
     "name": "Registry of Open Data on AWS",
     "url": "https://registry.opendata.aws/",
     "license": "Registry entries from awslabs/open-data-registry (Apache-2.0 registry repository); each dataset keeps the license named by its provider.",
-    "total": 1508,
+    "total": 1511,
     "cut": "폐기(Deprecated) 0개 제외"
   },
-  "fetchedAt": "2026-12-01",
-  "count": 1501,
+  "fetchedAt": "2026-12-08",
+  "count": 1504,
   "items": [
     {
       "id": "aws-open-data:1000-genomes",
@@ -17929,6 +17929,40 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "aws-open-data:infectomics-imaging",
+      "name": "Infectomics Imaging",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "Infectomics Imaging is a live-cell imaging atlas of how cell and organelle morphology change during viral infection. It is one of three parts of the infectomics resource: the Organelle Box cell lines, this imaging release, and DynaCell, the deep learning framework that profiles and aligns the…",
+      "url": "https://registry.opendata.aws/infectomics-imaging/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "license": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)",
+      "tags": [
+        "aws",
+        "aws-pds",
+        "biology",
+        "cell-biology",
+        "cell-imaging",
+        "fluorescence-imaging",
+        "life-sciences",
+        "light-sheet-microscopy",
+        "volumetric-imaging"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "managedBy": "Biohub",
+        "updateFrequency": "As needed - future releases will add acquisitions and single-cell embeddings."
+      },
+      "use": {
+        "docs": "https://biohub.github.io/infectomics-atlas/"
+      },
+      "fetchedAt": "2026-12-08"
+    },
+    {
       "id": "aws-open-data:inipdmsa",
       "name": "Safety and Preliminary Efficacy of Intranasal Insulin for Cognitive Impairment",
       "kind": "open-data",
@@ -20362,6 +20396,40 @@
         "docs": "https://megascenes.github.io"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "aws-open-data:mesa-mars-dem",
+      "name": "MESA - Mars Elevation from Shading and Altimetry, an 18 m global digital elevation model of Mars",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "MESA (Mars Elevation from Shading and Altimetry) is a global digital elevation model (DEM) of Mars on an 18 m grid. Elevation is predicted from single Context Camera (CTX) images by a neural network trained on 2,817 CTX stereo DEMs.",
+      "url": "https://registry.opendata.aws/mesa-mars-dem/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "aws",
+        "aws-pds",
+        "dem",
+        "dtm",
+        "elevation",
+        "geospatial",
+        "mapping",
+        "planetary",
+        "satellite-imagery"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "Creative Commons Attribution 4.0 International (CC BY 4.0). MESA is a derived product made at MIT. The input data (MRO CTX images, MOLA altimetry) are NASA Planetary Data System products in the public domain.",
+        "managedBy": "Planetary DEMs, Perron Group and Gaia Lab, Massachusetts Institute of Technology",
+        "updateFrequency": "Static. A new version is published when the model or the mosaic changes. Versions are kept under separate prefixes. Earlier versions are not removed without notice."
+      },
+      "use": {
+        "docs": "https://github.com/planetarydems/open-data-examples/tree/main/mesa"
+      },
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "aws-open-data:met-office-bpf-global-gridded-percentiles",
@@ -44221,6 +44289,40 @@
         "docs": "https://wikisum.s3.amazonaws.com/README.txt"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "aws-open-data:wildlife-network-wdx",
+      "name": "Wildlife Network Open Wildlife Detections (Wildlife Detection Exchange, WDX)",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "Wildlife Network is a free, open live map of wildlife detections from community acoustic stations (BirdNET-Pi, BirdNET-Go, the open-hardware Wildlife Network Base), AI-classified camera traps and citizen science (iNaturalist, GBIF, OBIS), covering more than 23,000 sensors and about 52,000 species…",
+      "url": "https://registry.opendata.aws/wildlife-network-wdx/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "acoustics",
+        "aws",
+        "aws-pds",
+        "biodiversity",
+        "climate",
+        "conservation",
+        "environmental",
+        "geospatial",
+        "wildlife"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "Each record carries its own SPDX licence: CC BY 4.0 for contributed WDX detections and derived aggregates; iNaturalist and GBIF records keep their source licences. CC0 and CC BY records are in the main prefixes; CC BY-NC records are kept separately under the noncommercial/ prefix.",
+        "managedBy": "Wildlife Network",
+        "updateFrequency": "Weekly snapshots (Mondays, UTC), with a full re-export when the WDX schema version changes"
+      },
+      "use": {
+        "docs": "https://github.com/arunrajiah/open-data-examples/blob/main/wildlife-network-wdx/README.md"
+      },
+      "fetchedAt": "2026-12-08"
     },
     {
       "id": "aws-open-data:wis2-global-cache",

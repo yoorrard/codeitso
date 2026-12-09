@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-08",
-  "count": 1066,
+  "fetchedAt": "2026-12-09",
+  "count": 1082,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -245,6 +245,29 @@
         "listCategory": "Sports & Fitness"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "marcelscruz:ackuna",
+      "name": "Ackuna",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Email infrastructure with an inbox API for AI agents: create inboxes, get replies by webhook and answer in thread. Also newsletters and an SMTP relay",
+      "url": "https://ackuna.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:adanos",
@@ -533,6 +556,30 @@
       "fetchedAt": "2026-11-05"
     },
     {
+      "id": "marcelscruz:agentsvc-io",
+      "name": "agentsvc.io",
+      "kind": "dev",
+      "category": "api",
+      "summary": "133 pay-per-call APIs for AI agents: web scraping and search, PDF/OCR, email verification, company checks, crypto data, LLM chat",
+      "url": "https://agentsvc.io",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
       "id": "marcelscruz:agingresearch",
       "name": "AgingResearch",
       "kind": "life",
@@ -555,6 +602,30 @@
         "listCategory": "Health"
       },
       "fetchedAt": "2026-11-03"
+    },
+    {
+      "id": "marcelscruz:ai-apps-that-work",
+      "name": "AI Apps That Work",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Free JSON tools for model prices, shutdown dates, cost per usable AI result, and A/B test sample sizing",
+      "url": "https://aiappsthatwork.com/connect#json-api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-none",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:ai-benchmark-index",
@@ -697,10 +768,7 @@
         "cors": "yes",
         "listCategory": "AI"
       },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:ai-sense",
@@ -2230,9 +2298,9 @@
         "cors": "yes",
         "listCategory": "Finance"
       },
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 50000
+        "siteRank": 10000
       }
     },
     {
@@ -3087,9 +3155,9 @@
         "cors": "yes",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-11-26",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 500000
+        "siteRank": 1000000
       }
     },
     {
@@ -3377,27 +3445,52 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:cabalspy",
-      "name": "CabalSpy",
-      "kind": "finance",
+      "id": "marcelscruz:bzzoiro-sports-data",
+      "name": "Bzzoiro Sports Data",
+      "kind": "life",
       "category": "api",
-      "summary": "Real-time KOL, smart money and whale wallet tracking across Solana, Ethereum, BNB Chain, Base and Robinhood Chain. 2,000+ labeled wallets, REST and WebSocket",
-      "url": "https://www.cabalspy.xyz/",
+      "summary": "Football, tennis, basketball, hockey, darts and esports: live scores, lineups, shot-level xG, player stats, bookmaker odds and predictions. Free football tier",
+      "url": "https://sports.bzzoiro.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
       },
       "tags": [
         "auth-apikey",
+        "cors",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
+      "id": "marcelscruz:cabalspy",
+      "name": "CabalSpy",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Real-time trades, holdings and PnL of 6,000+ labeled KOL, Smart Money and whale wallets on Solana, BNB, Base, Ethereum, Robinhood Chain and Elysium",
+      "url": "https://docs.cabalspy.xyz/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
         "cryptocurrency"
       ],
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "cors": "unknown",
+        "cors": "yes",
         "listCategory": "Cryptocurrency"
       },
-      "fetchedAt": "2026-10-23"
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:call-of-duty",
@@ -3796,10 +3889,7 @@
         "cors": "yes",
         "listCategory": "Science & Math"
       },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:cerulean",
@@ -4803,7 +4893,10 @@
         "cors": "no",
         "listCategory": "Documents & Productivity"
       },
-      "fetchedAt": "2026-11-18"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "marcelscruz:cookin",
@@ -5560,7 +5653,10 @@
         "cors": "unknown",
         "listCategory": "Weather"
       },
-      "fetchedAt": "2026-11-10"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:data-parliament-uk",
@@ -6723,30 +6819,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:edmedprices",
-      "name": "EDmedPrices",
-      "kind": "life",
-      "category": "api",
-      "summary": "Live US cash prices for erectile dysfunction medication (sildenafil, tadalafil, Viagra, Cialis) at online clinics and cash pharmacies, dated and compared per dose",
-      "url": "https://edmedprices.com/assistants",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "health"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Health"
-      },
-      "fetchedAt": "2026-12-08"
-    },
-    {
       "id": "marcelscruz:el-mapa-del-agua",
       "name": "El mapa del agua",
       "kind": "weather",
@@ -7027,6 +7099,30 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:european-public-holidays-business-days",
+      "name": "European Public Holidays & Business Days",
+      "kind": "business",
+      "category": "api",
+      "summary": "Public and bank holidays, substitute days and business-day math for 30 European countries and the 16 German states, 2020-2035. Free plan: 100 requests a month",
+      "url": "https://rapidapi.com/agebreak/api/european-public-holidays-business-days",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:eurorates",
@@ -9319,10 +9415,7 @@
         "cors": "unknown",
         "listCategory": "Weather"
       },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:gitguardian",
@@ -9346,6 +9439,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:globalvisions-agent-data",
+      "name": "GlobalVisions Agent Data",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Structured JSON feeds for SEC EDGAR, EU TED tenders, DeFiLlama, Polymarket, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA & CISA KEV",
+      "url": "https://globalvisions.it/agent-data/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:google-trends-explore",
@@ -9535,6 +9652,30 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-11-28"
+    },
+    {
+      "id": "marcelscruz:gurbani-soul",
+      "name": "Gurbani Soul",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi from Sri Guru Granth Sahib Ji, cited by Ang, with a SHA-256 check",
+      "url": "https://gurbanisoul.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "books",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Books"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:hackernews-node",
@@ -9884,6 +10025,30 @@
         "listCategory": "AI"
       },
       "fetchedAt": "2026-11-17"
+    },
+    {
+      "id": "marcelscruz:highseat",
+      "name": "Highseat",
+      "kind": "business",
+      "category": "api",
+      "summary": "Cookieless web analytics. Read visitors, pages, sources, goals, funnels and revenue for your sites",
+      "url": "https://highseat.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:hirelayer",
@@ -12870,10 +13035,7 @@
         "cors": "yes",
         "listCategory": "Email"
       },
-      "fetchedAt": "2026-10-27",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:mailtrap",
@@ -13379,6 +13541,30 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:mint",
+      "name": "Mint",
+      "kind": "media",
+      "category": "api",
+      "summary": "Generate, revise, and download GLB 3D models from text or images, plus a free CC0 3D catalog",
+      "url": "https://docs.mint.gg/developers/quickstart",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "art-design",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Art & Design"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:mirrorfly-chat-api",
@@ -13906,10 +14092,7 @@
         "cors": "unknown",
         "listCategory": "Video"
       },
-      "fetchedAt": "2026-11-10",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:mydentify",
@@ -14580,10 +14763,7 @@
         "cors": "unknown",
         "listCategory": "Documents & Productivity"
       },
-      "fetchedAt": "2026-11-12",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:oaio",
@@ -14638,7 +14818,7 @@
       "name": "Odds-API.io",
       "kind": "life",
       "category": "api",
-      "summary": "Pre-match and live betting odds from 450+ bookmakers across 34 sports over REST and WebSocket",
+      "summary": "Pre-match and live betting odds from 500+ bookmakers across 37 sports over REST and WebSocket",
       "url": "https://odds-api.io",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -14655,7 +14835,7 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-11-12"
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:oddsmagnet",
@@ -14989,6 +15169,30 @@
       "fetchedAt": "2026-11-25"
     },
     {
+      "id": "marcelscruz:onyxcine-pdf",
+      "name": "Onyxcine PDF",
+      "kind": "business",
+      "category": "api",
+      "summary": "Generate PDF invoices, AI reports, and OG cards from HTML, Markdown, URLs, or JSON templates with 50 free monthly renders",
+      "url": "https://onyxcine.com/pdf",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
       "id": "marcelscruz:open-bank-project",
       "name": "Open Bank Project",
       "kind": "finance",
@@ -15128,10 +15332,7 @@
         "cors": "unknown",
         "listCategory": "Government"
       },
-      "fetchedAt": "2026-11-10",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:openai",
@@ -16653,9 +16854,9 @@
         "cors": "yes",
         "listCategory": "Finance"
       },
-      "fetchedAt": "2026-11-10",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 5000
+        "siteRank": 10000
       }
     },
     {
@@ -18468,6 +18669,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:rytify",
+      "name": "rytify",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Verified facts with source, date and trust level on companies (LEI, headquarters), universities, species, genes, airports and official codes",
+      "url": "https://rytify.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
       "id": "marcelscruz:sabre-for-developers",
       "name": "Sabre for Developers",
       "kind": "maps",
@@ -18855,10 +19080,7 @@
         "cors": "no",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:screenshot-scout",
@@ -19291,10 +19513,7 @@
         "cors": "yes",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-11-10",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:sentino-personality-api",
@@ -19485,7 +19704,10 @@
         "cors": "yes",
         "listCategory": "Games & Comics"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:shager",
@@ -19603,6 +19825,29 @@
         "listCategory": "Tracking"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "marcelscruz:shopaipro",
+      "name": "ShopAIPro",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Hosted API for Codex CLI with paid five-hour access and prepaid API credits",
+      "url": "https://shopaipro.tech/en/codex-ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:shopee",
@@ -20033,6 +20278,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:skylink",
+      "name": "SkyLink",
+      "kind": "maps",
+      "category": "api",
+      "summary": "ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned REST API",
+      "url": "https://skylinkapi.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
       "id": "marcelscruz:slashyear",
       "name": "SlashYear",
       "kind": "open-data",
@@ -20396,6 +20664,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:socialfaktory",
+      "name": "SocialFaktory",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Write posts in a brand's voice, make short videos, then schedule and publish them on 8 social channels and read the results",
+      "url": "https://www.socialfaktory.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-09"
+    },
+    {
       "id": "marcelscruz:socialscrape",
       "name": "SocialScrape",
       "kind": "dev",
@@ -20417,6 +20709,29 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-11-14"
+    },
+    {
+      "id": "marcelscruz:socialtap",
+      "name": "SocialTap",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, in one schema, plus an MCP server",
+      "url": "https://socialtap.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:sodax",
@@ -20865,9 +21180,9 @@
         "cors": "unknown",
         "listCategory": "Podcasts"
       },
-      "fetchedAt": "2026-11-10",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 5000
+        "siteRank": 1000
       }
     },
     {
@@ -21365,7 +21680,10 @@
         "cors": "yes",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:supernatural-quotes",
@@ -21645,10 +21963,7 @@
         "cors": "yes",
         "listCategory": "Personality"
       },
-      "fetchedAt": "2026-11-28",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:tcgapi",
@@ -22128,7 +22443,10 @@
         "cors": "no",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:tickermint",
@@ -22297,9 +22615,9 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-11-10",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 1000000
+        "siteRank": 500000
       }
     },
     {
@@ -23276,7 +23594,10 @@
         "cors": "yes",
         "listCategory": "Social"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:upres",
@@ -23323,10 +23644,7 @@
         "cors": "yes",
         "listCategory": "Development"
       },
-      "fetchedAt": "2026-10-20",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:url-to-markdown",
@@ -23753,7 +24071,10 @@
         "cors": "no",
         "listCategory": "Events"
       },
-      "fetchedAt": "2026-11-30"
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "marcelscruz:veriapi-pro",
@@ -24827,9 +25148,9 @@
         "cors": "unknown",
         "listCategory": "Games & Comics"
       },
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-12-09",
       "metrics": {
-        "siteRank": 500000
+        "siteRank": 1000000
       }
     },
     {
@@ -25044,6 +25365,29 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-10-26"
+    },
+    {
+      "id": "marcelscruz:xrechnung-pro",
+      "name": "XRechnung Pro",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Create and validate German e-invoices (XRechnung, ZUGFeRD) with the official KoSIT validator, free tier without key",
+      "url": "https://xrechnung-pro.de",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "data-validation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Data Validation"
+      },
+      "fetchedAt": "2026-12-09"
     },
     {
       "id": "marcelscruz:yamline",
@@ -25283,6 +25627,33 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:zernio",
+      "name": "Zernio",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics",
+      "url": "https://zernio.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-09",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "marcelscruz:zillapi",

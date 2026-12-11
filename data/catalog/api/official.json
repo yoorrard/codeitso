@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-11",
   "count": 225,
   "items": [
     {
@@ -622,9 +622,6 @@
         "name": "learn.microsoft.com",
         "url": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
-      "metrics": {
-        "downloads": 812577
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -633,8 +630,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / Entra ID",
-        "downloadsOf": "npm:microsoft-cognitiveservices-speech-sdk",
-        "freeTierCheckedAt": "2026-12-10",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "Real-time Transcription: 5 audio hours free per month2.",
         "keyServerSide": true,
         "pricingUrl": "https://azure.microsoft.com/pricing/details/cognitive-services/speech-services/",
@@ -645,7 +641,10 @@
         "install": "npm install microsoft-cognitiveservices-speech-sdk",
         "docs": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:azure-translator",
@@ -688,9 +687,10 @@
       "name": "Baichuan API",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "Baichuan 모델 API (중국)",
+      "summary": "百川大模型系列API，支持搜索增强+企业知识库，实现互联网实时信息+企业完整知识的融合，并能最多支持192k上下文窗口，解决大部分定制化场景。",
+      "summaryKo": "Baichuan 모델 API (중국)",
       "written": "codeshopper",
-      "url": "https://platform.baichuan-ai.com/docs/api",
+      "url": "https://platform.baichuan-ai.com",
       "source": {
         "name": "platform.baichuan-ai.com",
         "url": "https://platform.baichuan-ai.com/docs/api"
@@ -704,7 +704,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "keyServerSide": true
+        "keyServerSide": true,
+        "summarySource": "https://platform.baichuan-ai.com"
       },
       "use": {
         "docs": "https://platform.baichuan-ai.com/docs/api"
@@ -749,7 +750,7 @@
       "name": "Black Forest Labs API (FLUX)",
       "kind": "ai-image",
       "category": "api",
-      "summary": "Black Forest Labs is building visual intelligence: models that understand, reason, and act in the world. Use FLUX models via our API.",
+      "summary": "One foundation that understands how the world works, applied to creative tools and the robots we deploy in factories. FLUX models for image and video generation and editing, by API, in FLUX Studio or licensed to self-host.",
       "summaryKo": "FLUX 모델로 이미지를 만들고 고치는 Black Forest Labs API",
       "written": "codeshopper",
       "url": "https://bfl.ai",
@@ -1020,7 +1021,7 @@
         "url": "https://docs.browserbase.com"
       },
       "metrics": {
-        "downloads": 3446238
+        "downloads": 3839291
       },
       "tags": [
         "ai",
@@ -1031,7 +1032,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@browserbasehq/sdk",
-        "freeTierCheckedAt": "2026-12-06",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "Browserbase Pricing: Free, $20, $99, or Custom",
         "keyServerSide": true,
         "pricingUrl": "https://www.browserbase.com/pricing",
@@ -1215,7 +1216,7 @@
       "name": "Clerk",
       "kind": "auth-security",
       "category": "api",
-      "summary": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and “The Modern Web”.",
+      "summary": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
       "summaryKo": "로그인 화면과 회원 관리를 붙이는 Clerk",
       "written": "codeshopper",
       "url": "https://clerk.com",
@@ -1224,7 +1225,7 @@
         "url": "https://clerk.com/docs"
       },
       "metrics": {
-        "downloads": 8270363
+        "downloads": 8509835
       },
       "tags": [
         "auth-apikey",
@@ -1234,7 +1235,7 @@
         "type": "api",
         "auth": "secret key",
         "downloadsOf": "npm:@clerk/backend",
-        "freeTierCheckedAt": "2026-12-06",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "Pricing — Free Up to 50K Users",
         "keyServerSide": true,
         "pricingUrl": "https://clerk.com/pricing",
@@ -1976,9 +1977,6 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/auth"
       },
-      "metrics": {
-        "downloads": 17078375
-      },
       "tags": [
         "auth-cloud-iam",
         "firebase"
@@ -1986,7 +1984,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey (public) / service account",
-        "downloadsOf": "npm:firebase",
         "pricingUrl": "https://firebase.google.com/pricing",
         "sdk": "firebase",
         "summarySource": "https://firebase.google.com/docs/auth"
@@ -1995,7 +1992,10 @@
         "install": "npm install firebase",
         "docs": "https://firebase.google.com/docs/auth"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:firebase-cloud-messaging",
@@ -2010,9 +2010,6 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "metrics": {
-        "downloads": 16189737
-      },
       "tags": [
         "auth-oauth",
         "push",
@@ -2021,7 +2018,6 @@
       "preview": {
         "type": "api",
         "auth": "service account (OAuth)",
-        "downloadsOf": "npm:firebase-admin",
         "keyServerSide": true,
         "sdk": "firebase-admin",
         "summarySource": "https://firebase.google.com/docs/cloud-messaging"
@@ -2030,7 +2026,10 @@
         "install": "npm install firebase-admin",
         "docs": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:firecrawl",
@@ -2046,7 +2045,7 @@
         "url": "https://docs.firecrawl.dev"
       },
       "metrics": {
-        "downloads": 1464446
+        "downloads": 1618291
       },
       "tags": [
         "ai",
@@ -2057,7 +2056,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@mendable/firecrawl-js",
-        "freeTierCheckedAt": "2026-12-07",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "Free tier1,000 credits every month, refreshed monthly, no credit card required..",
         "keyServerSide": true,
         "pricingUrl": "https://www.firecrawl.dev/pricing",
@@ -2551,7 +2550,7 @@
         "url": "https://cloud.google.com/natural-language/docs"
       },
       "metrics": {
-        "downloads": 86171
+        "downloads": 97516
       },
       "tags": [
         "ai",
@@ -2775,7 +2774,7 @@
       "name": "Hume AI API",
       "kind": "ai-audio",
       "category": "api",
-      "summary": "Hume helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
+      "summary": "Hume AI helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
       "summaryKo": "감정을 담은 음성 합성과 음성 대화를 하는 Hume AI API",
       "written": "codeshopper",
       "url": "https://www.hume.ai",
@@ -3703,6 +3702,9 @@
         "name": "dev.mailjet.com",
         "url": "https://dev.mailjet.com"
       },
+      "metrics": {
+        "downloads": 270665
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3711,6 +3713,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
+        "downloadsOf": "npm:node-mailjet",
         "keyServerSide": true,
         "pricingUrl": "https://www.mailjet.com/pricing/",
         "sdk": "node-mailjet",
@@ -3720,10 +3723,7 @@
         "install": "npm install node-mailjet",
         "docs": "https://dev.mailjet.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mapbox",
@@ -4472,6 +4472,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/speech-to-text"
       },
+      "metrics": {
+        "downloads": 68964379
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4480,6 +4483,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4489,10 +4493,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/speech-to-text"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-embeddings",
@@ -4507,6 +4508,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/embeddings"
       },
+      "metrics": {
+        "downloads": 68964379
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4515,6 +4519,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4524,10 +4529,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/embeddings"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-images",
@@ -4542,6 +4544,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/image-generation"
       },
+      "metrics": {
+        "downloads": 68964379
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4550,6 +4555,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4559,10 +4565,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/image-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-video",
@@ -4577,6 +4580,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/video-generation"
       },
+      "metrics": {
+        "downloads": 68964379
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4585,6 +4591,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4594,10 +4601,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/video-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openrouteservice",
@@ -4902,9 +4906,6 @@
         "name": "plivo.com",
         "url": "https://www.plivo.com/docs/"
       },
-      "metrics": {
-        "downloads": 83281
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -4912,7 +4913,6 @@
       "preview": {
         "type": "api",
         "auth": "auth id / token",
-        "downloadsOf": "npm:plivo",
         "keyServerSide": true,
         "sdk": "plivo",
         "summarySource": "https://www.plivo.com"
@@ -4921,7 +4921,10 @@
         "install": "npm install plivo",
         "docs": "https://www.plivo.com/docs/"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:polar",
@@ -4971,9 +4974,6 @@
         "name": "portkey.ai",
         "url": "https://portkey.ai/docs"
       },
-      "metrics": {
-        "downloads": 262836
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4982,7 +4982,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:portkey-ai",
         "keyServerSide": true,
         "pricingUrl": "https://portkey.ai/pricing",
         "sdk": "portkey-ai",
@@ -5336,9 +5335,6 @@
         "name": "replicate.com",
         "url": "https://replicate.com/docs"
       },
-      "metrics": {
-        "downloads": 736727
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5347,7 +5343,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:replicate",
         "keyServerSide": true,
         "pricingUrl": "https://replicate.com/pricing",
         "sdk": "replicate",
@@ -5357,7 +5352,10 @@
         "install": "npm install replicate",
         "docs": "https://replicate.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:resemble",
@@ -5402,9 +5400,6 @@
         "name": "resend.com",
         "url": "https://resend.com/docs"
       },
-      "metrics": {
-        "downloads": 17079599
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5413,7 +5408,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:resend",
         "keyServerSide": true,
         "pricingUrl": "https://resend.com/pricing",
         "sdk": "resend",
@@ -5423,7 +5417,10 @@
         "install": "npm install resend",
         "docs": "https://resend.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:retell",
@@ -5704,9 +5701,6 @@
         "name": "runware.ai",
         "url": "https://runware.ai/docs"
       },
-      "metrics": {
-        "downloads": 5736
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5715,8 +5709,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@runware/sdk",
-        "freeTierCheckedAt": "2026-12-10",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "New users who sign up with a business email receive $2 in free credits to explore the platform and test various models.",
         "keyServerSide": true,
         "pricingUrl": "https://runware.ai/pricing",
@@ -5727,7 +5720,10 @@
         "install": "npm install @runware/sdk",
         "docs": "https://runware.ai/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:runway",
@@ -6045,9 +6041,6 @@
         "name": "docs.slack.dev",
         "url": "https://docs.slack.dev"
       },
-      "metrics": {
-        "downloads": 21980477
-      },
       "tags": [
         "auth-oauth",
         "chat",
@@ -6056,7 +6049,6 @@
       "preview": {
         "type": "api",
         "auth": "OAuth / bot token",
-        "downloadsOf": "npm:@slack/web-api",
         "keyServerSide": true,
         "sdk": "@slack/web-api"
       },
@@ -6064,7 +6056,10 @@
         "install": "npm install @slack/web-api",
         "docs": "https://docs.slack.dev"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:smallest-ai",
@@ -6108,6 +6103,9 @@
         "name": "solapi.com",
         "url": "https://solapi.com/developers"
       },
+      "metrics": {
+        "downloads": 41558
+      },
       "tags": [
         "auth-apikey",
         "messaging",
@@ -6117,6 +6115,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
+        "downloadsOf": "npm:solapi",
         "keyServerSide": true,
         "sdk": "solapi",
         "summarySource": "https://solapi.com"
@@ -6237,6 +6236,9 @@
         "name": "developer.squareup.com",
         "url": "https://developer.squareup.com/docs"
       },
+      "metrics": {
+        "downloads": 577998
+      },
       "tags": [
         "auth-oauth",
         "server-key"
@@ -6244,6 +6246,7 @@
       "preview": {
         "type": "api",
         "auth": "access token / OAuth",
+        "downloadsOf": "npm:square",
         "keyServerSide": true,
         "sdk": "square",
         "summarySource": "https://developer.squareup.com"
@@ -6252,10 +6255,7 @@
         "install": "npm install square",
         "docs": "https://developer.squareup.com/docs"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:stability-ai",
@@ -6427,9 +6427,6 @@
         "name": "stytch.com",
         "url": "https://stytch.com/docs"
       },
-      "metrics": {
-        "downloads": 383537
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -6437,8 +6434,7 @@
       "preview": {
         "type": "api",
         "auth": "project id / secret",
-        "downloadsOf": "npm:stytch",
-        "freeTierCheckedAt": "2026-12-07",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "If you surpass the 10,000 MAUs, 5 SSO or SCIM connections, 1000 M2M tokens, or 10,000 fingerprints included in our free tier, you'll pay for only what you use at the rates outlined above.",
         "keyServerSide": true,
         "pricingUrl": "https://stytch.com/pricing",
@@ -7159,7 +7155,7 @@
         "url": "https://docs.voyageai.com"
       },
       "metrics": {
-        "downloads": 340294
+        "downloads": 376319
       },
       "tags": [
         "ai",
@@ -7170,7 +7166,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:voyageai",
-        "freeTierCheckedAt": "2026-12-06",
+        "freeTierCheckedAt": "2026-12-11",
         "freeTierQuote": "The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, and voyage-code-4, or the first 50 million tokens for voyage-finance-2, and voyage-law-2are free for every account.",
         "keyServerSide": true,
         "pricingUrl": "https://docs.voyageai.com/docs/pricing",

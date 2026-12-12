@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-11",
-  "count": 2606,
+  "fetchedAt": "2026-12-12",
+  "count": 2633,
   "items": [
     {
       "id": "public-apis:0x",
@@ -3605,6 +3605,32 @@
       }
     },
     {
+      "id": "public-apis:asianscore",
+      "name": "AsianScore",
+      "kind": "life",
+      "category": "api",
+      "summary": "Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores",
+      "url": "https://github.com/AIYIXIU/asianscore-xg-ledger-dataset",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:assinafy",
       "name": "Assinafy",
       "kind": "business",
@@ -4820,6 +4846,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-12-11"
+    },
+    {
+      "id": "public-apis:basketlog",
+      "name": "Basketlog",
+      "kind": "life",
+      "category": "api",
+      "summary": "Pre-game NBA win probabilities and projected scores for every game, plus season CSV history",
+      "url": "https://basketlog-app.com/en/app/donnees",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:battle-net",
@@ -7142,6 +7194,31 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:brazilian-license-plate-reader",
+      "name": "Brazilian License Plate Reader",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings",
+      "url": "https://placas.caldeiralab.dev.br/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "https",
+        "vehicle"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Vehicle"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:brazilian-vehicles-and-prices",
@@ -14443,6 +14520,32 @@
       }
     },
     {
+      "id": "public-apis:daily-digest",
+      "name": "Daily Digest",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines",
+      "url": "https://dailydigest.com/developers/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "news"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "News"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:daily-food-recalls",
       "name": "Daily Food Recalls",
       "kind": "life",
@@ -15527,6 +15630,32 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:devseed",
+      "name": "DevSeed",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation",
+      "url": "https://www.devseedapi.com/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "test-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Test Data"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:diagrams-so",
@@ -19257,6 +19386,34 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:fake-email",
+      "name": "Fake Email",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link",
+      "url": "https://fake-email.pro/api/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-12",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "public-apis:fakejson",
@@ -23987,6 +24144,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:glowjakt",
+      "name": "Glowjakt",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN",
+      "url": "https://glowjakt.se/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:gmail",
       "name": "Gmail",
       "kind": "business",
@@ -26732,6 +26915,32 @@
       "metrics": {
         "siteRank": 50000
       }
+    },
+    {
+      "id": "public-apis:horizon-pulse",
+      "name": "Horizon Pulse",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Pay-per-call APIs for AI agents via x402, with no signup or API key",
+      "url": "https://horizonpulse.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:host-io",
@@ -35811,6 +36020,32 @@
         "listCategory": "Video"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:medhya-recipes",
+      "name": "Medhya Recipes",
+      "kind": "life",
+      "category": "api",
+      "summary": "Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans",
+      "url": "https://nourish.getmedhya.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "food-drink",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:mediacraft-ai",
@@ -45256,6 +45491,32 @@
       "fetchedAt": "2026-10-29"
     },
     {
+      "id": "public-apis:perpguard",
+      "name": "PerpGuard",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Hyperliquid open interest near its liquidation price, by asset, with sample coverage",
+      "url": "https://perpguard.com/partners#free-feed",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:personality-fyi",
       "name": "Personality.fyi",
       "kind": "entertainment",
@@ -48911,6 +49172,35 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:quranenc",
+      "name": "QuranEnc",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Multilingual Quran verse translations, explanations, and audio",
+      "url": "https://quranenc.com/en/home/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "books",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Books"
+      },
+      "fetchedAt": "2026-12-12",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "public-apis:qweather",
       "name": "QWeather",
       "kind": "weather",
@@ -49739,6 +50029,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:reachout",
+      "name": "Reachout",
+      "kind": "life",
+      "category": "api",
+      "summary": "Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score",
+      "url": "https://reachout.kurtrasmussen.com/api/v1/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:readark",
       "name": "Readark",
       "kind": "entertainment",
@@ -50289,6 +50605,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:registry-pages",
+      "name": "Registry Pages",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check",
+      "url": "https://registrypages.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:regulations-gov",
       "name": "Regulations.gov",
       "kind": "open-data",
@@ -50422,6 +50764,32 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "public-apis:remove-ac",
+      "name": "remove.ac",
+      "kind": "media",
+      "category": "api",
+      "summary": "Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API",
+      "url": "https://remove.ac/api-info",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "photography"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Photography"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:renderly",
@@ -51774,6 +52142,32 @@
       "fetchedAt": "2026-10-30"
     },
     {
+      "id": "public-apis:sam-gov",
+      "name": "SAM Gov",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier",
+      "url": "https://samgovapi.io/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:sampuli",
       "name": "Sampuli",
       "kind": "dev",
@@ -51823,6 +52217,35 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-11-05"
+    },
+    {
+      "id": "public-apis:sapling",
+      "name": "Sapling",
+      "kind": "text",
+      "category": "api",
+      "summary": "Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs",
+      "url": "https://sapling.ai/docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "text-analysis"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Text Analysis"
+      },
+      "fetchedAt": "2026-12-12",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:satnogs",
@@ -53124,6 +53547,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:serpent",
+      "name": "Serpent",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start",
+      "url": "https://apiserpent.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:serpkite",
       "name": "SerpKite",
       "kind": "dev",
@@ -53201,6 +53649,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:serverroam",
+      "name": "ServerRoam",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Live player counts, votes and tags of Minecraft, FiveM and RedM servers",
+      "url": "https://serverroam.com/developers/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:share",
@@ -53569,6 +54043,31 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-11-13"
+    },
+    {
+      "id": "public-apis:shortsync",
+      "name": "ShortSync",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more",
+      "url": "https://www.shortsync.app/docs/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:shotanvil",
@@ -53985,6 +54484,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:siz-la",
+      "name": "siz.la",
+      "kind": "dev",
+      "category": "api",
+      "summary": "URL shortener with QR codes, link-in-bio pages and click stats",
+      "url": "https://siz.la/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "url-shorteners"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "URL Shorteners"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:skybiometry",
@@ -55706,6 +56231,32 @@
         "listCategory": "Environment"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:sscc-pro-vision",
+      "name": "SSCC Pro Vision",
+      "kind": "maps",
+      "category": "api",
+      "summary": "GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction",
+      "url": "https://pormenores.net/sscc/sscc-api-guide.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:ssl-domain-health-check",
@@ -60491,6 +61042,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:totality-exercise",
+      "name": "Totality Exercise",
+      "kind": "life",
+      "category": "api",
+      "summary": "Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos",
+      "url": "https://totality360.com.au/api.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:totalshiftleft-sandbox",
       "name": "TotalShiftLeft Sandbox",
       "kind": "dev",
@@ -62294,6 +62871,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:tronenergyfrog",
+      "name": "TronEnergyFrog",
+      "kind": "finance",
+      "category": "api",
+      "summary": "TRON Energy rental prices with 7-day history and the TRX burn they replace",
+      "url": "https://api.tronenergyfrog.com/v1/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:tronorb",
       "name": "TronOrb",
       "kind": "finance",
@@ -62373,6 +62975,32 @@
         "listCategory": "Health"
       },
       "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "public-apis:trustedrouter",
+      "name": "TrustedRouter",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier",
+      "url": "https://trustedrouter.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:trustgate",
@@ -65564,6 +66192,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:vietnamese-food",
+      "name": "Vietnamese Food",
+      "kind": "life",
+      "category": "api",
+      "summary": "Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes",
+      "url": "https://github.com/dangduycuong/vietnamese-food-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "food-drink",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:village",
       "name": "Village",
       "kind": "business",
@@ -67504,6 +68158,32 @@
       }
     },
     {
+      "id": "public-apis:who-got-hacked",
+      "name": "Who Got Hacked",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Breach records from US regulator filings and Have I Been Pwned, by organization or domain",
+      "url": "https://whogothacked.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "public-apis:wikidata",
       "name": "Wikidata",
       "kind": "open-data",
@@ -68793,6 +69473,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-24"
+    },
+    {
+      "id": "public-apis:zahab-today",
+      "name": "Zahab Today",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan",
+      "url": "https://www.zahabtoday.com/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "public-apis:zelothorn",

@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-11",
-  "count": 1120,
+  "fetchedAt": "2026-12-12",
+  "count": 1136,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -937,6 +937,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:airub",
+      "name": "airub",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI-, Anthropic- and Gemini-compatible API gateway available from Russia: one key for GPT, Claude, Gemini and Grok models, paid in roubles",
+      "url": "https://airub.ru",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:akshaykumar-rest",
       "name": "akshaykumar-rest",
       "kind": "entertainment",
@@ -1106,6 +1130,29 @@
         "listCategory": "Sports & Fitness"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:amz-downloader",
+      "name": "AMZ Downloader",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Retrieve available Amazon product images, grouped variant images, and listing videos through structured extraction jobs and cached media lookup.",
+      "url": "https://amzdownloader.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:analyse-keywords-api",
@@ -2539,6 +2586,30 @@
         "listCategory": "Anti-Malware"
       },
       "fetchedAt": "2026-11-03"
+    },
+    {
+      "id": "marcelscruz:bf16",
+      "name": "BF16",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention",
+      "url": "https://bf16.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:big-book",
@@ -5347,6 +5418,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:cripay",
+      "name": "Cripay",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Non-custodial crypto payment API: accept USDT, USDC and BTC on 9 networks with payment links, checkout and signed webhooks, paid to your own wallet",
+      "url": "https://cripay.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:crowdwisdom-trading",
       "name": "CrowdWisdom Trading",
       "kind": "finance",
@@ -5439,6 +5533,30 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:cryptomarkets",
+      "name": "CryptoMarkets",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Listings, delistings and delisting warnings announced by crypto exchanges, with the measured delay after each announcement",
+      "url": "https://cryptomarkets.cc",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:crystal-ball-markets",
@@ -7268,6 +7386,30 @@
       "fetchedAt": "2026-10-27"
     },
     {
+      "id": "marcelscruz:eu-b2b-compliance",
+      "name": "EU B2B Compliance",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A",
+      "url": "https://compliance.bltech.tech",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "data-validation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Data Validation"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:eunormia-e-invoice-api",
       "name": "eunormia E-Invoice API",
       "kind": "finance",
@@ -7429,6 +7571,30 @@
         "listCategory": "Programming"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:exspeedite-freight-tms-api",
+      "name": "EXSPEEDITE Freight & TMS API",
+      "kind": "maps",
+      "category": "api",
+      "summary": "North America freight telemetry, FMCSA carrier lookup, ANSI X12 EDI, IFTA, and open datasets",
+      "url": "https://exspeedite.com/api-playground",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:extract-audio-from-video-api",
@@ -7832,11 +7998,11 @@
     },
     {
       "id": "marcelscruz:favicondl",
-      "name": "Favicondl",
+      "name": "FaviconDL",
       "kind": "media",
       "category": "api",
-      "summary": "Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks",
-      "url": "https://favicondl.com",
+      "summary": "Extract website favicons, Brand Kit metadata (colors, OG, manifest), batch API and hosted MCP",
+      "url": "https://favicondl.com/brand-kit-api",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
@@ -7852,7 +8018,7 @@
         "cors": "yes",
         "listCategory": "Art & Design"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:favicons",
@@ -8066,6 +8232,29 @@
         "listCategory": "Documents & Productivity"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:filesokay",
+      "name": "FilesOkay",
+      "kind": "business",
+      "category": "api",
+      "summary": "FilesOkay's file tools work in your browser, from your own code through a REST API, and from AI assistants such as Claude and ChatGPT through an MCP server.",
+      "url": "https://filesokay.com/en",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:filmeeai",
@@ -9422,6 +9611,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:getbyte",
+      "name": "getByte",
+      "kind": "business",
+      "category": "api",
+      "summary": "Brazilian company (CNPJ), person (CPF), vehicle plate and credit-bureau lookups via REST, pay per query",
+      "url": "https://getbyte.co",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:getfreecarcheck",
       "name": "GetFreeCarCheck",
       "kind": "maps",
@@ -9677,6 +9890,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:global-quran",
+      "name": "Global Quran",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Quran text in Arabic with translations in many languages, tafsir, transliteration and audio recitations, by surah, ayah, page or juz",
+      "url": "https://globalquran.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "books",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Books"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:globalvisions-agent-data",
@@ -10122,6 +10359,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "marcelscruz:health-vietnam",
+      "name": "Health Vietnam",
+      "kind": "life",
+      "category": "api",
+      "summary": "Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages",
+      "url": "https://healthvietnam.com/en/ai-agent",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:hemmingway-cloud",
@@ -11021,6 +11282,29 @@
         "listCategory": "Environment"
       },
       "fetchedAt": "2026-12-08"
+    },
+    {
+      "id": "marcelscruz:inola",
+      "name": "Inola",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Specialized AI models through one API, each trained for a task and returning structured outputs instead of free text. Low-cost inference, free plan.",
+      "url": "https://inola.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:insomnia",
@@ -14500,6 +14784,30 @@
       }
     },
     {
+      "id": "marcelscruz:muslimsalat",
+      "name": "MuslimSalat",
+      "kind": "business",
+      "category": "api",
+      "summary": "Islamic prayer times by city, daily to yearly, from each place's local mosque timetable or 67 calculation methods, with Ramadan times, iCal feeds and Qibla",
+      "url": "https://muslimsalat.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:mutator",
       "name": "Mutator",
       "kind": "media",
@@ -16221,7 +16529,7 @@
       "name": "outcometick",
       "kind": "finance",
       "category": "api",
-      "summary": "Historical tick data for Polymarket and Predict.fun crypto Up/Down markets: Chainlink settlement feeds, order books, strikes and outcomes",
+      "summary": "Historical tick data for Polymarket, Predict.fun and Kalshi crypto Up/Down markets: settlement feeds, order books, strikes and outcomes",
       "url": "https://outcometick.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -16237,7 +16545,7 @@
         "cors": "no",
         "listCategory": "Finance"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:outrun",
@@ -17622,6 +17930,29 @@
       "fetchedAt": "2026-12-11"
     },
     {
+      "id": "marcelscruz:postwharf",
+      "name": "PostWharf",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, with a delivery receipt for each network",
+      "url": "https://postwharf.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:prawnet",
       "name": "Prawnet",
       "kind": "open-data",
@@ -18814,6 +19145,29 @@
       "fetchedAt": "2026-11-27"
     },
     {
+      "id": "marcelscruz:removezero",
+      "name": "RemoveZero",
+      "kind": "media",
+      "category": "api",
+      "summary": "Server-side AI background removal API with e-commerce/ID presets, defringe, and sticker outlines",
+      "url": "https://removezero.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "photography"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Photography"
+      },
+      "fetchedAt": "2026-12-12"
+    },
+    {
       "id": "marcelscruz:render-api",
       "name": "Render API",
       "kind": "dev",
@@ -19051,6 +19405,29 @@
         "listCategory": "Business"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:revecto",
+      "name": "Revecto",
+      "kind": "business",
+      "category": "api",
+      "summary": "HTML or saved Mustache templates plus JSON to tagged PDFs, EU/US/APAC regions, free plan of 500 PDFs/month",
+      "url": "https://revecto.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:rfccheck",

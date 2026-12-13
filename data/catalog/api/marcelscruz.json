@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-12",
-  "count": 1136,
+  "fetchedAt": "2026-12-13",
+  "count": 1162,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -197,6 +197,30 @@
         "listCategory": "Weather"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:a2z-tools",
+      "name": "A2Z Tools",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Free API for website checks: SSL, DNS, SPF/DKIM/DMARC, WHOIS, HTTP headers and site health",
+      "url": "https://a2z.tools",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:a7s",
@@ -2018,6 +2042,30 @@
       "fetchedAt": "2026-12-01"
     },
     {
+      "id": "marcelscruz:atlara",
+      "name": "Atlara",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Local-first, OpenAI-compatible AI API: open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini with one key, prepaid credits",
+      "url": "https://atlara.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:atlas-academy",
       "name": "Atlas Academy",
       "kind": "entertainment",
@@ -2180,6 +2228,54 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "marcelscruz:auroraoval",
+      "name": "AuroraOval",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Real-time Northern Lights viewing scores pairing NOAA solar-wind Bz and Kp forecasts with hourly local cloud cover",
+      "url": "https://auroraoval.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
+      "id": "marcelscruz:austinsdomain",
+      "name": "AustinsDomain",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+      "url": "https://austinsdomain.com/api/v1/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:autentify-verify",
@@ -2470,6 +2566,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:barowatch",
+      "name": "BaroWatch",
+      "kind": "weather",
+      "category": "api",
+      "summary": "Live 96-hour barometric pressure-drop velocity for migraine weather risk windows, air quality and fishing bite alerts",
+      "url": "https://barowatch.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "weather"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Weather"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:baseray",
       "name": "baseray",
       "kind": "open-data",
@@ -2754,6 +2874,30 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:binapi24",
+      "name": "BinAPI24",
+      "kind": "finance",
+      "category": "api",
+      "summary": "BIN lookup API. Send the first 6 to 8 digits of a payment card and get the issuing bank, country, card brand, credit or debit type and prepaid flag as JSON.",
+      "url": "https://binapi24.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:biquote",
@@ -5772,6 +5916,30 @@
       "fetchedAt": "2026-12-11"
     },
     {
+      "id": "marcelscruz:cv-cm",
+      "name": "cv.cm",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Datasets and world rankings as keyless JSON, each with its source and licence, plus search of 2,000+ pages in 9 languages and a remote MCP server",
+      "url": "https://cv.cm/en/api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:cv-job-match-score-api",
       "name": "CV - Job match score API",
       "kind": "business",
@@ -6773,6 +6941,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:dot-verdict",
+      "name": "DOT Verdict",
+      "kind": "maps",
+      "category": "api",
+      "summary": "US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups",
+      "url": "https://dotverdict.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:dotslug",
       "name": "Dotslug",
       "kind": "dev",
@@ -7526,6 +7718,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:evlease-net",
+      "name": "EVLease.net",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries, with each country's EV tax rule",
+      "url": "https://evlease.net/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "vehicle"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Vehicle"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:exchange-rate",
       "name": "Exchange-Rate",
       "kind": "finance",
@@ -7571,30 +7787,6 @@
         "listCategory": "Programming"
       },
       "fetchedAt": "2026-10-20"
-    },
-    {
-      "id": "marcelscruz:exspeedite-freight-tms-api",
-      "name": "EXSPEEDITE Freight & TMS API",
-      "kind": "maps",
-      "category": "api",
-      "summary": "North America freight telemetry, FMCSA carrier lookup, ANSI X12 EDI, IFTA, and open datasets",
-      "url": "https://exspeedite.com/api-playground",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "transportation"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Transportation"
-      },
-      "fetchedAt": "2026-12-12"
     },
     {
       "id": "marcelscruz:extract-audio-from-video-api",
@@ -8115,6 +8307,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:feedkeeping",
+      "name": "Feedkeeping",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Publish and schedule video, images and text to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks with one REST API and an MCP server",
+      "url": "https://feedkeeping.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:feedmcp",
       "name": "FeedMCP",
       "kind": "news-social",
@@ -8184,6 +8399,29 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:fig",
+      "name": "Fig",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Email verification for one address or a CSV list: valid, invalid, risky or unknown with a reason, plus catch all, disposable and role flags. 100 free checks",
+      "url": "https://fig.email",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "email"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:fil-one",
@@ -8895,6 +9133,30 @@
       "fetchedAt": "2026-12-03"
     },
     {
+      "id": "marcelscruz:france-eu-business-data",
+      "name": "France & EU Business Data",
+      "kind": "business",
+      "category": "api",
+      "summary": "French SIREN/SIRET, EU VAT (VIES), IBAN, NAF, IDCC, EU public holidays and working days",
+      "url": "https://data.kipdev.io",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:free-news-api",
       "name": "Free News API",
       "kind": "news-social",
@@ -8964,6 +9226,30 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:ftl-powered-by-holosol",
+      "name": "FTL (Powered by Holosol)",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Real-time 37-DEX Solana LP firehose, wallet leaderboard, program researcher, and unsigned atomic lp-zap v4 composer API",
+      "url": "https://ftl.holosol.xyz",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:fuel-prices-at-spanish-gas-stations",
@@ -12687,6 +12973,30 @@
       "fetchedAt": "2026-11-10"
     },
     {
+      "id": "marcelscruz:kpmr",
+      "name": "KPMR",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Prices, context and output limits, capabilities and shutdown dates of AI models from 50+ providers, as free JSON and a signed catalogue",
+      "url": "https://kpmr.kaeso.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-none",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:kraken",
       "name": "Kraken",
       "kind": "finance",
@@ -12929,6 +13239,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:lead-scorer",
+      "name": "Lead Scorer",
+      "kind": "business",
+      "category": "api",
+      "summary": "Remote MCP for monitoring posts and comments, scheduling approved LinkedIn content, scoring prospects, and tracking sales opportunities",
+      "url": "https://lead-scorer.com/mcp-server",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-oauth",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "OAuth",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:leadsets",
       "name": "Leadsets",
       "kind": "business",
@@ -13167,6 +13501,29 @@
         "listCategory": "Podcasts"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:listenbox",
+      "name": "Listenbox",
+      "kind": "media",
+      "category": "api",
+      "summary": "Audio and video podcast hosting API for creating shows, uploading media, and publishing RSS feeds",
+      "url": "https://listenbox.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "podcasts"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Podcasts"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:listingrail",
@@ -13891,6 +14248,30 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-12-10"
+    },
+    {
+      "id": "marcelscruz:mapricot",
+      "name": "Mapricot",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+      "url": "https://mapricot.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "geocoding"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:markdown-to-html-api",
@@ -15881,6 +16262,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:omona-datos-mx",
+      "name": "Omona Datos MX",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Official Mexican public records on companies and institutions: SAT tax lists, procurement, DOF, INEGI. REST and MCP",
+      "url": "https://omona.tech/datos",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:onchaincheck",
       "name": "OnchainCheck",
       "kind": "finance",
@@ -17538,6 +17943,30 @@
         "listCategory": "Music"
       },
       "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "marcelscruz:pluraterra",
+      "name": "Pluraterra",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Compare income, life expectancy and living conditions across 197 economies with dated observations in JSON or CSV",
+      "url": "https://www.pluraterra.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:podcastindex",
@@ -20724,6 +21153,30 @@
       "fetchedAt": "2026-10-25"
     },
     {
+      "id": "marcelscruz:serpwiz",
+      "name": "SerpWiz",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Google Search and Google Maps results as JSON, up to 200 places per Maps query. 1,000 free queries a month",
+      "url": "https://serpwiz.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:serverroam",
       "name": "ServerRoam",
       "kind": "entertainment",
@@ -21367,6 +21820,33 @@
       "fetchedAt": "2026-11-07"
     },
     {
+      "id": "marcelscruz:skillzdunya",
+      "name": "SkillzDunya",
+      "kind": "business",
+      "category": "api",
+      "summary": "Verified government and private job ads in Pakistan (organization, city, BPS pay scale, age limit, last date) as keyless JSON with an OpenAPI spec",
+      "url": "https://skillzdunya.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-13",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "marcelscruz:skipodds",
       "name": "SkipOdds",
       "kind": "life",
@@ -21653,6 +22133,30 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:sne-space",
+      "name": "sne.space",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Open Supernova Catalog (110k+ transients), zero-auth MCP & GET-only agent board",
+      "url": "https://sne.space/docs",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:sniffcat",
@@ -23127,6 +23631,32 @@
       "fetchedAt": "2026-12-09"
     },
     {
+      "id": "marcelscruz:taskade",
+      "name": "Taskade",
+      "kind": "business",
+      "category": "api",
+      "summary": "Workspace for projects, AI agents and automations. REST API for workspaces, projects, tasks and agents, with an OpenAPI spec",
+      "url": "https://www.taskade.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-oauth",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "OAuth",
+        "cors": "no",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-13",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "marcelscruz:tcgapi",
       "name": "TCGApi",
       "kind": "entertainment",
@@ -23441,6 +23971,30 @@
       "fetchedAt": "2026-10-23"
     },
     {
+      "id": "marcelscruz:the-dwell",
+      "name": "The Dwell",
+      "kind": "maps",
+      "category": "api",
+      "summary": "US port congestion as free JSON: vessels waiting, container and rail dwell at LA/Long Beach, port volumes and imports, from BTS, MARAD and port reports",
+      "url": "https://the-dwell.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:the-jobs",
       "name": "The Jobs",
       "kind": "business",
@@ -23487,6 +24041,30 @@
       "fetchedAt": "2026-11-27"
     },
     {
+      "id": "marcelscruz:the-scramble",
+      "name": "The Scramble",
+      "kind": "life",
+      "category": "api",
+      "summary": "US egg market as free JSON: USDA shell egg and egg product prices, cage-free, inventory, cold storage and confirmed bird flu (HPAI) flocks",
+      "url": "https://the-scramble.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "food-drink"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-13"
+    },
+    {
       "id": "marcelscruz:the-trivia",
       "name": "The Trivia",
       "kind": "entertainment",
@@ -23509,6 +24087,30 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-11-13"
+    },
+    {
+      "id": "marcelscruz:the-waterline",
+      "name": "The Waterline",
+      "kind": "weather",
+      "category": "api",
+      "summary": "Western US water as free JSON: reservoirs, streamflow, snowpack, drought and allocations from USBR, USGS, NRCS and the Drought Monitor, some back to 1915",
+      "url": "https://the-waterline.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "environment"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Environment"
+      },
+      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:theaudiodb",
@@ -25473,6 +26075,33 @@
       "fetchedAt": "2026-10-20",
       "metrics": {
         "siteRank": 500000
+      }
+    },
+    {
+      "id": "marcelscruz:vice-city",
+      "name": "Vice City",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages",
+      "url": "https://vice-city.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "games-comics"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-13",
+      "metrics": {
+        "siteRank": 1000000
       }
     },
     {

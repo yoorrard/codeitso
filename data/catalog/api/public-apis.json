@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-12",
-  "count": 2633,
+  "fetchedAt": "2026-12-14",
+  "count": 2664,
   "items": [
     {
       "id": "public-apis:0x",
@@ -4874,6 +4874,31 @@
       "fetchedAt": "2026-12-12"
     },
     {
+      "id": "public-apis:batchdata",
+      "name": "BatchData",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+      "url": "https://developer.batchdata.com",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:battle-net",
       "name": "Battle.net",
       "kind": "entertainment",
@@ -6849,6 +6874,32 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:bouncelayer",
+      "name": "BounceLayer",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all",
+      "url": "https://bouncelayer.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "email",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:boundaryvault",
@@ -11862,6 +11913,32 @@
       }
     },
     {
+      "id": "public-apis:common-crawl",
+      "name": "Common Crawl",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+      "url": "https://index.commoncrawl.org/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:community-transit",
       "name": "Community Transit",
       "kind": "maps",
@@ -16405,6 +16482,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:dog-image",
+      "name": "Dog Image",
+      "kind": "life",
+      "category": "api",
+      "summary": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+      "url": "https://dogimage.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "animals",
+        "auth-apikey",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Animals"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:doge-meme",
       "name": "Doge-Meme",
       "kind": "news-social",
@@ -19994,6 +20097,32 @@
         "listCategory": "News"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:fencer-intel",
+      "name": "Fencer Intel",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+      "url": "https://intel.fencer.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:fertilityclinics",
@@ -27586,6 +27715,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:hytaleone",
+      "name": "HytaleONE",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Hytale server search, live player counts and uptime history",
+      "url": "https://hytale.one/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:i6eal-open-ai-data",
       "name": "i6eal Open AI Data",
       "kind": "open-data",
@@ -31277,6 +31432,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:json-diff",
+      "name": "JSON Diff",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Compare two JSON documents semantically, ignoring key order and formatting",
+      "url": "https://jsondiff.tools/json-diff/#json-diff-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:json2video",
@@ -35995,6 +36176,32 @@
       }
     },
     {
+      "id": "public-apis:mc-status",
+      "name": "MC-Status",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+      "url": "https://www.mc-status.com/en/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:mcu-countdown",
       "name": "MCU Countdown",
       "kind": "media",
@@ -37631,6 +37838,35 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:monitor-the-situation",
+      "name": "Monitor the Situation",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+      "url": "https://monitor-the-situation.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "news"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "News"
+      },
+      "fetchedAt": "2026-12-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
+    },
+    {
       "id": "public-apis:mono",
       "name": "Mono",
       "kind": "finance",
@@ -38603,6 +38839,57 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:narkis-avatars",
+      "name": "Narkis Avatars",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
+      "url": "https://narkis.ai/developers/avatars",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "test-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Test Data"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
+      "id": "public-apis:narwhal",
+      "name": "Narwhal",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Sourced figures across economics, markets, companies and calendars, over REST and MCP",
+      "url": "https://narwhalapi.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:nasa",
       "name": "NASA",
       "kind": "open-data",
@@ -39310,6 +39597,32 @@
       }
     },
     {
+      "id": "public-apis:newminecraftservers",
+      "name": "NewMinecraftServers",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Minecraft server directory: search, address lookup, player-count history and service status",
+      "url": "https://newminecraftservers.net/minecraft-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:news",
       "name": "News",
       "kind": "news-social",
@@ -39677,6 +39990,32 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:nimbo-weather",
+      "name": "Nimbo Weather",
+      "kind": "weather",
+      "category": "api",
+      "summary": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+      "url": "https://nimboweather.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "weather"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Weather"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:nitrosend",
@@ -41516,6 +41855,32 @@
         "listCategory": "Health"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:open-dictionary",
+      "name": "Open Dictionary",
+      "kind": "text",
+      "category": "api",
+      "summary": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+      "url": "https://opendictionary.dev/docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "dictionaries",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Dictionaries"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:open-disease",
@@ -44940,6 +45305,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:paraloncloud-gpu-prices",
+      "name": "ParalonCloud GPU Prices",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+      "url": "https://paraloncloud.com/resources/free-gpu-price-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:parcelgps",
       "name": "ParcelGPS",
       "kind": "maps",
@@ -46068,6 +46459,32 @@
       "metrics": {
         "siteRank": 1000
       }
+    },
+    {
+      "id": "public-apis:pipatlas",
+      "name": "PipAtlas",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+      "url": "https://pipatlas.com/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:pirate-weather",
@@ -47383,6 +47800,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:prefixkit-phone-lookup",
+      "name": "prefixkit Phone Lookup",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Country, number type, operator and region for any phone number from world numbering plans",
+      "url": "https://prefixkit.com/api-docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:premier-league-standings",
       "name": "Premier League Standings",
       "kind": "life",
@@ -47724,6 +48167,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:profile-photo-specs",
+      "name": "Profile Photo Specs",
+      "kind": "media",
+      "category": "api",
+      "summary": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+      "url": "https://narkis.ai/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "photography"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Photography"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:profitvana",
       "name": "Profitvana",
       "kind": "payments",
@@ -47774,6 +48243,31 @@
         "listCategory": "Personality"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:project-noosphere",
+      "name": "Project Noosphere",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+      "url": "https://projectnoosphere.org/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:propline",
@@ -48065,6 +48559,32 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:publicholidayseu",
+      "name": "PublicHolidaysEU",
+      "kind": "business",
+      "category": "api",
+      "summary": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+      "url": "https://www.publicholidayseu.com/sources#api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:publora",
@@ -49919,6 +50439,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:ratedeed-city-home-facts",
+      "name": "RateDeed City Home Facts",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities",
+      "url": "https://www.ratedeed.com/developers/city-data",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:rawg-io",
       "name": "RAWG.io",
       "kind": "entertainment",
@@ -51279,6 +51825,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:revvedupcars",
+      "name": "RevvedUpCars",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked",
+      "url": "https://revvedupcars.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "vehicle"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Vehicle"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:rick-and-morty",
       "name": "Rick and Morty",
       "kind": "entertainment",
@@ -51960,6 +52532,32 @@
         "listCategory": "Machine Learning"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:sagius-philosophy-quotes",
+      "name": "Sagius Philosophy Quotes",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Philosophy quotes in 5 languages with quote of the day, misattributions filtered",
+      "url": "https://sagius.app/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "personality"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Personality"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:sahifa",
@@ -54512,6 +55110,32 @@
       "fetchedAt": "2026-12-12"
     },
     {
+      "id": "public-apis:skillzdunya",
+      "name": "SkillzDunya",
+      "kind": "business",
+      "category": "api",
+      "summary": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+      "url": "https://github.com/Skillzdunya/jobs-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:skybiometry",
       "name": "SkyBiometry",
       "kind": "ai-other",
@@ -55347,6 +55971,32 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:some-systems-operational",
+      "name": "Some Systems Operational",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Live status and open incidents for 250+ internet services, read from their official status pages",
+      "url": "https://somesystemsoperational.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:sonar",
@@ -64346,6 +64996,31 @@
       }
     },
     {
+      "id": "public-apis:upscale-media",
+      "name": "Upscale Media",
+      "kind": "media",
+      "category": "api",
+      "summary": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+      "url": "https://www.upscale-media.ai/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "photography"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Photography"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:upwork",
       "name": "Upwork",
       "kind": "business",
@@ -64698,6 +65373,32 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-11-05"
+    },
+    {
+      "id": "public-apis:us-holiday-reference",
+      "name": "US Holiday Reference",
+      "kind": "business",
+      "category": "api",
+      "summary": "US federal holidays, observances, and daylight saving dates as free JSON",
+      "url": "https://api.usefulgoodsco.com/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:us-mortgage-calculator",
@@ -66413,6 +67114,32 @@
       "fetchedAt": "2026-11-13"
     },
     {
+      "id": "public-apis:voicedex",
+      "name": "Voicedex",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+      "url": "https://voicedex.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:voidly",
       "name": "Voidly",
       "kind": "open-data",
@@ -67837,6 +68564,32 @@
       }
     },
     {
+      "id": "public-apis:whatismyiper",
+      "name": "WhatIsMyIPer",
+      "kind": "maps",
+      "category": "api",
+      "summary": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+      "url": "https://whatismyiper.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "geocoding",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "public-apis:whatjobs",
       "name": "WhatJobs",
       "kind": "business",
@@ -67864,6 +68617,31 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "public-apis:whatmoved",
+      "name": "WhatMoved",
+      "kind": "life",
+      "category": "api",
+      "summary": "Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures",
+      "url": "https://api.whatmoved.co.uk/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "food-drink",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:whatpulse",
@@ -69552,6 +70330,32 @@
         "listCategory": "Personality"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:zenless-zone-zero-codes",
+      "name": "Zenless Zone Zero Codes",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Active and expired Zenless Zone Zero redemption codes with rewards and dates",
+      "url": "https://zenlesscodes.com/about/#api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "public-apis:zennet",

@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-13",
-  "count": 1162,
+  "fetchedAt": "2026-12-14",
+  "count": 1176,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -199,6 +199,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:86hc",
+      "name": "86HC",
+      "kind": "business",
+      "category": "api",
+      "summary": "Hong Kong Companies Registry (3.94M+ entities), 8-digit BRN, 32 regulatory licences & ICRIS filings via REST/OpenAPI and MCP",
+      "url": "https://www.86hc.com/en/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:a2z-tools",
       "name": "A2Z Tools",
       "kind": "dev",
@@ -315,6 +339,30 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-12-09"
+    },
+    {
+      "id": "marcelscruz:actually-relevant",
+      "name": "Actually Relevant",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "AI-curated global news from 90+ sources, rated for relevance to humanity, with summaries and links to the original reporting",
+      "url": "https://actuallyrelevant.news",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "news"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "News"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:adanos",
@@ -2419,6 +2467,30 @@
       "fetchedAt": "2026-12-08"
     },
     {
+      "id": "marcelscruz:awardclaw",
+      "name": "AwardClaw",
+      "kind": "finance",
+      "category": "api",
+      "summary": "US credit card welcome offers and their history since 2013, live transfer bonuses, every transfer bonus since 2016, and transfer partners",
+      "url": "https://www.awardclaw.com/mcp",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:azurade",
       "name": "Azurade",
       "kind": "ai-other",
@@ -3778,6 +3850,30 @@
       "fetchedAt": "2026-12-09"
     },
     {
+      "id": "marcelscruz:caibaoct",
+      "name": "CaibaoCT",
+      "kind": "finance",
+      "category": "api",
+      "summary": "China A-share statutory financial statement forensics, TTM cashflow ratios, audit redlines, and commodity spreads",
+      "url": "https://caibaoct.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:call-of-duty",
       "name": "Call of Duty",
       "kind": "entertainment",
@@ -4821,6 +4917,30 @@
       "fetchedAt": "2026-10-27"
     },
     {
+      "id": "marcelscruz:colorid",
+      "name": "ColorID",
+      "kind": "media",
+      "category": "api",
+      "summary": "Look up paint colors by name or code and match a HEX color to the closest paint in 39 brands and RAL Classic, ranked by CIEDE2000. REST and remote MCP, no key",
+      "url": "https://colorid.org/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "art-design",
+        "auth-none",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Art & Design"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:colormagic",
       "name": "ColorMagic",
       "kind": "media",
@@ -5843,6 +5963,30 @@
         "listCategory": "Data Validation"
       },
       "fetchedAt": "2026-11-12"
+    },
+    {
+      "id": "marcelscruz:custolog",
+      "name": "Custolog",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Child custody laws for US states and Canadian provinces, with statutes, official sources and dates",
+      "url": "https://custolog.com/developers/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:customgpt-ai",
@@ -7035,6 +7179,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:drug-patent-expiration-tracker",
+      "name": "Drug Patent Expiration Tracker",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "US drug and biologic patent and exclusivity expiry dates, Paragraph IV challenges and cliff dates from FDA files",
+      "url": "https://cliffs.ghostreports.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "patent"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Patent"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:duceus",
       "name": "Duceus",
       "kind": "finance",
@@ -7718,30 +7886,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:evlease-net",
-      "name": "EVLease.net",
-      "kind": "maps",
-      "category": "api",
-      "summary": "Electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries, with each country's EV tax rule",
-      "url": "https://evlease.net/developers",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "vehicle"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Vehicle"
-      },
-      "fetchedAt": "2026-12-13"
-    },
-    {
       "id": "marcelscruz:exchange-rate",
       "name": "Exchange-Rate",
       "kind": "finance",
@@ -7927,6 +8071,29 @@
         "listCategory": "Business"
       },
       "fetchedAt": "2026-12-08"
+    },
+    {
+      "id": "marcelscruz:facturnorm",
+      "name": "FacturNorm",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Validate EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol XML/PDF invoices (20 free calls/day, zero retention)",
+      "url": "https://facturnorm.com/en",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "data-validation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Data Validation"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:fair-appraisers",
@@ -8901,8 +9068,8 @@
       "name": "Football Charts",
       "kind": "life",
       "category": "api",
-      "summary": "Results, standings, fixtures, goal timing and model probabilities for 93 football leagues",
-      "url": "https://football-charts.com",
+      "summary": "Results, standings, fixtures, team xG, goal timing and probabilities for 98 football leagues",
+      "url": "https://www.football-charts.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
         "url": "https://github.com/marcelscruz/public-apis"
@@ -8918,7 +9085,7 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-12-08"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:football-highlights",
@@ -10226,6 +10393,30 @@
       "fetchedAt": "2026-12-09"
     },
     {
+      "id": "marcelscruz:goalprior",
+      "name": "GoalPrior",
+      "kind": "life",
+      "category": "api",
+      "summary": "Pure historical football match probabilities, expected goals, Clean Sheet %, 31-year IPF team ratings and SHA-256 pre-match seals across 853 competitions",
+      "url": "https://goalprior.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:google-trends-explore",
       "name": "Google Trends Explore",
       "kind": "business",
@@ -10296,6 +10487,30 @@
         "listCategory": "Jobs"
       },
       "fetchedAt": "2026-12-07"
+    },
+    {
+      "id": "marcelscruz:grexlabs",
+      "name": "GrexLabs",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI-compatible LLM API gateway routing 304 models from 25 labs through one endpoint, with 21 keyless free models and pay-as-you-go pricing",
+      "url": "https://grexlabs.in",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:greynoise",
@@ -15307,30 +15522,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:narkis-avatars",
-      "name": "Narkis Avatars",
-      "kind": "dev",
-      "category": "api",
-      "summary": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
-      "url": "https://narkis.ai/developers/avatars",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "test-data"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Test Data"
-      },
-      "fetchedAt": "2026-11-18"
-    },
-    {
       "id": "marcelscruz:nasdaq-data-link",
       "name": "Nasdaq Data Link",
       "kind": "finance",
@@ -15668,6 +15859,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:nnzen",
+      "name": "NNZen",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models",
+      "url": "https://nnzen.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-none"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:noaa-ngdc",
       "name": "NOAA NGDC",
       "kind": "weather",
@@ -15905,6 +16119,30 @@
         "listCategory": "AI"
       },
       "fetchedAt": "2026-11-12"
+    },
+    {
+      "id": "marcelscruz:numbers-sg",
+      "name": "Numbers.sg",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Singapore interest rates, T-bills, COE, CPF and SGD exchange rates, each with its official source and date",
+      "url": "https://numbers.sg",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:nutrient-data-extraction-api",
@@ -19242,30 +19480,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:ratedeed-city-home-facts",
-      "name": "RateDeed City Home Facts",
-      "kind": "open-data",
-      "category": "api",
-      "summary": "Housing age, heating fuel, climate normals, trade wages, licensing boards and permit offices for 724 US cities from Census, NOAA and BLS under CC BY 4.0",
-      "url": "https://www.ratedeed.com/developers/city-data",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "open-data"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Open Data"
-      },
-      "fetchedAt": "2026-11-23"
-    },
-    {
       "id": "marcelscruz:rba-exchange-rates-api",
       "name": "RBA Exchange Rates API",
       "kind": "finance",
@@ -19880,6 +20094,29 @@
         "listCategory": "Data Validation"
       },
       "fetchedAt": "2026-11-12"
+    },
+    {
+      "id": "marcelscruz:rielx",
+      "name": "Rielx",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Verified public datasets for Chile and 6 LatAm countries (3.4M companies, fuel prices, wages, healthcare copays, macro) with source provenance",
+      "url": "https://rielx.ai/devs",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:rixl",
@@ -20817,6 +21054,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-12-10"
+    },
+    {
+      "id": "marcelscruz:securexcel",
+      "name": "SecureXcel",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+      "url": "https://securexcel.com/api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:secuveri",
@@ -26105,6 +26366,29 @@
       }
     },
     {
+      "id": "marcelscruz:vicevox",
+      "name": "ViceVox",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Let an AI agent post, answer comments and DMs, like and follow from your own accounts on 43 social platforms, through a REST API or MCP server",
+      "url": "https://vicevox.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:video-thumbnail-api",
       "name": "Video Thumbnail API",
       "kind": "media",
@@ -27202,6 +27486,30 @@
       "fetchedAt": "2026-11-03"
     },
     {
+      "id": "marcelscruz:xfeed",
+      "name": "XFeed",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Search public X (Twitter) posts and read list timelines via REST or hosted MCP. Fetch thread context and Spaces metadata via REST",
+      "url": "https://xfeedapi.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-14"
+    },
+    {
       "id": "marcelscruz:xiurouter",
       "name": "XiuRouter",
       "kind": "ai-other",
@@ -27368,6 +27676,30 @@
         "listCategory": "Entertainment"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:yople",
+      "name": "Yople",
+      "kind": "business",
+      "category": "api",
+      "summary": "Look up workflow templates, stage dependencies and practice cases for people and AI agents",
+      "url": "https://yople.org/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "documents-productivity"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:yorkerapi",

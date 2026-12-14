@@ -6,7 +6,7 @@
     "license": "MIT (models.dev data); each provider has its own terms",
     "note": "Every provider in api.json. summary = the provider page's own meta description when readable, otherwise a line built from models.dev data. Korean lines (summaryKo) for the big providers are written by 코드잇소. Per-model facts (prices per 1M tokens, limits, modalities, dates) are copied as-is into data/catalog-models/models-dev.json with the collection date (D141); freeTierQuote is a sentence copied as-is from the official pricing page; limitsUrl is the official rate-limit / usage-tier page, hand-checked on limitsCheckedAt and checked alive on every import. metrics.downloads = npm weekly downloads of the official SDK or of the provider's own AI SDK package (named by models.dev, or @ai-sdk/<provider id> when that package exists), whichever is larger (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-13",
+  "fetchedAt": "2026-12-14",
   "count": 330,
   "items": [
     {
@@ -2919,15 +2919,16 @@
           "CLOUDCODE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 5,
+        "modelCount": 6,
         "models": [
+          "Kimi K3.1 Pro",
           "Mistral Large 4",
           "DeepSeek V4.1 Flash",
           "GLM-5.3-Flash",
           "DeepSeek V4 Pro",
           "GLM-5.3"
         ],
-        "openWeightModels": 5,
+        "openWeightModels": 6,
         "outputs": [
           "text"
         ],
@@ -2938,7 +2939,7 @@
         "snippet": "CLOUDCODE_API_KEY=",
         "docs": "https://cloudcode.one"
       },
-      "fetchedAt": "2026-11-28"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:cloudferro-sherlock",
@@ -3047,7 +3048,7 @@
       "name": "Cloudflare Workers AI",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Cloudflare Workers AI: 19 models listed on models.dev (newest: Clef 2, Inkling 2 Small, Clairic Flash).",
+      "summary": "Cloudflare Workers AI: 18 models listed on models.dev (newest: Inkling 2 Small, Clairic Flash, DeepSeek V4.1 Flash 1017).",
       "summaryKo": "Cloudflare 네트워크에서 공개 모델을 돌리는 Workers AI",
       "written": "codeshopper",
       "url": "https://developers.cloudflare.com/workers-ai/",
@@ -3070,23 +3071,23 @@
           "CLOUDFLARE_ACCOUNT_ID",
           "CLOUDFLARE_API_KEY"
         ],
-        "freeTierCheckedAt": "2026-12-12",
+        "freeTierCheckedAt": "2026-12-14",
         "freeTierQuote": "Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons.",
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://developers.cloudflare.com/workers-ai/platform/limits/",
-        "modelCount": 19,
+        "modelCount": 18,
         "models": [
-          "Clef 2",
           "Inkling 2 Small",
           "Clairic Flash",
           "DeepSeek V4.1 Flash 1017",
           "PhoneLLM Mini Alpha 2",
           "Glm 5.3",
           "Qwen3.8 27B",
-          "Gemma 4 26B A4B IT"
+          "Gemma 4 26B A4B IT",
+          "GLM-4.7-Flash"
         ],
-        "openWeightModels": 19,
+        "openWeightModels": 18,
         "outputs": [
           "text"
         ],
@@ -3098,7 +3099,7 @@
         "snippet": "CLOUDFLARE_ACCOUNT_ID=\nCLOUDFLARE_API_KEY=",
         "docs": "https://developers.cloudflare.com/workers-ai/"
       },
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-14",
       "metrics": {
         "siteRank": 10000
       }
@@ -5840,7 +5841,7 @@
       "name": "Impossibl",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Find a model for your task, copy its API ID, and check live capabilities and prices.",
+      "summary": "Pick a model for your task, check the price, and copy its full ID into your request.",
       "url": "https://impossibl.com/docs/models",
       "source": {
         "name": "models.dev",
@@ -5883,7 +5884,7 @@
         "snippet": "IMPOSSIBL_API_KEY=",
         "docs": "https://impossibl.com/docs/models"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:inception",
@@ -6031,7 +6032,7 @@
       "name": "Infer by Flow7",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Infer is built into OpenCode. Run /connect, choose Infer by Flow7, paste your API key and use Claude Opus 5.5, GPT-6 Astra and other frontier models with pay-as-you-go credit.",
+      "summary": "Compare live input, cached input and output prices for OpenCode 2. Connect Infer with /connect or generate an opencode.json file for the exact model and route.",
       "url": "https://infer.flow7.org/opencode",
       "source": {
         "name": "models.dev",
@@ -6072,7 +6073,7 @@
         "snippet": "INFER_API_KEY=",
         "docs": "https://infer.flow7.org/opencode"
       },
-      "fetchedAt": "2026-12-06"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:inferall",
@@ -9012,7 +9013,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 149491
+        "downloads": 166097
       },
       "tags": [
         "ai",
@@ -9052,7 +9053,7 @@
         "snippet": "MOONSHOT_API_KEY=",
         "docs": "https://platform.moonshot.ai/docs"
       },
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:moonshotai-cn",
@@ -9325,7 +9326,7 @@
           "NANO_GPT_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 616,
+        "modelCount": 615,
         "models": [
           "GPT 6.3 Astra",
           "Ergo Abliterated",
@@ -9336,7 +9337,7 @@
           "Muse Ember 1.1",
           "OrcaCyber Qwen4 35B A3B"
         ],
-        "openWeightModels": 344,
+        "openWeightModels": 343,
         "outputs": [
           "text"
         ],
@@ -9347,7 +9348,7 @@
         "snippet": "NANO_GPT_API_KEY=",
         "docs": "https://docs.nano-gpt.com"
       },
-      "fetchedAt": "2026-12-13",
+      "fetchedAt": "2026-12-14",
       "metrics": {
         "siteRank": 500000
       }
@@ -10120,7 +10121,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 69106090
+        "downloads": 26361937
       },
       "tags": [
         "ai",
@@ -10132,7 +10133,7 @@
         "type": "api",
         "aiSdk": "@ai-sdk/openai",
         "auth": "apiKey",
-        "downloadsOf": "npm:openai",
+        "downloadsOf": "npm:@ai-sdk/openai",
         "env": [
           "OPENAI_API_KEY"
         ],
@@ -10163,7 +10164,7 @@
         "snippet": "OPENAI_API_KEY=",
         "docs": "https://platform.openai.com/docs"
       },
-      "fetchedAt": "2026-12-13"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:opencode",
@@ -10458,16 +10459,16 @@
           "ORCAROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 140,
+        "modelCount": 141,
         "models": [
+          "GPT-6.3 Astra",
           "MiniMax-M4",
           "Ergo 1.0",
           "GLM-5.4",
           "Inkling 2 Mini",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
-          "Hy4 flash",
-          "Qwen4 Max"
+          "Hy4 flash"
         ],
         "openWeightModels": 49,
         "outputs": [
@@ -10480,7 +10481,7 @@
         "snippet": "ORCAROUTER_API_KEY=",
         "docs": "https://docs.orcarouter.ai"
       },
-      "fetchedAt": "2026-12-11",
+      "fetchedAt": "2026-12-14",
       "metrics": {
         "siteRank": 500000
       }
@@ -11321,7 +11322,7 @@
       "name": "QiHang",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "QiHang: 5 models listed on models.dev (newest: Gemini 3 Flash Preview, Gemini 3 Pro Preview, Claude Haiku 4.5).",
+      "summary": "Explore AI models, compare pricing and manage API access with Evensail.",
       "url": "https://www.qhaigc.net/docs",
       "source": {
         "name": "models.dev",
@@ -11353,14 +11354,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "models.dev data"
+        "summarySource": "official page meta description"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "QIHANG_API_KEY=",
         "docs": "https://www.qhaigc.net/docs"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:qiniu-ai",
@@ -12312,16 +12313,16 @@
           "SAYGM_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 63,
+        "modelCount": 64,
         "models": [
+          "GPT-6.3 Astra",
           "Ergo 1.0",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Gemini 4 Hydrogen",
           "Gemini 4 Carbon",
-          "Claude Fable 5.2",
-          "GPT-6.1 Terra"
+          "Claude Fable 5.2"
         ],
         "openWeightModels": 22,
         "outputs": [
@@ -12335,7 +12336,7 @@
         "snippet": "SAYGM_API_KEY=",
         "docs": "https://saygm.com"
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:scaleway",
@@ -12449,7 +12450,7 @@
       "name": "SCX.ai",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "SCX.ai: 12 models listed on models.dev (newest: Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017, DeepSeek V4.1 Flash).",
+      "summary": "SCX.ai: 13 models listed on models.dev (newest: GLM-5.4, Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017).",
       "url": "https://platform.scx.ai/docs",
       "source": {
         "name": "models.dev",
@@ -12470,16 +12471,16 @@
           "SCX_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 12,
+        "modelCount": 13,
         "models": [
+          "GLM-5.4",
           "Kimi K3.1 Pro",
           "DeepSeek V4.1 Flash 1017",
           "DeepSeek V4.1 Flash",
           "GLM-5.3-Flash",
           "GLM-5.3",
           "Qwen3.8 Max",
-          "Kimi K3",
-          "Kimi K2.7 Code"
+          "Kimi K3"
         ],
         "openWeightModels": 11,
         "outputs": [
@@ -12492,7 +12493,7 @@
         "snippet": "SCX_API_KEY=",
         "docs": "https://platform.scx.ai/docs"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:sensenova",
@@ -13407,8 +13408,9 @@
           "SYNTHETIC_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 7,
+        "modelCount": 8,
         "models": [
+          "Amazon Ergo",
           "Kimi K3.1 Pro",
           "DeepSeek V4.1 Flash 1017",
           "GLM-5.3-Flash",
@@ -13417,7 +13419,7 @@
           "GLM-4.7-Flash",
           "GPT OSS 120B"
         ],
-        "openWeightModels": 7,
+        "openWeightModels": 8,
         "outputs": [
           "text"
         ],
@@ -13428,7 +13430,7 @@
         "snippet": "SYNTHETIC_API_KEY=",
         "docs": "https://synthetic.new/pricing"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-14"
     },
     {
       "id": "models-dev:synthorai",

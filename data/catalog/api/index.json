@@ -1,8 +1,8 @@
 {
   "category": "api",
   "nameKo": "API",
-  "fetchedAt": "2026-12-14",
-  "total": 13636,
+  "fetchedAt": "2026-12-15",
+  "total": 13658,
   "subcategories": [
     {
       "id": "ai-llm",
@@ -116,7 +116,7 @@
     {
       "id": "ai-other",
       "nameKo": "그 밖의 AI·머신러닝",
-      "count": 165,
+      "count": 170,
       "sources": [
         {
           "id": "apis-guru",
@@ -126,7 +126,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 83
+          "count": 88
         },
         {
           "id": "official",
@@ -256,7 +256,7 @@
     {
       "id": "weather",
       "nameKo": "날씨·환경",
-      "count": 125,
+      "count": 126,
       "sources": [
         {
           "id": "apis-guru",
@@ -271,7 +271,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 22
+          "count": 23
         },
         {
           "id": "public-api-lists",
@@ -288,7 +288,7 @@
     {
       "id": "finance",
       "nameKo": "금융·암호화폐·환율",
-      "count": 589,
+      "count": 592,
       "sources": [
         {
           "id": "apis-guru",
@@ -303,7 +303,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 155
+          "count": 158
         },
         {
           "id": "public-api-lists",
@@ -320,7 +320,7 @@
     {
       "id": "payments",
       "nameKo": "결제·쇼핑",
-      "count": 266,
+      "count": 267,
       "sources": [
         {
           "id": "apis-guru",
@@ -335,7 +335,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 32
+          "count": 33
         },
         {
           "id": "official",
@@ -384,7 +384,7 @@
     {
       "id": "auth-security",
       "nameKo": "로그인·보안",
-      "count": 208,
+      "count": 210,
       "sources": [
         {
           "id": "apis-guru",
@@ -399,7 +399,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 49
+          "count": 51
         },
         {
           "id": "official",
@@ -421,7 +421,7 @@
     {
       "id": "dev",
       "nameKo": "개발 도구",
-      "count": 902,
+      "count": 905,
       "sources": [
         {
           "id": "apis-guru",
@@ -436,7 +436,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 175
+          "count": 178
         },
         {
           "id": "public-api-lists",
@@ -453,7 +453,7 @@
     {
       "id": "business",
       "nameKo": "업무·생산성",
-      "count": 472,
+      "count": 476,
       "sources": [
         {
           "id": "apis-guru",
@@ -468,7 +468,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 139
+          "count": 143
         },
         {
           "id": "public-api-lists",
@@ -517,7 +517,7 @@
     {
       "id": "news-social",
       "nameKo": "뉴스·소셜",
-      "count": 198,
+      "count": 200,
       "sources": [
         {
           "id": "apis-guru",
@@ -532,7 +532,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 71
+          "count": 73
         },
         {
           "id": "public-api-lists",
@@ -608,7 +608,7 @@
     {
       "id": "life",
       "nameKo": "생활·음식·건강·스포츠",
-      "count": 329,
+      "count": 330,
       "sources": [
         {
           "id": "apis-guru",
@@ -618,7 +618,7 @@
         {
           "id": "marcelscruz",
           "name": "Public APIs (marcelscruz)",
-          "count": 89
+          "count": 90
         },
         {
           "id": "public-api-lists",
@@ -683,8 +683,8 @@
       "license": "MIT (list text); each API has its own terms",
       "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting.",
       "file": "marcelscruz.json",
-      "count": 1176,
-      "fetchedAt": "2026-12-14"
+      "count": 1198,
+      "fetchedAt": "2026-12-15"
     },
     {
       "id": "models-dev",
@@ -694,7 +694,7 @@
       "note": "Every provider in api.json. summary = the provider page's own meta description when readable, otherwise a line built from models.dev data. Korean lines (summaryKo) for the big providers are written by 코드잇소. Per-model facts (prices per 1M tokens, limits, modalities, dates) are copied as-is into data/catalog-models/models-dev.json with the collection date (D141); freeTierQuote is a sentence copied as-is from the official pricing page; limitsUrl is the official rate-limit / usage-tier page, hand-checked on limitsCheckedAt and checked alive on every import. metrics.downloads = npm weekly downloads of the official SDK or of the provider's own AI SDK package (named by models.dev, or @ai-sdk/<provider id> when that package exists), whichever is larger (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting.",
       "file": "models-dev.json",
       "count": 330,
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-15"
     },
     {
       "id": "official",
@@ -704,7 +704,7 @@
       "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting.",
       "file": "official.json",
       "count": 225,
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-15"
     },
     {
       "id": "openrouter",

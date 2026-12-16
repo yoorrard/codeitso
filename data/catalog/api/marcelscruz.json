@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-15",
-  "count": 1198,
+  "fetchedAt": "2026-12-16",
+  "count": 1210,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -1180,6 +1180,30 @@
       }
     },
     {
+      "id": "marcelscruz:alertadata",
+      "name": "Alertadata",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Daily public tenders, job postings and economic calendar from official sources, as an API and an MCP server for AI agents; free samples without a key",
+      "url": "https://alertadata.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "marcelscruz:alpha-bazaar",
       "name": "Alpha Bazaar",
       "kind": "finance",
@@ -2275,6 +2299,30 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:attendance-calculator",
+      "name": "Attendance Calculator",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Attendance percentage, safe-bunk and recovery calculations for students",
+      "url": "https://attendancecalculator.org/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:audd",
@@ -4564,7 +4612,7 @@
       "name": "CheckThatPhone",
       "kind": "messaging",
       "category": "api",
-      "summary": "Real-time phone validation API for US & Canada: carrier and line type from live carrier data, portability, deliverability, GeoIP and TCPA litigator scrub",
+      "summary": "Phone validation API for US and Canadian numbers: carrier, line type, porting and recent deactivation from a live carrier dip; optional TCPA litigator and free state do-not-call (38 states plus DC) checks.",
       "url": "https://checkthatphone.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -4580,7 +4628,7 @@
         "cors": "unknown",
         "listCategory": "Phone"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:chord",
@@ -5848,6 +5896,30 @@
       "fetchedAt": "2026-11-25"
     },
     {
+      "id": "marcelscruz:cruisello-routes",
+      "name": "Cruisello Routes",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Sea routes between ports or coordinates as GeoJSON, with distance in km and nautical miles",
+      "url": "https://cruisello.com/business/routes",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "marcelscruz:crustapi",
       "name": "CrustAPI",
       "kind": "dev",
@@ -5870,6 +5942,30 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:crypto-papi",
+      "name": "Crypto Papi",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Historical and live crypto prices since 2011 in 170+ fiat currencies at central-bank rates, OHLCV and capital gains",
+      "url": "https://cryptopapi.dev",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:cryptokeyhole",
@@ -8653,15 +8749,15 @@
       },
       "tags": [
         "auth-apikey",
-        "business"
+        "calendar"
       ],
       "preview": {
         "type": "api",
         "auth": "apiKey",
         "cors": "no",
-        "listCategory": "Business"
+        "listCategory": "Calendar"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:feedframer",
@@ -9680,6 +9776,30 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "marcelscruz:fundedthisweek",
+      "name": "FundedThisWeek",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts",
+      "url": "https://fundedthisweek.com/startup-funding-api/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:funeralcompare",
@@ -14289,6 +14409,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:lookupdock",
+      "name": "LookupDock",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Check US phone numbers for covered state Do Not Call matches, known TCPA litigators, line type and carrier. Also validates emails and IPs",
+      "url": "https://lookupdock.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "marcelscruz:loteria-online",
       "name": "Lotería Online",
       "kind": "entertainment",
@@ -16335,6 +16478,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:notify",
+      "name": "Notify",
+      "kind": "business",
+      "category": "api",
+      "summary": "Job postings from employers' own career sites (Workday, Greenhouse, Lever, iCIMS and more), with a change feed of new, closed and reopened jobs",
+      "url": "https://notify.careers/data-api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "marcelscruz:notilify",
       "name": "Notilify",
       "kind": "messaging",
@@ -16427,6 +16593,29 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-12-14"
+    },
+    {
+      "id": "marcelscruz:nume-cnpj",
+      "name": "Nume CNPJ",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Brazilian companies by CNPJ on Receita Federal data, with partners, Simples/MEI, state registrations, tax debt, sanctions and change webhooks",
+      "url": "https://nume.solutions/cnpj/api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "government"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:nutrient-data-extraction-api",
@@ -16830,6 +17019,29 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-11-25"
+    },
+    {
+      "id": "marcelscruz:onefeed",
+      "name": "OneFeed",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Search public posts, comments and trends from Xiaohongshu, Douyin and WeChat with OneFeedAPI",
+      "url": "https://onefeedapi.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:onlinecompiler",
@@ -20427,6 +20639,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:restaurant-web-presence",
+      "name": "Restaurant Web Presence",
+      "kind": "life",
+      "category": "api",
+      "summary": "Restaurant website checks, city comparisons and multilingual research from Porch & Paige",
+      "url": "https://research.porchandpaige.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "food-drink"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "marcelscruz:restosignals",
       "name": "RestoSignals",
       "kind": "business",
@@ -21213,6 +21449,53 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-12-09"
+    },
+    {
+      "id": "marcelscruz:scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Web scraping API with 144 JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X data, plus an MCP server",
+      "url": "https://scrapingrabbit.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "marcelscruz:screenshot-ar",
+      "name": "Screenshot AR",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Screenshots, clean Markdown, PDFs and change alerts for public web pages, with an MCP server and 100 free captures a month",
+      "url": "https://screenshot.com.ar/en",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "development"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:screenshot-scout",
@@ -22340,11 +22623,11 @@
       "fetchedAt": "2026-11-23"
     },
     {
-      "id": "marcelscruz:signalbeam-hiring",
-      "name": "SignalBeam Hiring",
+      "id": "marcelscruz:signalbeam-careers-directory",
+      "name": "SignalBeam Careers Directory",
       "kind": "business",
       "category": "api",
-      "summary": "Check job openings by company domain and title, with first-seen dates and links to the original listings",
+      "summary": "Find public employer careers pages by company domain and identify the job board provider",
       "url": "https://hiring.signalbeam.dev/",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -22361,7 +22644,7 @@
         "cors": "yes",
         "listCategory": "Jobs"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:signalkin",

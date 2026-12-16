@@ -7,8 +7,8 @@
     "note": "Hub에는 공개 데이터셋이 50만 개 넘게 있다. 설명이 없는 데이터셋은 이름과 만든 곳으로 짧게 적는다. metrics.trend = 허브의 trendingScore(요즘 뜨는 정도, 인기순에만 쓴다).",
     "cut": "최근 30일 내려받기 10,000회 이상 또는 좋아요 100개 이상 또는 요즘 뜨는 순 상위 300개. 카드 설명이 없으면 좋아요 20개 이상만"
   },
-  "fetchedAt": "2026-12-15",
-  "count": 4758,
+  "fetchedAt": "2026-12-16",
+  "count": 4763,
   "items": [
     {
       "id": "hf-datasets:0001ama--multimodal-data-annotator-dataset",
@@ -3078,6 +3078,35 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "hf-datasets:agentcyberrange--webexploitbench-v1.2",
+      "name": "AgentCyberRange/WebExploitBench-v1.2",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "WebExploitBench is a gated cybersecurity benchmark dataset for controlled web exploitation evaluation. It contains vulnerable web application artifacts, challenge metadata, verification assets, and supporting files for reproducible research and safety evaluation.",
+      "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "Apache-2.0",
+      "metrics": {
+        "downloads": 9844,
+        "likes": 59,
+        "trend": 5,
+        "updatedAt": "2026-11-21"
+      },
+      "tags": [
+        "gated"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "AgentCyberRange",
+        "gated": true,
+        "host": "huggingface"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:agentic-search-review-team--agentic-search",
       "name": "agentic-search-review-team/agentic-search",
       "kind": "ai-training",
@@ -5633,32 +5662,23 @@
         "downloads": 221298,
         "likes": 1,
         "trend": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "de",
-        "en",
-        "tabular",
-        "text"
+        "en"
       ],
       "preview": {
         "type": "dataset",
         "author": "akderekaan",
-        "formats": [
-          "parquet"
-        ],
         "host": "huggingface",
         "languages": [
           "en",
           "de"
         ],
-        "modalities": [
-          "tabular",
-          "text"
-        ],
         "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:akhadangi--noisefit-lm-eval-results",
@@ -5860,12 +5880,12 @@
       },
       "metrics": {
         "downloads": 12438,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
-        "tabular",
         "text",
         "time-series-forecasting"
       ],
@@ -5880,15 +5900,14 @@
           "en"
         ],
         "modalities": [
-          "tabular",
           "text"
         ],
-        "size": "10K<n<100K",
+        "size": "n<1K",
         "tasks": [
           "time-series-forecasting"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:alayalab--worldrover-6scenes",
@@ -6170,9 +6189,9 @@
       },
       "license": "Apache-2.0",
       "metrics": {
-        "downloads": 20754,
+        "downloads": 22572,
         "likes": 0,
-        "updatedAt": "2026-12-07"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "3d",
@@ -6195,7 +6214,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:alea-institute--kl3m-data-snapshot-20250324",
@@ -6871,7 +6890,7 @@
       "name": "Alibaba-VELLDEPTH/MMA-SafetyBench",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "A benchmark for multimodal agent safety evaluation across Web, desktop GUI, Mobile, Document, and Video tasks.",
+      "summary": "A Benchmark for Multimodal Agent Safety Evaluation",
       "url": "https://huggingface.co/datasets/Alibaba-VELLDEPTH/MMA-SafetyBench",
       "source": {
         "name": "Hugging Face Datasets",
@@ -6879,9 +6898,10 @@
       },
       "license": "CC-BY-4.0",
       "metrics": {
-        "downloads": 55970,
-        "likes": 20,
-        "updatedAt": "2026-10-30"
+        "downloads": 61104,
+        "likes": 18,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "image",
@@ -6902,7 +6922,7 @@
         ],
         "size": "1K<n<10K"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:alibabagroup--emcr",
@@ -9734,9 +9754,10 @@
       },
       "license": "ODC-By-1.0",
       "metrics": {
-        "downloads": 23789,
-        "likes": 5,
-        "updatedAt": "2026-11-06"
+        "downloads": 21889,
+        "likes": 6,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "robotics",
@@ -9758,12 +9779,12 @@
           "timeseries",
           "video"
         ],
-        "size": "100M<n<1B",
+        "size": "10M<n<100M",
         "tasks": [
           "robotics"
         ]
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:allenai--tulu-3-sft-mixture",
@@ -10193,6 +10214,41 @@
       "fetchedAt": "2026-12-02"
     },
     {
+      "id": "hf-datasets:alliteraryalligator--bookreviewclaims",
+      "name": "AlliteraryAlligator/BookReviewClaims",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Verbatim claim units from Goodreads book reviews. Review texts are in",
+      "url": "https://huggingface.co/datasets/AlliteraryAlligator/BookReviewClaims",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 24021,
+        "likes": 0,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "gated",
+        "text"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "AlliteraryAlligator",
+        "formats": [
+          "parquet"
+        ],
+        "gated": true,
+        "host": "huggingface",
+        "modalities": [
+          "text"
+        ],
+        "size": "10M<n<100M"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:alljoined--alljoined-1.6m",
       "name": "Alljoined/Alljoined-1.6M",
       "kind": "ai-training",
@@ -10235,7 +10291,7 @@
       "name": "AllRatesToday/central-bank-exchange-rates",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "Official exchange rates published by 141 central banks and 68 tax and customs authorities, as one CSV per institution: 16,524,310 rows, the oldest series from 1914, latest table in this mirror 2026-12-12.",
+      "summary": "Official exchange rates published by 141 central banks and 68 tax and customs authorities, as one CSV per institution: 16,525,652 rows, the oldest series from 1914, latest table in this mirror 2026-12-13.",
       "url": "https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates",
       "source": {
         "name": "Hugging Face Datasets",
@@ -10245,7 +10301,7 @@
       "metrics": {
         "downloads": 78622,
         "likes": 2,
-        "updatedAt": "2026-12-14"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
@@ -10272,7 +10328,7 @@
           "time-series-forecasting"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:allsides--simready-scanned-objects",
@@ -10393,26 +10449,15 @@
       "metrics": {
         "downloads": 11189,
         "likes": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
-      "tags": [
-        "tabular",
-        "text"
-      ],
+      "tags": [],
       "preview": {
         "type": "dataset",
         "author": "AlphaDojo",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "100K<n<1M"
+        "host": "huggingface"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:alpindale--two-million-bluesky-posts",
@@ -11321,8 +11366,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 99988,
-        "likes": 299,
-        "trend": 36,
+        "likes": 338,
+        "trend": 27,
         "updatedAt": "2026-12-14"
       },
       "tags": [
@@ -11352,7 +11397,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:amphionlive--emiliaduplex-compact",
@@ -11368,8 +11413,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 19855,
-        "likes": 102,
-        "trend": 9,
+        "likes": 137,
+        "trend": 7,
         "updatedAt": "2026-12-14"
       },
       "tags": [
@@ -11391,7 +11436,7 @@
         ],
         "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:amphora--qwq-longcot-130k",
@@ -12653,28 +12698,21 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 13920,
+        "downloads": 14502,
         "likes": 2,
         "updatedAt": "2026-07-15"
       },
       "tags": [
         "en",
-        "image",
         "image-classification",
         "image-feature-extraction"
       ],
       "preview": {
         "type": "dataset",
         "author": "anonymous-review-dataset-2026",
-        "formats": [
-          "imagefolder"
-        ],
         "host": "huggingface",
         "languages": [
           "en"
-        ],
-        "modalities": [
-          "image"
         ],
         "size": "10K<n<100K",
         "tasks": [
@@ -12682,7 +12720,7 @@
           "image-classification"
         ]
       },
-      "fetchedAt": "2026-11-28"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:anonymous-user-submission--poison-3dgs",
@@ -13127,8 +13165,9 @@
       },
       "license": "CC-BY-4.0",
       "metrics": {
-        "downloads": 67924,
-        "likes": 84,
+        "downloads": 68242,
+        "likes": 89,
+        "trend": 3,
         "updatedAt": "2026-07-07"
       },
       "tags": [
@@ -13140,7 +13179,7 @@
         "gated": true,
         "host": "huggingface"
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:anthropic--biomysterybench-preview",
@@ -13219,20 +13258,30 @@
         "downloads": 26093,
         "likes": 607,
         "trend": 3,
-        "updatedAt": "2026-09-30"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
-        "en"
+        "en",
+        "tabular",
+        "text"
       ],
       "preview": {
         "type": "dataset",
         "author": "Anthropic",
+        "formats": [
+          "csv"
+        ],
         "host": "huggingface",
         "languages": [
           "en"
-        ]
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "10M<n<100M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:anthropic--hh-rlhf",
@@ -13712,6 +13761,33 @@
         ]
       },
       "fetchedAt": "2026-12-14"
+    },
+    {
+      "id": "hf-datasets:apart--harmful-manipulation-report",
+      "name": "apart/harmful-manipulation-report",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "This dataset holds the Inspect AI logs behind thirteen evaluations in the report Evaluating AI Models for Harmful Manipulation, which the European Commission published on 9 December 2026. The models are GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash. The logs contain harmful model outputs.",
+      "url": "https://huggingface.co/datasets/apart/harmful-manipulation-report",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "Apache-2.0",
+      "metrics": {
+        "downloads": 286,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-09"
+      },
+      "tags": [],
+      "preview": {
+        "type": "dataset",
+        "author": "apart",
+        "host": "huggingface",
+        "size": "100K<n<1M"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:appendpage--ledger",
@@ -15633,7 +15709,7 @@
       "name": "ArnieRamesh/CounterStrike-Dataset",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "A large-scale, 10-POV Counter-Strike 2 gameplay dataset for multi-agent world modeling, action modeling, and 3D scene understanding.",
+      "summary": "CounterStrike-25K is a dataset of 25,000+ hours of professional Counter-Strike 2 gameplay across 8 maps with 10 synchronized player views per round. It pairs 720p 32 FPS first-person video and lossless stereo audio with 64 Hz actions, game states, events, 2D bounding boxes, pixel masks, 3D poses,…",
       "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
       "source": {
         "name": "Hugging Face Datasets",
@@ -15642,9 +15718,9 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 60009,
-        "likes": 504,
-        "trend": 19,
-        "updatedAt": "2026-12-03"
+        "likes": 530,
+        "trend": 16,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "3d",
@@ -15674,7 +15750,7 @@
           "object-detection"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:array--cola",
@@ -15771,6 +15847,46 @@
         ]
       },
       "fetchedAt": "2026-12-14"
+    },
+    {
+      "id": "hf-datasets:art-institute-of-chicago--api-data",
+      "name": "art-institute-of-chicago/api-data",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Founded in 1879, the Art Institute of Chicago is one of the world’s major museums, housing an extraordinary collection of objects from across places, cultures, and time.",
+      "url": "https://huggingface.co/datasets/art-institute-of-chicago/api-data",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 52,
+        "likes": 38,
+        "trend": 6,
+        "updatedAt": "2026-12-14"
+      },
+      "tags": [
+        "en",
+        "tabular",
+        "text"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "art-institute-of-chicago",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "100K<n<1M"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:artefactory--argimi-ardian-finance-10k-text-image",
@@ -16201,7 +16317,7 @@
           "audio",
           "text"
         ],
-        "size": "1M<n<10M",
+        "size": "10M<n<100M",
         "tasks": [
           "automatic-speech-recognition",
           "text-to-speech",
@@ -16209,7 +16325,7 @@
           "text-to-image"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:artur-muratov--multilingual-speech-commands-15lang",
@@ -16661,7 +16777,7 @@
       "name": "ASSISTments/FoundationalASSIST",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "Access requests will be faster if you have a university or research-affiliated email associated with your Hugging Face account",
+      "summary": "Delayed Approvals: Due to the maintainer of this dataset being human (not AI) and celebrating the holidays, expect delays in getting approved from 12/21-1/11.",
       "url": "https://huggingface.co/datasets/ASSISTments/FoundationalASSIST",
       "source": {
         "name": "Hugging Face Datasets",
@@ -16669,10 +16785,10 @@
       },
       "license": "CC-BY-NC-4.0",
       "metrics": {
-        "downloads": 989,
-        "likes": 146,
-        "trend": 1,
-        "updatedAt": "2026-12-07"
+        "downloads": 965,
+        "likes": 150,
+        "trend": 2,
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "gated",
@@ -16693,7 +16809,7 @@
         ],
         "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:asterizer--ezaris-training-sets",
@@ -16949,7 +17065,7 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 8247,
-        "likes": 227,
+        "likes": 251,
         "trend": 8,
         "updatedAt": "2026-09-24"
       },
@@ -16968,7 +17084,7 @@
           "video-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:audiocc-lab--libripara",
@@ -17147,7 +17263,7 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 1363,
-        "likes": 30,
+        "likes": 63,
         "trend": 8,
         "updatedAt": "2026-12-13"
       },
@@ -17166,7 +17282,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:autelrobotics--cosfly",
@@ -17753,7 +17869,7 @@
       },
       "metrics": {
         "downloads": 2362,
-        "likes": 189,
+        "likes": 216,
         "trend": 14,
         "updatedAt": "2026-12-06"
       },
@@ -17778,7 +17894,7 @@
         ],
         "size": "10M<n<100M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:axiong--imagenet-r",
@@ -18593,6 +18709,48 @@
       "fetchedAt": "2026-12-10"
     },
     {
+      "id": "hf-datasets:baai--heir-dataset",
+      "name": "BAAI/HEIR-Dataset",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "HEIR: Harness Egocentric Intent for Human-Robot Interactions",
+      "url": "https://huggingface.co/datasets/BAAI/HEIR-Dataset",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "MIT",
+      "metrics": {
+        "downloads": 2017,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-10"
+      },
+      "tags": [
+        "en",
+        "robotics",
+        "video",
+        "zh"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "BAAI",
+        "host": "huggingface",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "modalities": [
+          "video"
+        ],
+        "size": "1K<n<10K",
+        "tasks": [
+          "robotics"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:baai--industrycorpus",
       "name": "BAAI/IndustryCorpus",
       "kind": "ai-training",
@@ -19358,6 +19516,39 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "hf-datasets:baselabs--nibbling-environments",
+      "name": "baselabs/nibbling-environments",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Harbor task packages for the training environments used to train Nibbling, in the Harbor task format.",
+      "url": "https://huggingface.co/datasets/baselabs/nibbling-environments",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 3,
+        "likes": 5,
+        "trend": 5,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "en",
+        "gated"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "baselabs",
+        "gated": true,
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "size": "10K<n<100K"
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:basis-ai--basis-conversations-1500",
       "name": "basis-ai/basis-conversations-1500",
       "kind": "ai-training",
@@ -19661,6 +19852,50 @@
         ]
       },
       "fetchedAt": "2026-12-06"
+    },
+    {
+      "id": "hf-datasets:bebhuvan--sansad-debates",
+      "name": "bebhuvan/sansad-debates",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "OpenIndica: Sansad — Indian Parliamentary Proceedings & Legislative Archive (1854–2026)",
+      "url": "https://huggingface.co/datasets/bebhuvan/sansad-debates",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC0-1.0",
+      "metrics": {
+        "downloads": 4425,
+        "likes": 4,
+        "trend": 4,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "en",
+        "hi",
+        "question-answering",
+        "summarization",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "bebhuvan",
+        "host": "huggingface",
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "size": "100K<n<1M",
+        "tasks": [
+          "text-retrieval",
+          "question-answering",
+          "summarization",
+          "text-classification"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:behavior-1k--2025-challenge-demos",
@@ -20092,7 +20327,7 @@
       "name": "beketov027/soccer-eval-clips",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "5982 clips of amateur and youth football, each 30 s (750 frames at 25 fps, 1920×1080, H.264, no audio; 51 clips are shorter final chunks), collected on 2026-11-13 from publicly accessible evaluation URLs (scoredata.me/chunks/…) used between 2026-04-03 and 2026-12-15.",
+      "summary": "6001 clips of amateur and youth football, each 30 s (750 frames at 25 fps, 1920×1080, H.264, no audio; 51 clips are shorter final chunks), collected on 2026-11-13 from publicly accessible evaluation URLs (scoredata.me/chunks/…) used between 2026-04-03 and 2026-12-16.",
       "url": "https://huggingface.co/datasets/beketov027/soccer-eval-clips",
       "source": {
         "name": "Hugging Face Datasets",
@@ -20102,7 +20337,7 @@
         "downloads": 67416,
         "likes": 2,
         "trend": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "gated",
@@ -20126,7 +20361,7 @@
           "video-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:beleriand--apex-agents",
@@ -20747,7 +20982,7 @@
         "downloads": 2068,
         "likes": 5,
         "trend": 5,
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "tabular",
@@ -20764,9 +20999,9 @@
           "tabular",
           "text"
         ],
-        "size": "100K<n<1M"
+        "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:benediktkol--ddos",
@@ -21849,9 +22084,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 15142,
-        "likes": 793,
-        "trend": 6,
+        "downloads": 14076,
+        "likes": 878,
+        "trend": 5,
         "updatedAt": "2026-08-03"
       },
       "tags": [
@@ -21881,7 +22116,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-13"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:bigcode--the-stack-v2-dedup",
@@ -21941,8 +22176,8 @@
       },
       "metrics": {
         "downloads": 2257,
-        "likes": 116,
-        "trend": 20,
+        "likes": 149,
+        "trend": 21,
         "updatedAt": "2026-12-14"
       },
       "tags": [
@@ -21978,7 +22213,7 @@
           "image-to-text"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:biglam--europeana-newspapers",
@@ -22331,8 +22566,8 @@
       "license": "MIT",
       "metrics": {
         "downloads": 770,
-        "likes": 4,
-        "trend": 4,
+        "likes": 48,
+        "trend": 5,
         "updatedAt": "2026-08-21"
       },
       "tags": [
@@ -22362,7 +22597,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:bilgem-ai--hellaswag-tr",
@@ -22419,7 +22654,7 @@
       },
       "metrics": {
         "downloads": 327,
-        "likes": 6,
+        "likes": 38,
         "trend": 5,
         "updatedAt": "2026-12-14"
       },
@@ -22446,7 +22681,7 @@
           "image-text-to-text"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:billpsomas--fcprague",
@@ -22461,7 +22696,7 @@
       },
       "metrics": {
         "downloads": 770,
-        "likes": 78,
+        "likes": 118,
         "trend": 8,
         "updatedAt": "2026-12-14"
       },
@@ -22488,7 +22723,7 @@
           "image-text-to-text"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:biogod--hesrt",
@@ -22545,7 +22780,7 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 604,
-        "likes": 5,
+        "likes": 40,
         "trend": 5,
         "updatedAt": "2026-12-13"
       },
@@ -22564,7 +22799,7 @@
         ],
         "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:biraripc--curated-mnist-export",
@@ -24303,41 +24538,6 @@
         "tasks": [
           "robotics"
         ]
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
-      "id": "hf-datasets:branles14--ultrachat-uncensored-full",
-      "name": "branles14/ultrachat-uncensored_full",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Ultrachat-Uncensored is a variant of the original Ultrachat dataset available at Ultrachat, where any examples where the bot's messages match the specified terms are removed. These terms can be found in filters.txt.",
-      "url": "https://huggingface.co/datasets/branles14/ultrachat-uncensored_full",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "CC-BY-NC-4.0",
-      "metrics": {
-        "downloads": 228,
-        "likes": 8,
-        "trend": 2.0999999999999996,
-        "updatedAt": "2023-07-20"
-      },
-      "tags": [
-        "text"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "branles14",
-        "formats": [
-          "json"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "text"
-        ],
-        "size": "100K<n<1M"
       },
       "fetchedAt": "2026-12-15"
     },
@@ -26823,9 +27023,9 @@
       },
       "license": "MIT",
       "metrics": {
-        "downloads": 2646,
-        "likes": 341,
-        "trend": 8,
+        "downloads": 2821,
+        "likes": 391,
+        "trend": 4,
         "updatedAt": "2026-12-04"
       },
       "tags": [
@@ -26851,7 +27051,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ccore--threejs-3d-glb-assets",
@@ -26867,8 +27067,8 @@
       "license": "MIT",
       "metrics": {
         "downloads": 4788,
-        "likes": 49,
-        "trend": 3,
+        "likes": 54,
+        "trend": 5,
         "updatedAt": "2026-11-07"
       },
       "tags": [
@@ -26898,7 +27098,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ccore--threejs-3d-scenes",
@@ -29324,15 +29524,23 @@
         "updatedAt": "2026-12-16"
       },
       "tags": [
-        "gated"
+        "gated",
+        "text"
       ],
       "preview": {
         "type": "dataset",
         "author": "cis-lmu",
+        "formats": [
+          "text"
+        ],
         "gated": true,
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "text"
+        ],
+        "size": "100K<n<1M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:cisimcik--turkish-chat-max-25k",
@@ -31977,7 +32185,7 @@
       },
       "metrics": {
         "downloads": 2647,
-        "likes": 174,
+        "likes": 215,
         "trend": 5,
         "updatedAt": "2025-06-06"
       },
@@ -32004,7 +32212,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:commoncrawl--atlantic-cc-v1.0",
@@ -33917,19 +34125,28 @@
       "metrics": {
         "downloads": 59299,
         "likes": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
+        "tabular",
         "tabular-classification",
-        "tabular-regression"
+        "tabular-regression",
+        "text"
       ],
       "preview": {
         "type": "dataset",
         "author": "CyberMax-tools",
+        "formats": [
+          "csv"
+        ],
         "host": "huggingface",
         "languages": [
           "en"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
         ],
         "size": "10M<n<100M",
         "tasks": [
@@ -33937,7 +34154,7 @@
           "tabular-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:cybernative--code-vulnerability-security-dpo",
@@ -34004,53 +34221,6 @@
         "size": "n<1K"
       },
       "fetchedAt": "2026-12-08"
-    },
-    {
-      "id": "hf-datasets:czyzi0--the-mc-speech-dataset",
-      "name": "czyzi0/the-mc-speech-dataset",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "This is public domain speech dataset consisting of 24018 short audio clips of a single speaker reading sentences in Polish. A transcription is provided for each clip. Clips have total length of more than 22 hours.",
-      "url": "https://huggingface.co/datasets/czyzi0/the-mc-speech-dataset",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "CC0-1.0",
-      "metrics": {
-        "downloads": 500,
-        "likes": 12,
-        "trend": 2,
-        "updatedAt": "2024-03-16"
-      },
-      "tags": [
-        "audio",
-        "automatic-speech-recognition",
-        "pl",
-        "text",
-        "text-to-speech"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "czyzi0",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "pl"
-        ],
-        "modalities": [
-          "audio",
-          "text"
-        ],
-        "size": "10K<n<100K",
-        "tasks": [
-          "text-to-speech",
-          "automatic-speech-recognition"
-        ]
-      },
-      "fetchedAt": "2026-12-14"
     },
     {
       "id": "hf-datasets:d0rb--mancelle-sft-inputs-collab",
@@ -34329,9 +34499,10 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 30282,
-        "likes": 0,
-        "updatedAt": "2026-12-09"
+        "downloads": 30939,
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [],
       "preview": {
@@ -34340,7 +34511,7 @@
         "host": "huggingface",
         "size": "100K<n<1M"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:dagroup-pku--humannet",
@@ -36046,10 +36217,10 @@
       },
       "license": "CC-BY-SA-4.0",
       "metrics": {
-        "downloads": 41013,
-        "likes": 28,
-        "trend": 3,
-        "updatedAt": "2026-08-06"
+        "downloads": 41125,
+        "likes": 29,
+        "trend": 4,
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "document",
@@ -36082,7 +36253,7 @@
           "text-retrieval"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:datacurve--deep-swe",
@@ -40197,8 +40368,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 168,
-        "likes": 37,
-        "trend": 6,
+        "likes": 73,
+        "trend": 7,
         "updatedAt": "2026-12-12"
       },
       "tags": [
@@ -40228,7 +40399,7 @@
           "audio-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:domyn--domyn-edge-pretraining-mix-8.4t",
@@ -40964,10 +41135,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 12972,
+        "downloads": 13620,
         "likes": 2,
-        "trend": 1,
-        "updatedAt": "2026-12-02"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -40982,7 +41152,7 @@
           "en"
         ]
       },
-      "fetchedAt": "2026-12-08"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:dsffgfg456--fable-5-coding-and-debugging-traces",
@@ -40998,8 +41168,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 3100,
-        "likes": 95,
-        "trend": 19,
+        "likes": 127,
+        "trend": 20,
         "updatedAt": "2026-08-05"
       },
       "tags": [
@@ -41027,7 +41197,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:dsinghvi--eval-awareness",
@@ -41200,7 +41370,7 @@
       "metrics": {
         "downloads": 15164,
         "likes": 1,
-        "updatedAt": "2026-12-06"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "gated",
@@ -41223,7 +41393,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:dunyiguo--terminal-bench-2-leaderboard",
@@ -41460,8 +41630,8 @@
       },
       "metrics": {
         "downloads": 1751,
-        "likes": 41,
-        "trend": 9,
+        "likes": 82,
+        "trend": 8,
         "updatedAt": "2026-12-08"
       },
       "tags": [
@@ -41493,7 +41663,7 @@
           "image-text-to-text"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:e-dealba--m2s2",
@@ -41608,9 +41778,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 56604,
+        "downloads": 62197,
         "likes": 2,
-        "updatedAt": "2026-11-12"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -41641,7 +41811,7 @@
           "image-text-to-text"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:earther--research10-archive",
@@ -42382,22 +42552,13 @@
         "likes": 4,
         "updatedAt": "2026-12-15"
       },
-      "tags": [
-        "image"
-      ],
+      "tags": [],
       "preview": {
         "type": "dataset",
         "author": "EEGDash",
-        "formats": [
-          "imagefolder"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "image"
-        ],
-        "size": "n<1K"
+        "host": "huggingface"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:efederici--scrivania-harbor",
@@ -42444,6 +42605,47 @@
         ]
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:egodata-backup--ego-hand-recordings",
+      "name": "egodata-backup/ego-hand-recordings",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "第一视角双手操作数据集，包含 RGB-D、双手 IMU、120 Hz 光学动捕和由 FZ 转换的 MANO 骨架。登录获准访问的 Hugging Face 账号即可浏览样本、按动作选片和下载数据。",
+      "url": "https://huggingface.co/datasets/egodata-backup/ego-hand-recordings",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 13069,
+        "likes": 0,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "gated",
+        "tabular",
+        "text",
+        "zh"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "egodata-backup",
+        "formats": [
+          "parquet"
+        ],
+        "gated": true,
+        "host": "huggingface",
+        "languages": [
+          "zh"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "1K<n<10K"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:egosteer--egosteer-egocentric",
@@ -43164,8 +43366,9 @@
       },
       "license": "MIT",
       "metrics": {
-        "downloads": 290623,
-        "likes": 115,
+        "downloads": 315035,
+        "likes": 118,
+        "trend": 3,
         "updatedAt": "2025-01-12"
       },
       "tags": [
@@ -43183,7 +43386,7 @@
         ],
         "size": "10K<n<100K"
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:eleutherai--lambada-openai",
@@ -44511,10 +44714,10 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 14131,
-        "likes": 2,
+        "downloads": 15414,
+        "likes": 4,
         "trend": 1,
-        "updatedAt": "2026-11-24"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -44540,7 +44743,7 @@
           "robotics"
         ]
       },
-      "fetchedAt": "2026-12-08"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:engineeringsoftware--plsemanticsbench",
@@ -45331,6 +45534,54 @@
         ]
       },
       "fetchedAt": "2026-12-12"
+    },
+    {
+      "id": "hf-datasets:ernie-research--unlimited-svg-bench",
+      "name": "ernie-research/Unlimited-SVG-Bench",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Image-to-SVG evaluation · 500 images · 4 groups · 15 categories · 22,796 scored checks",
+      "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 144,
+        "likes": 21,
+        "trend": 17,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "en",
+        "image",
+        "image-to-text",
+        "tabular",
+        "text",
+        "zh"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "ernie-research",
+        "formats": [
+          "json"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "zh",
+          "en"
+        ],
+        "modalities": [
+          "image",
+          "tabular",
+          "text"
+        ],
+        "size": "n<1K",
+        "tasks": [
+          "image-to-text"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ervla--bridge",
@@ -46146,7 +46397,7 @@
       "metrics": {
         "downloads": 406521,
         "likes": 49,
-        "updatedAt": "2026-12-14"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "other",
@@ -46162,12 +46413,12 @@
         "modalities": [
           "text"
         ],
-        "size": "1K<n<10K",
+        "size": "n<1K",
         "tasks": [
           "other"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:evalplus--humanevalplus",
@@ -47361,9 +47612,8 @@
       },
       "license": "CC-BY-NC-4.0",
       "metrics": {
-        "downloads": 218049,
+        "downloads": 210601,
         "likes": 263,
-        "trend": 4,
         "updatedAt": "2025-07-14"
       },
       "tags": [
@@ -47379,7 +47629,7 @@
           "video"
         ]
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:facebook--show3d-dataset",
@@ -50598,139 +50848,6 @@
       "fetchedAt": "2026-12-14"
     },
     {
-      "id": "hf-datasets:fluid-concepts--multimodal-expert-instruction-samples",
-      "name": "fluid-concepts/multimodal-expert-instruction-samples",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Multimodal Expert Instruction Samples - Musical Instrument Lessons with Channel-separated Audio and Video",
-      "url": "https://huggingface.co/datasets/fluid-concepts/multimodal-expert-instruction-samples",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 59,
-        "likes": 6,
-        "trend": 5,
-        "updatedAt": "2026-10-22"
-      },
-      "tags": [
-        "audio",
-        "en",
-        "gated",
-        "tabular",
-        "text",
-        "video"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "fluid-concepts",
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "audio",
-          "tabular",
-          "text",
-          "video"
-        ],
-        "size": "n<1K"
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
-      "id": "hf-datasets:fluid-concepts--multimodal-peer-collaboration-samples",
-      "name": "fluid-concepts/multimodal-peer-collaboration-samples",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Multimodal Peer Collaboration Samples - Embodied Map Task with Two Camera Angles",
-      "url": "https://huggingface.co/datasets/fluid-concepts/multimodal-peer-collaboration-samples",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 49,
-        "likes": 4,
-        "trend": 3,
-        "updatedAt": "2026-10-22"
-      },
-      "tags": [
-        "audio",
-        "en",
-        "gated",
-        "image",
-        "tabular",
-        "text",
-        "video"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "fluid-concepts",
-        "formats": [
-          "json"
-        ],
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "audio",
-          "image",
-          "tabular",
-          "text",
-          "video"
-        ],
-        "size": "n<1K"
-      },
-      "fetchedAt": "2026-12-11"
-    },
-    {
-      "id": "hf-datasets:fluid-concepts--tooltalk-samples",
-      "name": "fluid-concepts/tooltalk-samples",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "ToolTalk Samples - High Quality Duplex Speech and Tool-calling in Customer Service Domain",
-      "url": "https://huggingface.co/datasets/fluid-concepts/tooltalk-samples",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 144,
-        "likes": 4,
-        "trend": 3,
-        "updatedAt": "2026-10-22"
-      },
-      "tags": [
-        "audio",
-        "en",
-        "gated",
-        "text"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "fluid-concepts",
-        "formats": [
-          "audiofolder"
-        ],
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "audio",
-          "text"
-        ],
-        "size": "n<1K"
-      },
-      "fetchedAt": "2026-12-09"
-    },
-    {
       "id": "hf-datasets:fluidinference--jsut-basic5000",
       "name": "FluidInference/JSUT-basic5000",
       "kind": "ai-training",
@@ -51811,7 +51928,7 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 28517,
-        "likes": 116,
+        "likes": 145,
         "trend": 10,
         "updatedAt": "2026-12-11"
       },
@@ -51849,7 +51966,7 @@
           "depth-estimation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:fpvlabs--ego-atlas-100",
@@ -52392,9 +52509,8 @@
       },
       "license": "Apache-2.0",
       "metrics": {
-        "downloads": 24470,
-        "likes": 1155,
-        "trend": 4,
+        "downloads": 24284,
+        "likes": 1192,
         "updatedAt": "2025-04-22"
       },
       "tags": [
@@ -52424,7 +52540,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-08"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:freedomintelligence--medical-o1-verifiable-problem",
@@ -55216,9 +55332,10 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 12901,
-        "likes": 0,
-        "updatedAt": "2026-12-09"
+        "downloads": 13797,
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [],
       "preview": {
@@ -55226,7 +55343,7 @@
         "author": "gh12-0839j4",
         "host": "huggingface"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ghostscientist--semanticwiki-data-v3",
@@ -56514,55 +56631,6 @@
       "fetchedAt": "2026-11-30"
     },
     {
-      "id": "hf-datasets:google--life-bench",
-      "name": "google/life-bench",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Life-Bench: A Benchmark and Knowledge Graph Framework for Multimodal Personalization Beyond Concept Recognition",
-      "url": "https://huggingface.co/datasets/google/life-bench",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "CC-BY-SA-4.0",
-      "metrics": {
-        "downloads": 1992,
-        "likes": 13,
-        "trend": 3,
-        "updatedAt": "2026-12-08"
-      },
-      "tags": [
-        "en",
-        "image",
-        "image-text-to-text",
-        "question-answering",
-        "text",
-        "visual-question-answering"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "google",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "image",
-          "text"
-        ],
-        "size": "10K<n<100K",
-        "tasks": [
-          "visual-question-answering",
-          "question-answering",
-          "image-text-to-text"
-        ]
-      },
-      "fetchedAt": "2026-12-13"
-    },
-    {
       "id": "hf-datasets:google--maptrace",
       "name": "google/MapTrace",
       "kind": "ai-training",
@@ -56659,7 +56727,7 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 186,
-        "likes": 5,
+        "likes": 42,
         "trend": 5,
         "updatedAt": "2026-12-12"
       },
@@ -56692,7 +56760,7 @@
           "feature-extraction"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:google--mseb-svq",
@@ -56846,9 +56914,9 @@
       },
       "license": "CC-BY-4.0",
       "metrics": {
-        "downloads": 1013196,
-        "likes": 645,
-        "trend": 107,
+        "downloads": 998700,
+        "likes": 760,
+        "trend": 93,
         "updatedAt": "2026-12-11"
       },
       "tags": [
@@ -56882,7 +56950,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:google--smol",
@@ -57015,7 +57083,7 @@
       "license": "CC-BY-SA-4.0",
       "metrics": {
         "downloads": 27059,
-        "likes": 368,
+        "likes": 405,
         "trend": 8,
         "updatedAt": "2026-12-14"
       },
@@ -57046,7 +57114,7 @@
           "text-to-speech"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:google--wiki40b",
@@ -57699,55 +57767,6 @@
       "fetchedAt": "2026-11-23"
     },
     {
-      "id": "hf-datasets:gpt-nl--gpt-nl-instruct",
-      "name": "GPT-NL/GPT-NL-Instruct",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "For GPT-NL, we want to use as much as possible, authentic Dutch data. Manual annotation of",
-      "url": "https://huggingface.co/datasets/GPT-NL/GPT-NL-Instruct",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "CC-BY-4.0",
-      "metrics": {
-        "downloads": 135,
-        "likes": 4,
-        "trend": 3,
-        "updatedAt": "2026-12-03"
-      },
-      "tags": [
-        "document",
-        "nl",
-        "question-answering",
-        "summarization",
-        "text",
-        "text-generation"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "GPT-NL",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "nl"
-        ],
-        "modalities": [
-          "document",
-          "text"
-        ],
-        "size": "10K<n<100K",
-        "tasks": [
-          "question-answering",
-          "text-generation",
-          "summarization"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
       "id": "hf-datasets:gpt-omni--voiceassistant-400k",
       "name": "gpt-omni/VoiceAssistant-400K",
       "kind": "ai-training",
@@ -57782,6 +57801,49 @@
         "size": "100K<n<1M"
       },
       "fetchedAt": "2026-12-12"
+    },
+    {
+      "id": "hf-datasets:gradiated--yoda",
+      "name": "gradiated/yoda",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "A curated, open supervised fine-tuning (SFT) dataset of 891 single-turn and multi-turn chat examples where the assistant genuinely answers questions and engages with everyday statements in Yoda's voice.",
+      "url": "https://huggingface.co/datasets/gradiated/yoda",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "Apache-2.0",
+      "metrics": {
+        "downloads": 33,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-14"
+      },
+      "tags": [
+        "en",
+        "text",
+        "text-generation"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "gradiated",
+        "formats": [
+          "json"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size": "n<1K",
+        "tasks": [
+          "text-generation"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:grafanalabs--o11y-bench-leaderboard",
@@ -57985,6 +58047,42 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "hf-datasets:greghavens--fable-5-coding-and-debugging-traces",
+      "name": "greghavens/fable-5-coding-and-debugging-traces",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "2,718 TRAJECTORIES · 15,961 TRAINING ROWS · 956 MB",
+      "url": "https://huggingface.co/datasets/greghavens/fable-5-coding-and-debugging-traces",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-4.0",
+      "metrics": {
+        "downloads": 1607,
+        "likes": 53,
+        "trend": 3,
+        "updatedAt": "2026-08-20"
+      },
+      "tags": [
+        "en",
+        "text-generation"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "greghavens",
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "size": "10K<n<100K",
+        "tasks": [
+          "text-generation"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:gretelai--synthetic-text-to-sql",
       "name": "gretelai/synthetic_text_to_sql",
       "kind": "ai-training",
@@ -58147,6 +58245,55 @@
         ]
       },
       "fetchedAt": "2026-12-13"
+    },
+    {
+      "id": "hf-datasets:groundedsi--robowrist-1k",
+      "name": "groundedsi/RoboWrist-1k",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "RoboWrist-1k: A Metrically Accurate Egocentric Dataset for Robot Learning with Wrist Cameras",
+      "url": "https://huggingface.co/datasets/groundedsi/RoboWrist-1k",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-4.0",
+      "metrics": {
+        "downloads": 2101,
+        "likes": 5,
+        "trend": 4,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "depth-estimation",
+        "en",
+        "gated",
+        "text-to-video",
+        "unconditional-image-generation",
+        "video",
+        "video-classification"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "groundedsi",
+        "gated": true,
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "video"
+        ],
+        "size": "100M<n<1B",
+        "tasks": [
+          "video-classification",
+          "depth-estimation",
+          "text-to-video",
+          "unconditional-image-generation",
+          "text-to-3d"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:gruncrow--birdeep-audioannotations",
@@ -58688,22 +58835,17 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 13649,
+        "downloads": 13643,
         "likes": 3,
         "updatedAt": "2026-07-09"
       },
-      "tags": [
-        "image"
-      ],
+      "tags": [],
       "preview": {
         "type": "dataset",
         "author": "gvl610",
-        "host": "huggingface",
-        "modalities": [
-          "image"
-        ]
+        "host": "huggingface"
       },
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:gwdx--nlid",
@@ -59983,9 +60125,9 @@
       },
       "license": "Apache-2.0",
       "metrics": {
-        "downloads": 148759,
-        "likes": 22,
-        "trend": 1,
+        "downloads": 162471,
+        "likes": 27,
+        "trend": 4,
         "updatedAt": "2026-11-12"
       },
       "tags": [
@@ -60006,7 +60148,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:harborframework--terminal-bench-2-leaderboard",
@@ -60156,8 +60298,9 @@
       },
       "license": "Apache-2.0",
       "metrics": {
-        "downloads": 65758,
-        "likes": 15,
+        "downloads": 62145,
+        "likes": 17,
+        "trend": 3,
         "updatedAt": "2026-09-14"
       },
       "tags": [
@@ -60174,7 +60317,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-12"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:harborframework--terminal-bench-science-lfs",
@@ -61909,8 +62052,8 @@
       },
       "metrics": {
         "downloads": 458,
-        "likes": 87,
-        "trend": 7,
+        "likes": 124,
+        "trend": 5,
         "updatedAt": "2026-07-07"
       },
       "tags": [
@@ -61938,7 +62081,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:helioom--3dvlm-hypersim",
@@ -63422,15 +63565,19 @@
         "updatedAt": "2025-09-23"
       },
       "tags": [
-        "gated"
+        "gated",
+        "image"
       ],
       "preview": {
         "type": "dataset",
         "author": "histai",
         "gated": true,
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "image"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:histai--histai-colorectal-b1",
@@ -63445,21 +63592,25 @@
       },
       "license": "CC-BY-NC-4.0",
       "metrics": {
-        "downloads": 10974,
-        "likes": 93,
+        "downloads": 11485,
+        "likes": 96,
         "trend": 2,
         "updatedAt": "2025-09-23"
       },
       "tags": [
-        "gated"
+        "gated",
+        "image"
       ],
       "preview": {
         "type": "dataset",
         "author": "histai",
         "gated": true,
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "image"
+        ]
       },
-      "fetchedAt": "2026-12-08"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:histai--histai-metadata",
@@ -63537,15 +63688,19 @@
         "updatedAt": "2025-09-23"
       },
       "tags": [
-        "gated"
+        "gated",
+        "image"
       ],
       "preview": {
         "type": "dataset",
         "author": "histai",
         "gated": true,
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "image"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:histai--histai-skin-b2",
@@ -63688,7 +63843,7 @@
       },
       "metrics": {
         "downloads": 221,
-        "likes": 164,
+        "likes": 198,
         "trend": 7,
         "updatedAt": "2026-12-10"
       },
@@ -63715,7 +63870,7 @@
           "visual-question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:hku-aiot--octonet",
@@ -64064,7 +64219,7 @@
       "license": "MIT",
       "metrics": {
         "downloads": 5191,
-        "likes": 7,
+        "likes": 37,
         "trend": 5,
         "updatedAt": "2026-12-13"
       },
@@ -64089,7 +64244,7 @@
           "text-to-image"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:hongzhuyi--vdebench",
@@ -65322,7 +65477,7 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 914,
-        "likes": 127,
+        "likes": 162,
         "trend": 8,
         "updatedAt": "2026-12-14"
       },
@@ -65353,7 +65508,7 @@
           "text-retrieval"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:huggingface12341--sn58-vector-submissions",
@@ -70454,7 +70609,7 @@
       "name": "Hydromancer/hyperliquid-reservoir",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "Hyperliquid Market Data: One Year of Trades, Order Books, Liquidations and Positions",
+      "summary": "Hyperliquid Market Data: More Than a Year of Trades, Order Books, Liquidations and Positions",
       "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir",
       "source": {
         "name": "Hugging Face Datasets",
@@ -70463,8 +70618,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 133861,
-        "likes": 0,
-        "updatedAt": "2026-11-19"
+        "likes": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "tabular",
@@ -70487,7 +70642,7 @@
           "time-series-forecasting"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:hypercactus0--leantransitioncorpus",
@@ -70911,47 +71066,6 @@
         "size": "n<1K",
         "tasks": [
           "audio-classification"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
-      "id": "hf-datasets:ibm-esa-geospatial--terramesh-masks",
-      "name": "ibm-esa-geospatial/TerraMesh-Masks",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "TerraMesh-Masks is a dataset for open-vocabulary segmentation of satellite imagery. This dataset provides binary segmentation masks with captions that extend the samples from TerraMesh.",
-      "url": "https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh-Masks",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "ODbL-1.0",
-      "metrics": {
-        "downloads": 970,
-        "likes": 5,
-        "trend": 3,
-        "updatedAt": "2026-12-03"
-      },
-      "tags": [
-        "image-feature-extraction",
-        "tabular",
-        "text"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "ibm-esa-geospatial",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "10M<n<100M",
-        "tasks": [
-          "image-feature-extraction"
         ]
       },
       "fetchedAt": "2026-12-15"
@@ -72507,9 +72621,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 10076,
+        "downloads": 10431,
         "likes": 5,
-        "updatedAt": "2026-11-16"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
@@ -72536,7 +72650,7 @@
           "other"
         ]
       },
-      "fetchedAt": "2026-12-02"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ilsp--mmlu-greek",
@@ -74058,42 +74172,6 @@
       "fetchedAt": "2026-12-15"
     },
     {
-      "id": "hf-datasets:insai-lab--occstress",
-      "name": "InSAI-Lab/OccStress",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Stress-Testing the 4D Occupancy Forecasting Chain",
-      "url": "https://huggingface.co/datasets/InSAI-Lab/OccStress",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 748,
-        "likes": 36,
-        "trend": 5,
-        "updatedAt": "2026-10-25"
-      },
-      "tags": [
-        "3d",
-        "other",
-        "timeseries"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "InSAI-Lab",
-        "host": "huggingface",
-        "modalities": [
-          "3d",
-          "timeseries"
-        ],
-        "tasks": [
-          "other"
-        ]
-      },
-      "fetchedAt": "2026-12-14"
-    },
-    {
       "id": "hf-datasets:insait-institute--firescope-bench",
       "name": "INSAIT-Institute/FireScope-Bench",
       "kind": "ai-training",
@@ -74601,7 +74679,7 @@
       },
       "metrics": {
         "downloads": 69,
-        "likes": 72,
+        "likes": 109,
         "trend": 6,
         "updatedAt": "2026-12-11"
       },
@@ -74638,7 +74716,7 @@
           "translation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:internlm--agent-flan",
@@ -74816,8 +74894,8 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 81616,
-        "likes": 59,
-        "trend": 7,
+        "likes": 96,
+        "trend": 6,
         "updatedAt": "2026-12-12"
       },
       "tags": [
@@ -74834,7 +74912,7 @@
         ],
         "size": "n>1T"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:internrobotics--grscenes",
@@ -77235,30 +77313,20 @@
       "metrics": {
         "downloads": 14546,
         "likes": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
-        "hr",
-        "tabular",
-        "text"
+        "hr"
       ],
       "preview": {
         "type": "dataset",
         "author": "Jakov",
-        "formats": [
-          "parquet"
-        ],
         "host": "huggingface",
         "languages": [
           "hr"
-        ],
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "n<1K"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:jakov--bajs-zagreb-raw",
@@ -77545,8 +77613,8 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 1843,
-        "likes": 201,
-        "trend": 5,
+        "likes": 242,
+        "trend": 3,
         "updatedAt": "2026-11-30"
       },
       "tags": [
@@ -77580,7 +77648,7 @@
           "tabular-regression"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:jaredfern--codah",
@@ -83286,32 +83354,24 @@
       "metrics": {
         "downloads": 76306,
         "likes": 1,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
-        "text",
         "text-retrieval"
       ],
       "preview": {
         "type": "dataset",
         "author": "keenable-ai",
-        "formats": [
-          "json"
-        ],
         "host": "huggingface",
         "languages": [
           "en"
         ],
-        "modalities": [
-          "text"
-        ],
-        "size": "100K<n<1M",
         "tasks": [
           "text-retrieval"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:keenforgeai--neu-det-corrected",
@@ -84061,6 +84121,7 @@
         "en",
         "gated",
         "graph-ml",
+        "tabular",
         "text",
         "text-classification"
       ],
@@ -84076,15 +84137,16 @@
           "en"
         ],
         "modalities": [
+          "tabular",
           "text"
         ],
-        "size": "1M<n<10M",
+        "size": "10M<n<100M",
         "tasks": [
           "graph-ml",
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:klingfoley--kling-audio-eval",
@@ -86694,42 +86756,6 @@
       "fetchedAt": "2026-12-01"
     },
     {
-      "id": "hf-datasets:lakonik--t2i-prompts-3m",
-      "name": "Lakonik/t2i-prompts-3m",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation",
-      "url": "https://huggingface.co/datasets/Lakonik/t2i-prompts-3m",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 375,
-        "likes": 19,
-        "trend": 3,
-        "updatedAt": "2026-07-10"
-      },
-      "tags": [
-        "tabular",
-        "text"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "Lakonik",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "1M<n<10M"
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
       "id": "hf-datasets:lambda--hermes-agent-reasoning-traces",
       "name": "lambda/hermes-agent-reasoning-traces",
       "kind": "ai-training",
@@ -88196,7 +88222,7 @@
       "name": "Lego-X/UXInteract",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "We release UXInteract, a benchmark of 141 coding tasks for assessing how well coding agents solve problems and work with users.",
+      "summary": "We release UXInteract, a benchmark of 142 coding tasks for assessing how well coding agents solve problems and work with users.",
       "url": "https://huggingface.co/datasets/Lego-X/UXInteract",
       "source": {
         "name": "Hugging Face Datasets",
@@ -88205,8 +88231,8 @@
       "metrics": {
         "downloads": 14969,
         "likes": 341,
-        "trend": 6,
-        "updatedAt": "2026-12-06"
+        "trend": 4,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -88224,7 +88250,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:leharris3--ccrfcd-mrms-hrrr-env-2021-2025",
@@ -91849,47 +91875,6 @@
       "fetchedAt": "2026-12-15"
     },
     {
-      "id": "hf-datasets:litchi-ego-hand--ego-hand-recordings",
-      "name": "litchi-ego-hand/ego-hand-recordings",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "第一视角双手操作数据集，包含 RGB-D、双手 IMU、120 Hz 光学动捕和由 FZ 转换的 MANO 骨架。登录获准访问的 Hugging Face 账号即可浏览样本、按动作选片和下载数据。",
-      "url": "https://huggingface.co/datasets/litchi-ego-hand/ego-hand-recordings",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 13069,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
-      },
-      "tags": [
-        "gated",
-        "tabular",
-        "text",
-        "zh"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "litchi-ego-hand",
-        "formats": [
-          "parquet"
-        ],
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "zh"
-        ],
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "1K<n<10K"
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
       "id": "hf-datasets:lite-coder--litecoder-sft-terminal-preview",
       "name": "Lite-Coder/LiteCoder-SFT-Terminal-preview",
       "kind": "ai-training",
@@ -92521,6 +92506,48 @@
         ]
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "hf-datasets:llamaindex--backofficebench",
+      "name": "llamaindex/BackOfficeBench",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "BackOfficeBench asks whether an AI agent can take over a back-office job. Each of its 20 simulated companies has its own operating history, policies and records.",
+      "url": "https://huggingface.co/datasets/llamaindex/BackOfficeBench",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 48,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "document",
+        "en",
+        "tabular",
+        "text"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "llamaindex",
+        "formats": [
+          "json"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "document",
+          "tabular",
+          "text"
+        ],
+        "size": "n<1K"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:llamaindex--extractbench",
@@ -94795,7 +94822,7 @@
       "metrics": {
         "downloads": 24464,
         "likes": 5,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -94816,12 +94843,12 @@
           "tabular",
           "text"
         ],
-        "size": "10M<n<100M",
+        "size": "1M<n<10M",
         "tasks": [
           "tabular-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:lorex-labs--autosqa-1k",
@@ -94940,7 +94967,7 @@
       "license": "etalab-2.0",
       "metrics": {
         "downloads": 2140,
-        "likes": 7,
+        "likes": 47,
         "trend": 5,
         "updatedAt": "2026-12-15"
       },
@@ -94969,7 +94996,7 @@
           "other"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:lovartai--mtvedit-bench",
@@ -94985,8 +95012,8 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 261,
-        "likes": 5,
-        "trend": 5,
+        "likes": 35,
+        "trend": 6,
         "updatedAt": "2026-12-15"
       },
       "tags": [
@@ -95017,7 +95044,50 @@
           "video-to-video"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "hf-datasets:lovartai--mtvedit-bench-h3",
+      "name": "lovartai/MTVEdit-Bench-H3",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Project Page · Paper · MTVEdit-Bench · MTVEdit-H3 · H3-VAE-MT",
+      "url": "https://huggingface.co/datasets/lovartai/MTVEdit-Bench-H3",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 2176,
+        "likes": 11,
+        "trend": 3,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "en",
+        "tabular",
+        "text",
+        "video",
+        "video-to-video"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "lovartai",
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "tabular",
+          "text",
+          "video"
+        ],
+        "size": "n<1K",
+        "tasks": [
+          "video-to-video"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:lowercaseonly--cghd",
@@ -99273,10 +99343,11 @@
       "metrics": {
         "downloads": 40108,
         "likes": 0,
-        "updatedAt": "2026-11-27"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "feature-extraction",
+        "gated",
         "image",
         "image-segmentation",
         "tabular",
@@ -99288,6 +99359,7 @@
       "preview": {
         "type": "dataset",
         "author": "maxwellinked",
+        "gated": true,
         "host": "huggingface",
         "modalities": [
           "tabular",
@@ -99304,7 +99376,7 @@
           "other"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:mayiwen--paperaudit-dataset",
@@ -99844,9 +99916,9 @@
       },
       "license": "cc-by-nc-sa-3.0",
       "metrics": {
-        "downloads": 11325,
+        "downloads": 11360,
         "likes": 0,
-        "updatedAt": "2026-07-09"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "image"
@@ -99863,7 +99935,7 @@
         ],
         "size": "10K<n<100K"
       },
-      "fetchedAt": "2026-12-13"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:md-zain--resume-parser-dataset",
@@ -100264,6 +100336,51 @@
         "size": "10K<n<100K"
       },
       "fetchedAt": "2026-12-14"
+    },
+    {
+      "id": "hf-datasets:meddies--meddies-qa",
+      "name": "Meddies/meddies-qa",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Meddies QA contains Vietnamese medical questions generated by large language models (LLMs) using medical reference documents as context. It includes 2,941,561 question–answer pairs and 7,109,244 question-only prompts across five domains, from clinical health and medicines to nutrition, personal…",
+      "url": "https://huggingface.co/datasets/Meddies/meddies-qa",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-NC-4.0",
+      "metrics": {
+        "downloads": 303,
+        "likes": 5,
+        "trend": 4,
+        "updatedAt": "2026-11-22"
+      },
+      "tags": [
+        "question-answering",
+        "text",
+        "text-generation",
+        "vi"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "Meddies",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "vi"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size": "10M<n<100M",
+        "tasks": [
+          "question-answering",
+          "text-generation"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:medheb--medheb-bench-sample",
@@ -101634,6 +101751,51 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "hf-datasets:merterbak--gokada-instruct-tr",
+      "name": "merterbak/Gokada-Instruct-TR",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Gökada-Instruct-TR, Kıvılcım-Bilge-9B-Instruct-TR modeli için hazırladığım sentetik bir Türkçe instruct veri setidir.",
+      "url": "https://huggingface.co/datasets/merterbak/Gokada-Instruct-TR",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "ODC-By-1.0",
+      "metrics": {
+        "downloads": 50,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-15"
+      },
+      "tags": [
+        "tabular",
+        "text",
+        "text-generation",
+        "tr"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "merterbak",
+        "formats": [
+          "json"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "tr"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "10K<n<100K",
+        "tasks": [
+          "text-generation"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:merve--pascal-voc",
       "name": "merve/pascal-voc",
       "kind": "ai-training",
@@ -102456,7 +102618,7 @@
       },
       "metrics": {
         "downloads": 2919,
-        "likes": 134,
+        "likes": 161,
         "trend": 12,
         "updatedAt": "2026-04-02"
       },
@@ -102475,7 +102637,7 @@
         ],
         "size": "1B<n<10B"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:microsoft--ms-marco",
@@ -103621,7 +103783,8 @@
         "updatedAt": "2026-07-15"
       },
       "tags": [
-        "en"
+        "en",
+        "video"
       ],
       "preview": {
         "type": "dataset",
@@ -103630,9 +103793,12 @@
         "languages": [
           "en"
         ],
+        "modalities": [
+          "video"
+        ],
         "size": "10K<n<100K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:mint-sjtu--robofac-dataset",
@@ -104546,9 +104712,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 66588,
-        "likes": 322,
-        "trend": 7,
+        "downloads": 69526,
+        "likes": 371,
+        "trend": 8,
         "updatedAt": "2024-06-04"
       },
       "tags": [
@@ -104570,7 +104736,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:mlabonne--harmless-alpaca",
@@ -105665,6 +105831,39 @@
         ]
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:mlinslab--neurobench",
+      "name": "mlinslab/neurobench",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "NeuroBench provides MRI/CT studies and evaluation tasks for benchmarking vision-language models on brain imaging interpretation.",
+      "url": "https://huggingface.co/datasets/mlinslab/neurobench",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "metrics": {
+        "downloads": 1471,
+        "likes": 10,
+        "trend": 3,
+        "updatedAt": "2026-11-13"
+      },
+      "tags": [
+        "en",
+        "gated"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "mlinslab",
+        "gated": true,
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:mliu48--telearms-yam-cube-v5-realistic",
@@ -110914,7 +111113,7 @@
       "metrics": {
         "downloads": 15095,
         "likes": 1,
-        "updatedAt": "2026-12-04"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
@@ -110943,7 +111142,7 @@
           "tabular-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nannullna--laion-subset",
@@ -112647,8 +112846,9 @@
       "license": "CC-BY-SA-3.0",
       "metrics": {
         "downloads": 10929,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "fill-mask",
@@ -112669,13 +112869,13 @@
         "modalities": [
           "text"
         ],
-        "size": "100K<n<1M",
+        "size": "1K<n<10K",
         "tasks": [
           "text-generation",
           "fill-mask"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:neptune-t--dragmesh-3-scene",
@@ -112831,8 +113031,8 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 3703,
-        "likes": 108,
+        "downloads": 3922,
+        "likes": 141,
         "trend": 5,
         "updatedAt": "2026-11-26"
       },
@@ -112857,7 +113057,55 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "hf-datasets:networkcat--v2ex",
+      "name": "networkcat/V2EX",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "V2EX is a Chinese-language technology forum founded in 2010. It has about 870,000 registered members. This dataset contains records collected in the July 2023 crawl.",
+      "url": "https://huggingface.co/datasets/networkcat/V2EX",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 118,
+        "likes": 4,
+        "trend": 3,
+        "updatedAt": "2026-12-08"
+      },
+      "tags": [
+        "image",
+        "tabular",
+        "text",
+        "text-classification",
+        "text-generation",
+        "zh"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "networkcat",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "zh"
+        ],
+        "modalities": [
+          "image",
+          "tabular",
+          "text"
+        ],
+        "size": "10M<n<100M",
+        "tasks": [
+          "text-classification",
+          "text-generation"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:neulab--agent-data-collection",
@@ -113240,8 +113488,8 @@
       "license": "CC-BY-NC-SA-4.0",
       "metrics": {
         "downloads": 3045,
-        "likes": 205,
-        "trend": 12,
+        "likes": 239,
+        "trend": 9,
         "updatedAt": "2026-12-15"
       },
       "tags": [
@@ -113273,7 +113521,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nex-agi--nex-n3-266b-base-tiny-sft",
@@ -113288,8 +113536,8 @@
       },
       "metrics": {
         "downloads": 480,
-        "likes": 74,
-        "trend": 9,
+        "likes": 105,
+        "trend": 7,
         "updatedAt": "2026-12-08"
       },
       "tags": [
@@ -113313,7 +113561,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:next-tat--tat-qa",
@@ -113951,7 +114199,7 @@
       "metrics": {
         "downloads": 453,
         "likes": 201,
-        "trend": 9,
+        "trend": 2,
         "updatedAt": "2026-12-08"
       },
       "tags": [],
@@ -113960,7 +114208,7 @@
         "author": "nielsr",
         "host": "huggingface"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nielsrocholl--universal-lesion-segmentation",
@@ -116134,44 +116382,6 @@
       "fetchedAt": "2026-12-14"
     },
     {
-      "id": "hf-datasets:nuriachandra--deepfake-eval-2024",
-      "name": "nuriachandra/Deepfake-Eval-2024",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Deepfake-Eval-2024: A Multi-Modal In-the-Wild Benchmark of Deepfakes Circulated in 2024",
-      "url": "https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "CC-BY-SA-4.0",
-      "metrics": {
-        "downloads": 2056,
-        "likes": 77,
-        "trend": 3,
-        "updatedAt": "2026-08-11"
-      },
-      "tags": [
-        "audio",
-        "gated",
-        "image",
-        "video"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "nuriachandra",
-        "gated": true,
-        "host": "huggingface",
-        "modalities": [
-          "audio",
-          "image",
-          "video"
-        ],
-        "size": "1K<n<10K"
-      },
-      "fetchedAt": "2026-12-14"
-    },
-    {
       "id": "hf-datasets:nveagle--locateanything-data",
       "name": "NVEagle/LocateAnything-Data",
       "kind": "ai-training",
@@ -116596,7 +116806,7 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 20397,
-        "likes": 42,
+        "likes": 77,
         "trend": 8,
         "updatedAt": "2026-12-11"
       },
@@ -116618,7 +116828,7 @@
           "robotics"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nvidia--granary",
@@ -118270,8 +118480,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 21518,
-        "likes": 171,
-        "trend": 7,
+        "likes": 206,
+        "trend": 5,
         "updatedAt": "2026-12-08"
       },
       "tags": [
@@ -118297,7 +118507,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nvidia--nemotron-terminal-corpus",
@@ -118536,6 +118746,53 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "hf-datasets:nvidia--omniverse-camera-lab",
+      "name": "nvidia/Omniverse-Camera-Lab",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Explore NVIDIA’s camera characterization lab in OpenUSD. Change the light level at any of seven stations, or compare Nikon photographs with simulations at the same exposures.",
+      "url": "https://huggingface.co/datasets/nvidia/Omniverse-Camera-Lab",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-4.0",
+      "metrics": {
+        "downloads": 5,
+        "likes": 4,
+        "trend": 3,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "3d",
+        "en",
+        "image",
+        "other",
+        "text"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "nvidia",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "3d",
+          "image",
+          "text"
+        ],
+        "size": "n<1K",
+        "tasks": [
+          "other"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:nvidia--open-h-rf",
       "name": "nvidia/Open-H-RF",
       "kind": "ai-training",
@@ -118575,8 +118832,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 35817,
-        "likes": 283,
-        "trend": 6,
+        "likes": 315,
+        "trend": 7,
         "updatedAt": "2026-12-08"
       },
       "tags": [
@@ -118591,7 +118848,7 @@
         ],
         "size": "1M<n<10M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:nvidia--opencodeinstruct",
@@ -123342,9 +123599,9 @@
       },
       "license": "MIT",
       "metrics": {
-        "downloads": 1689610,
-        "likes": 1636,
-        "trend": 3.5,
+        "downloads": 1827194,
+        "likes": 1811,
+        "trend": 8,
         "updatedAt": "2026-03-23"
       },
       "tags": [
@@ -123370,7 +123627,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:openai--healthbench",
@@ -123863,29 +124120,36 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 52917,
-        "likes": 475,
-        "trend": 2,
+        "likes": 476,
+        "trend": 3,
         "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
+        "text",
         "text-generation",
         "zh"
       ],
       "preview": {
         "type": "dataset",
         "author": "openbmb",
+        "formats": [
+          "parquet"
+        ],
         "host": "huggingface",
         "languages": [
           "en",
           "zh"
         ],
-        "size": "n>1T",
+        "modalities": [
+          "text"
+        ],
+        "size": "1B<n<10B",
         "tasks": [
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:openbmb--ultra-fineweb-l1",
@@ -127295,7 +127559,7 @@
       "metrics": {
         "downloads": 11677,
         "likes": 4,
-        "updatedAt": "2026-12-06"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
@@ -127322,52 +127586,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
-    },
-    {
-      "id": "hf-datasets:ortexvortex--qwen4max-hy4flash-distill",
-      "name": "ortexvortex/Qwen4Max-Hy4Flash-Distill",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "8,529 multi-turn agentic coding trajectories for supervised fine-tuning. Every trajectory was verified by",
-      "url": "https://huggingface.co/datasets/ortexvortex/Qwen4Max-Hy4Flash-Distill",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "Apache-2.0",
-      "metrics": {
-        "downloads": 1876,
-        "likes": 9,
-        "trend": 3,
-        "updatedAt": "2026-11-21"
-      },
-      "tags": [
-        "en",
-        "tabular",
-        "text",
-        "text-generation"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "ortexvortex",
-        "formats": [
-          "json"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "1K<n<10K",
-        "tasks": [
-          "text-generation"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:os-copilot--os-atlas-data",
@@ -127925,50 +128144,6 @@
       "fetchedAt": "2026-12-15"
     },
     {
-      "id": "hf-datasets:otoearth--otospeech-full-duplex-turn-104h",
-      "name": "otoearth/otoSpeech-full-duplex-turn-104h",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Dataset Card for otoSpeech-full-duplex-turn-104h",
-      "url": "https://huggingface.co/datasets/otoearth/otoSpeech-full-duplex-turn-104h",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 9296,
-        "likes": 23,
-        "trend": 3,
-        "updatedAt": "2026-11-23"
-      },
-      "tags": [
-        "audio",
-        "audio-to-audio",
-        "en",
-        "gated"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "otoearth",
-        "formats": [
-          "audiofolder"
-        ],
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "audio"
-        ],
-        "size": "1K<n<10K",
-        "tasks": [
-          "audio-to-audio"
-        ]
-      },
-      "fetchedAt": "2026-12-14"
-    },
-    {
       "id": "hf-datasets:ouou123--holo360d",
       "name": "ouou123/Holo360D",
       "kind": "ai-training",
@@ -128307,47 +128482,6 @@
       "fetchedAt": "2026-12-11"
     },
     {
-      "id": "hf-datasets:oxfengyuan--stock-dataset",
-      "name": "OxFengyuan/stock_dataset",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "A 股原生 Qlib provider，含 CSI300、CSI500、CSI1000 历史股票池定义",
-      "url": "https://huggingface.co/datasets/OxFengyuan/stock_dataset",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 74676,
-        "likes": 7,
-        "trend": 2,
-        "updatedAt": "2026-11-06"
-      },
-      "tags": [
-        "en",
-        "gated",
-        "tabular",
-        "text",
-        "zh"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "OxFengyuan",
-        "gated": true,
-        "host": "huggingface",
-        "languages": [
-          "zh",
-          "en"
-        ],
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "1B<n<10B"
-      },
-      "fetchedAt": "2026-12-12"
-    },
-    {
       "id": "hf-datasets:oyi77--openmedallion",
       "name": "oyi77/OpenMedallion",
       "kind": "ai-training",
@@ -128405,8 +128539,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 1256,
-        "likes": 86,
-        "trend": 6,
+        "likes": 124,
+        "trend": 5,
         "updatedAt": "2026-06-17"
       },
       "tags": [
@@ -128434,7 +128568,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:pablovela5620--assembly101-720p",
@@ -128868,36 +129002,28 @@
       "metrics": {
         "downloads": 61552,
         "likes": 0,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
         "gated",
         "tabular-classification",
-        "text",
         "time-series-forecasting"
       ],
       "preview": {
         "type": "dataset",
         "author": "paperswithbacktest",
-        "formats": [
-          "parquet"
-        ],
         "gated": true,
         "host": "huggingface",
         "languages": [
           "en"
         ],
-        "modalities": [
-          "text"
-        ],
-        "size": "10M<n<100M",
         "tasks": [
           "time-series-forecasting",
           "tabular-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:paperswithbacktest--predictionmarkets-daily-price",
@@ -129683,22 +129809,17 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 11804,
+        "downloads": 12717,
         "likes": 3,
         "updatedAt": "2025-07-04"
       },
-      "tags": [
-        "image"
-      ],
+      "tags": [],
       "preview": {
         "type": "dataset",
         "author": "pcuenq",
-        "host": "huggingface",
-        "modalities": [
-          "image"
-        ]
+        "host": "huggingface"
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:pdfqa--pdfqa-benchmark",
@@ -129938,15 +130059,14 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 10964,
+        "downloads": 10046,
         "likes": 0,
-        "updatedAt": "2026-12-11"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "de",
         "gsg",
-        "translation",
-        "video"
+        "translation"
       ],
       "preview": {
         "type": "dataset",
@@ -129956,14 +130076,11 @@
           "de",
           "gsg"
         ],
-        "modalities": [
-          "video"
-        ],
         "tasks": [
           "translation"
         ]
       },
-      "fetchedAt": "2026-12-12"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:peetpedro--cogitoergosumma-corpus",
@@ -130628,7 +130745,7 @@
         "downloads": 2902,
         "likes": 3,
         "trend": 3,
-        "updatedAt": "2026-12-08"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "robotics",
@@ -130646,7 +130763,7 @@
           "robotics"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:phibonacci--salzburg-cs2-assets",
@@ -130836,9 +130953,10 @@
       },
       "license": "MIT",
       "metrics": {
-        "downloads": 12089,
-        "likes": 1,
-        "updatedAt": "2026-12-10"
+        "downloads": 11781,
+        "likes": 2,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -130855,12 +130973,12 @@
         "modalities": [
           "text"
         ],
-        "size": "1M<n<10M",
+        "size": "100K<n<1M",
         "tasks": [
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-10"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:phobia76--pmxt-l2-dump",
@@ -132312,8 +132430,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 490,
-        "likes": 4,
-        "trend": 4,
+        "likes": 9,
+        "trend": 7,
         "updatedAt": "2026-12-11"
       },
       "tags": [
@@ -132339,7 +132457,7 @@
           "object-detection"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:pleias--us-pd-newspapers",
@@ -132626,13 +132744,15 @@
       },
       "license": "CC0-1.0",
       "metrics": {
-        "downloads": 508574,
-        "likes": 14,
+        "downloads": 508704,
+        "likes": 17,
+        "trend": 1,
         "updatedAt": "2026-10-09"
       },
       "tags": [
         "en",
         "gated",
+        "image",
         "image-classification",
         "text-classification",
         "text-generation"
@@ -132640,19 +132760,25 @@
       "preview": {
         "type": "dataset",
         "author": "PNNL",
+        "formats": [
+          "imagefolder"
+        ],
         "gated": true,
         "host": "huggingface",
         "languages": [
           "en"
         ],
-        "size": "100K<n<1M",
+        "modalities": [
+          "image"
+        ],
+        "size": "1K<n<10K",
         "tasks": [
           "text-generation",
           "text-classification",
           "image-classification"
         ]
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:pnpl--libribrain",
@@ -132771,9 +132897,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 21124,
+        "downloads": 21423,
         "likes": 0,
-        "updatedAt": "2026-12-11"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "gated",
@@ -132783,9 +132909,6 @@
       "preview": {
         "type": "dataset",
         "author": "policyengine",
-        "formats": [
-          "json"
-        ],
         "gated": true,
         "host": "huggingface",
         "modalities": [
@@ -132794,7 +132917,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-11"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:policyengine--populace-us",
@@ -132881,28 +133004,20 @@
         "downloads": 20390,
         "likes": 3,
         "trend": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
-        "audio",
-        "image",
         "video"
       ],
       "preview": {
         "type": "dataset",
         "author": "pollen-robotics",
-        "formats": [
-          "audiofolder"
-        ],
         "host": "huggingface",
         "modalities": [
-          "audio",
-          "image",
           "video"
-        ],
-        "size": "n<1K"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:poloclub--diffusiondb",
@@ -133089,9 +133204,9 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 142001,
-        "likes": 171,
+        "likes": 204,
         "trend": 5,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "gated",
@@ -133116,7 +133231,7 @@
           "time-series-forecasting"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:polymathic-ai--rayleigh-benard",
@@ -133184,6 +133299,52 @@
         "size": "n>1T"
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:portulan--extraglue",
+      "name": "PORTULAN/extraglue",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "This is the dataset card for extraGLUE.",
+      "url": "https://huggingface.co/datasets/PORTULAN/extraglue",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "MIT",
+      "metrics": {
+        "downloads": 460,
+        "likes": 9,
+        "trend": 2,
+        "updatedAt": "2024-12-11"
+      },
+      "tags": [
+        "pt",
+        "question-answering",
+        "sentence-similarity",
+        "tabular",
+        "text",
+        "text-classification"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "PORTULAN",
+        "host": "huggingface",
+        "languages": [
+          "pt"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "100K<n<1M",
+        "tasks": [
+          "text-classification",
+          "sentence-similarity",
+          "question-answering"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:poryoung--kasugano-sora",
@@ -133418,9 +133579,9 @@
       },
       "metrics": {
         "downloads": 6977,
-        "likes": 11,
+        "likes": 13,
         "trend": 3,
-        "updatedAt": "2026-11-17"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
@@ -133435,7 +133596,7 @@
           "en"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:primeintellect--fineweb-edu",
@@ -134675,6 +134836,46 @@
         "size": "n<1K"
       },
       "fetchedAt": "2026-11-25"
+    },
+    {
+      "id": "hf-datasets:projectlosangeles--galaxy-midi-dataset",
+      "name": "projectlosangeles/Galaxy-MIDI-Dataset",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "The largest and most comprehensive MIDI dataset in the known galaxy",
+      "url": "https://huggingface.co/datasets/projectlosangeles/Galaxy-MIDI-Dataset",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "metrics": {
+        "downloads": 61,
+        "likes": 3,
+        "trend": 3,
+        "updatedAt": "2026-12-02"
+      },
+      "tags": [
+        "audio-classification",
+        "audio-to-audio",
+        "en",
+        "sentence-similarity"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "projectlosangeles",
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "size": "10M<n<100M",
+        "tasks": [
+          "audio-to-audio",
+          "audio-classification",
+          "sentence-similarity"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:projectsim--simready-assets",
@@ -136462,12 +136663,12 @@
           "audio",
           "text"
         ],
-        "size": "1K<n<10K",
+        "size": "10K<n<100K",
         "tasks": [
           "automatic-speech-recognition"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:quentinll--lewm-cube",
@@ -136753,15 +136954,12 @@
         "downloads": 10969,
         "likes": 2,
         "trend": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
         "gated",
         "robotics",
-        "tabular",
-        "text",
-        "video",
         "video-classification",
         "video-text-to-text"
       ],
@@ -136773,11 +136971,6 @@
         "languages": [
           "en"
         ],
-        "modalities": [
-          "tabular",
-          "text",
-          "video"
-        ],
         "size": "n<1K",
         "tasks": [
           "robotics",
@@ -136785,7 +136978,7 @@
           "video-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:qv9n2xk7m1z8pt4--proagentbench",
@@ -142293,8 +142486,8 @@
       "license": "MIT",
       "metrics": {
         "downloads": 3238,
-        "likes": 207,
-        "trend": 14,
+        "likes": 231,
+        "trend": 11,
         "updatedAt": "2026-12-09"
       },
       "tags": [
@@ -142313,7 +142506,7 @@
           "other"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:rsmei--mfgnet-gear",
@@ -142915,7 +143108,7 @@
       "metrics": {
         "downloads": 17429,
         "likes": 5,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "automatic-speech-recognition",
@@ -142937,12 +143130,12 @@
           "tabular",
           "text"
         ],
-        "size": "1M<n<10M",
+        "size": "100K<n<1M",
         "tasks": [
           "automatic-speech-recognition"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:ryokoai--sharegpt52k",
@@ -144192,9 +144385,9 @@
       },
       "license": "ODC-By-1.0",
       "metrics": {
-        "downloads": 19168,
-        "likes": 461,
-        "trend": 9,
+        "downloads": 19334,
+        "likes": 528,
+        "trend": 10,
         "updatedAt": "2026-10-03"
       },
       "tags": [
@@ -144235,7 +144428,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:saltmandamsun--v2.3dataset",
@@ -145035,6 +145228,49 @@
       "fetchedAt": "2026-12-02"
     },
     {
+      "id": "hf-datasets:sargedev--jev-distill-corpus-v3",
+      "name": "SargeDev/jev-distill-corpus-v3",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "A 740,957-row calibrated typed-decision corpus in the TypeSafe System One schema",
+      "url": "https://huggingface.co/datasets/SargeDev/jev-distill-corpus-v3",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "Apache-2.0",
+      "metrics": {
+        "downloads": 1581,
+        "likes": 53,
+        "trend": 3,
+        "updatedAt": "2026-10-08"
+      },
+      "tags": [
+        "en",
+        "text",
+        "text-classification"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "SargeDev",
+        "formats": [
+          "json"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size": "100K<n<1M",
+        "tasks": [
+          "text-classification"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
+    },
+    {
       "id": "hf-datasets:sarkau--imgmt-dataset-for-evaluating-text-image-translation",
       "name": "sarkau/ImgMT-Dataset-For-Evaluating-Text-Image-Translation",
       "kind": "ai-training",
@@ -145350,30 +145586,38 @@
       "license": "CC0-1.0",
       "metrics": {
         "downloads": 15388,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "image",
         "multilingual",
+        "tabular",
+        "text",
         "time-series-forecasting"
       ],
       "preview": {
         "type": "dataset",
         "author": "Sbaiiiiii",
+        "formats": [
+          "parquet"
+        ],
         "host": "huggingface",
         "languages": [
           "multilingual"
         ],
         "modalities": [
-          "image"
+          "image",
+          "tabular",
+          "text"
         ],
         "size": "1B<n<10B",
         "tasks": [
           "time-series-forecasting"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:scaleai--cooperation-bench",
@@ -147644,8 +147888,8 @@
       },
       "metrics": {
         "downloads": 18072,
-        "likes": 58,
-        "updatedAt": "2026-05-06"
+        "likes": 59,
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "conversational",
@@ -147673,14 +147917,14 @@
           "tabular",
           "text"
         ],
-        "size": "1M<n<10M",
+        "size": "100K<n<1M",
         "tasks": [
           "text-generation",
           "question-answering",
           "conversational"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:sharegpt4video--sharegpt4video",
@@ -148806,6 +149050,51 @@
         ]
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:shoukanlabs--anispeech",
+      "name": "ShoukanLabs/AniSpeech",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Welcome to the AniSpeech dataset, a continually expanding collection of captioned anime voices brought to you by ShoukanLabs.",
+      "url": "https://huggingface.co/datasets/ShoukanLabs/AniSpeech",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "MIT",
+      "metrics": {
+        "downloads": 603,
+        "likes": 71,
+        "trend": 2,
+        "updatedAt": "2024-01-29"
+      },
+      "tags": [
+        "audio",
+        "en",
+        "text",
+        "text-to-speech"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "ShoukanLabs",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "en"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size": "10K<n<100K",
+        "tasks": [
+          "text-to-speech"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:showlab--ruibench-rollouts",
@@ -150522,9 +150811,9 @@
       },
       "license": "cc-by-nc-nd-4.0",
       "metrics": {
-        "downloads": 10772,
-        "likes": 51,
-        "trend": 2.5,
+        "downloads": 11331,
+        "likes": 59,
+        "trend": 5,
         "updatedAt": "2026-12-01"
       },
       "tags": [
@@ -150540,7 +150829,7 @@
           "video"
         ]
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:skyan1002--mcs-morphology-frames",
@@ -150716,8 +151005,8 @@
       },
       "metrics": {
         "downloads": 1411,
-        "likes": 35,
-        "trend": 6,
+        "likes": 68,
+        "trend": 4,
         "updatedAt": "2026-12-09"
       },
       "tags": [
@@ -150747,7 +151036,7 @@
           "audio-to-audio"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:skywork--skypile-150b",
@@ -151806,17 +152095,27 @@
         "updatedAt": "2026-12-10"
       },
       "tags": [
-        "feature-extraction"
+        "feature-extraction",
+        "tabular",
+        "text"
       ],
       "preview": {
         "type": "dataset",
         "author": "spaicom-lab",
+        "formats": [
+          "parquet"
+        ],
         "host": "huggingface",
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size": "100K<n<1M",
         "tasks": [
           "feature-extraction"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:sparco-project--benchmark-demand-noise",
@@ -152255,8 +152554,8 @@
       "license": "cdla-permissive-2.0",
       "metrics": {
         "downloads": 19551,
-        "likes": 191,
-        "trend": 3,
+        "likes": 229,
+        "trend": 14,
         "updatedAt": "2025-01-09"
       },
       "tags": [
@@ -152282,7 +152581,7 @@
         ],
         "size": "10M<n<100M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:spawning--pd12m-full",
@@ -152604,7 +152903,7 @@
       "name": "Splataverse/sketchfab",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "Sketchfab objects (Objaverse) as 3D Gaussian splats: 734,095 .spz files (SPZ v4), one per object. CC0 objects are at the repo root; other licenses are in cc-by/, cc-by-sa/, cc-by-nc/ and cc-by-nc-sa/. Each object keeps its source license.",
+      "summary": "Part of Splataverse, where every release is listed (project page, city releases).",
       "url": "https://huggingface.co/datasets/Splataverse/sketchfab",
       "source": {
         "name": "Hugging Face Datasets",
@@ -152614,7 +152913,7 @@
       "metrics": {
         "downloads": 21648,
         "likes": 1,
-        "updatedAt": "2026-12-14"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "gated",
@@ -152634,7 +152933,7 @@
         ],
         "size": "1K<n<10K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:spreadsheet-rl--spreadsheet-rl",
@@ -152764,9 +153063,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 11336,
+        "downloads": 11707,
         "likes": 0,
-        "updatedAt": "2026-12-08"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "image"
@@ -152774,16 +153073,13 @@
       "preview": {
         "type": "dataset",
         "author": "Sqls1",
-        "formats": [
-          "imagefolder"
-        ],
         "host": "huggingface",
         "modalities": [
           "image"
         ],
-        "size": "n<1K"
+        "size": "10K<n<100K"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:sqls1--dota2-models",
@@ -154312,12 +154608,11 @@
       "metrics": {
         "downloads": 50662,
         "likes": 0,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "pt",
-        "tabular",
-        "text"
+        "tabular"
       ],
       "preview": {
         "type": "dataset",
@@ -154330,12 +154625,41 @@
           "pt"
         ],
         "modalities": [
-          "tabular",
-          "text"
+          "tabular"
         ],
         "size": "10M<n<100M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "hf-datasets:strutf--where-is-my-crypto-going",
+      "name": "Strutf/where-is-my-crypto-going",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "Open research data on Bitcoin price direction and the news around its large moves. The",
+      "url": "https://huggingface.co/datasets/Strutf/where-is-my-crypto-going",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "metrics": {
+        "downloads": 167189,
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "pt"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "Strutf",
+        "host": "huggingface",
+        "languages": [
+          "pt"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:su-fmi--msi-drone-crop-surveys",
@@ -155660,8 +155984,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 519,
-        "likes": 103,
-        "trend": 6,
+        "likes": 135,
+        "trend": 7,
         "updatedAt": "2026-12-13"
       },
       "tags": [
@@ -155685,7 +156009,7 @@
         ],
         "size": "1K<n<10K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:swe-bench--swe-bench-lite",
@@ -156622,9 +156946,9 @@
         "url": "https://huggingface.co/datasets"
       },
       "metrics": {
-        "downloads": 63279,
+        "downloads": 65459,
         "likes": 4,
-        "updatedAt": "2026-12-09"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "text"
@@ -156641,7 +156965,7 @@
         ],
         "size": "n<1K"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:szlholdings--readiness-runs",
@@ -156673,31 +156997,6 @@
         ]
       },
       "fetchedAt": "2026-12-12"
-    },
-    {
-      "id": "hf-datasets:szlholdings--wave-logs",
-      "name": "SZLHOLDINGS/wave-logs",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Live hub metrics, isometric holo render, geometrically non-overlapping, 2026-11-26T23:15Z. Receipts: SZLHOLDINGS/wave-logs mesh/2026-11-26/ouroboros/holo3d-cards/",
-      "url": "https://huggingface.co/datasets/SZLHOLDINGS/wave-logs",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "Apache-2.0",
-      "metrics": {
-        "downloads": 15323,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
-      },
-      "tags": [],
-      "preview": {
-        "type": "dataset",
-        "author": "SZLHOLDINGS",
-        "host": "huggingface"
-      },
-      "fetchedAt": "2026-12-15"
     },
     {
       "id": "hf-datasets:szuchangma--pointcloudcorruption",
@@ -157659,49 +157958,6 @@
         ]
       },
       "fetchedAt": "2026-11-23"
-    },
-    {
-      "id": "hf-datasets:taobaotmall-algorithmproducts--wearact-bench",
-      "name": "TaobaoTmall-AlgorithmProducts/WearAct-Bench",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "WearAct-Bench evaluates video virtual try-on. Each task pairs a source video with a target garment reference and an editing instruction. The benchmark measures garment fidelity, preservation of the rest of the video, and whether garment interactions respond as expected after the edit.",
-      "url": "https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "cc-by-nc-nd-4.0",
-      "metrics": {
-        "downloads": 455,
-        "likes": 4,
-        "trend": 3,
-        "updatedAt": "2026-12-09"
-      },
-      "tags": [
-        "image",
-        "text",
-        "video",
-        "zh"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "TaobaoTmall-AlgorithmProducts",
-        "formats": [
-          "json"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "zh"
-        ],
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "size": "n<1K"
-      },
-      "fetchedAt": "2026-12-15"
     },
     {
       "id": "hf-datasets:taohan10200--cra5-dataset",
@@ -159723,9 +159979,9 @@
       },
       "license": "CC-BY-4.0",
       "metrics": {
-        "downloads": 9007,
-        "likes": 589,
-        "trend": 14,
+        "downloads": 9466,
+        "likes": 679,
+        "trend": 15,
         "updatedAt": "2026-12-05"
       },
       "tags": [
@@ -159757,7 +160013,7 @@
           "text-to-speech"
         ]
       },
-      "fetchedAt": "2026-12-12"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:theaidealab--workflows",
@@ -160024,6 +160280,55 @@
         ]
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:thegauravgiri--nepali-news-dataset",
+      "name": "thegauravgiri/nepali-news-dataset",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "The comprehensive, open-access Nepali & English News Dataset for NLP and Machine Learning, automatically aggregated from 17 leading news portals and updated every 4 hours.",
+      "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "MIT",
+      "metrics": {
+        "downloads": 994,
+        "likes": 6,
+        "trend": 3,
+        "updatedAt": "2026-12-16"
+      },
+      "tags": [
+        "en",
+        "feature-extraction",
+        "ne",
+        "summarization",
+        "text",
+        "text-classification"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "thegauravgiri",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "languages": [
+          "ne",
+          "en"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size": "10K<n<100K",
+        "tasks": [
+          "text-classification",
+          "summarization",
+          "feature-extraction"
+        ]
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:thegreatquran--listen2quran",
@@ -160948,7 +161253,7 @@
       "name": "ThomasGhione/hydray",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "HydraY self-play positions in bulletformat (32 bytes per record), labeled by an NNUE search. 8,542,787,368 positions: 6,999,202,504 in shuffled pools, 1,543,584,864 in sealed shards.",
+      "summary": "HydraY self-play positions in bulletformat (32 bytes per record), labeled by an NNUE search. 8,717,565,549 positions: 6,999,202,504 in shuffled pools, 1,718,363,045 in sealed shards.",
       "url": "https://huggingface.co/datasets/ThomasGhione/hydray",
       "source": {
         "name": "Hugging Face Datasets",
@@ -160956,8 +161261,9 @@
       },
       "metrics": {
         "downloads": 20705,
-        "likes": 1,
-        "updatedAt": "2026-12-15"
+        "likes": 2,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "tabular",
@@ -160976,7 +161282,7 @@
         ],
         "size": "1K<n<10K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:thu-atom--cameo-data",
@@ -161233,9 +161539,9 @@
       },
       "metrics": {
         "downloads": 87097,
-        "likes": 96,
-        "trend": 5,
-        "updatedAt": "2026-12-15"
+        "likes": 130,
+        "trend": 7,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "gated",
@@ -161268,7 +161574,7 @@
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:tiagozip--bluesky",
@@ -161548,11 +161854,12 @@
       "metrics": {
         "downloads": 10723,
         "likes": 0,
-        "updatedAt": "2026-12-14"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
         "gated",
+        "image",
         "tabular",
         "text",
         "text-classification"
@@ -161569,15 +161876,16 @@
           "en"
         ],
         "modalities": [
+          "image",
           "tabular",
           "text"
         ],
-        "size": "10M<n<100M",
+        "size": "100M<n<1B",
         "tasks": [
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:tiagozip--vk",
@@ -161593,11 +161901,10 @@
       "metrics": {
         "downloads": 27801,
         "likes": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "gated",
-        "image",
         "ru",
         "tabular",
         "text",
@@ -161617,16 +161924,15 @@
           "uk"
         ],
         "modalities": [
-          "image",
           "tabular",
           "text"
         ],
-        "size": "10B<n<100B",
+        "size": "1B<n<10B",
         "tasks": [
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:tiagozip--youtube",
@@ -162534,30 +162840,20 @@
       },
       "metrics": {
         "downloads": 30063,
-        "likes": 5,
-        "trend": 1,
-        "updatedAt": "2026-12-15"
+        "likes": 6,
+        "trend": 2,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
-        "gated",
-        "tabular",
-        "text"
+        "gated"
       ],
       "preview": {
         "type": "dataset",
         "author": "TimeSeventeen",
-        "formats": [
-          "parquet"
-        ],
         "gated": true,
-        "host": "huggingface",
-        "modalities": [
-          "tabular",
-          "text"
-        ],
-        "size": "1B<n<10B"
+        "host": "huggingface"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:timeseventeen--polymarket-l2",
@@ -162575,18 +162871,26 @@
         "downloads": 55217,
         "likes": 2,
         "trend": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
-        "gated"
+        "gated",
+        "text"
       ],
       "preview": {
         "type": "dataset",
         "author": "TimeSeventeen",
+        "formats": [
+          "parquet"
+        ],
         "gated": true,
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "text"
+        ],
+        "size": "10B<n<100B"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:timeseventeen--polymarket-us",
@@ -162687,7 +162991,7 @@
         "downloads": 111300,
         "likes": 12,
         "trend": 2,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -162710,9 +163014,9 @@
           "tabular",
           "text"
         ],
-        "size": "100M<n<1B"
+        "size": "1B<n<10B"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:timjasperstue--atlas-120k",
@@ -163827,7 +164131,7 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 5076,
-        "likes": 215,
+        "likes": 252,
         "trend": 5,
         "updatedAt": "2025-07-30"
       },
@@ -163856,7 +164160,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:trentmkelly--polymarket-crypto-derivatives",
@@ -166077,7 +166381,7 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 158,
-        "likes": 127,
+        "likes": 152,
         "trend": 6,
         "updatedAt": "2026-12-11"
       },
@@ -166104,7 +166408,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:unitxt--data",
@@ -166228,6 +166532,43 @@
         "host": "huggingface"
       },
       "fetchedAt": "2026-12-15"
+    },
+    {
+      "id": "hf-datasets:unsloth--latex-ocr",
+      "name": "unsloth/LaTeX_OCR",
+      "kind": "ai-training",
+      "category": "datasets",
+      "summary": "1% sampled from https://huggingface.co/datasets/linxy/LaTeX_OCR",
+      "url": "https://huggingface.co/datasets/unsloth/LaTeX_OCR",
+      "source": {
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "license": "Apache-2.0",
+      "metrics": {
+        "downloads": 2483,
+        "likes": 100,
+        "trend": 1,
+        "updatedAt": "2024-11-21"
+      },
+      "tags": [
+        "image",
+        "text"
+      ],
+      "preview": {
+        "type": "dataset",
+        "author": "unsloth",
+        "formats": [
+          "parquet"
+        ],
+        "host": "huggingface",
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "size": "10K<n<100K"
+      },
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:unsloth--openmathreasoning-mini",
@@ -168971,8 +169312,8 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 962,
-        "likes": 167,
-        "trend": 8,
+        "likes": 198,
+        "trend": 9,
         "updatedAt": "2026-05-06"
       },
       "tags": [
@@ -169002,7 +169343,7 @@
           "question-answering"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:voigtstefan--sp500",
@@ -171106,8 +171447,8 @@
       "license": "MIT",
       "metrics": {
         "downloads": 1093,
-        "likes": 304,
-        "trend": 30,
+        "likes": 336,
+        "trend": 21,
         "updatedAt": "2026-12-03"
       },
       "tags": [
@@ -171131,7 +171472,7 @@
           "feature-extraction"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:weijian-sun--agibotworld-lerobot",
@@ -171150,13 +171491,18 @@
         "likes": 3,
         "updatedAt": "2025-02-09"
       },
-      "tags": [],
+      "tags": [
+        "video"
+      ],
       "preview": {
         "type": "dataset",
         "author": "weijian-sun",
-        "host": "huggingface"
+        "host": "huggingface",
+        "modalities": [
+          "video"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:weikaih--blip-3d-data",
@@ -171504,7 +171850,7 @@
       "license": "Apache-2.0",
       "metrics": {
         "downloads": 3688,
-        "likes": 61,
+        "likes": 90,
         "trend": 5,
         "updatedAt": "2026-06-06"
       },
@@ -171537,7 +171883,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:whitzardagent--cybersecurity-1m",
@@ -171552,9 +171898,9 @@
       },
       "license": "Apache-2.0",
       "metrics": {
-        "downloads": 1998,
-        "likes": 263,
-        "trend": 10,
+        "downloads": 2118,
+        "likes": 320,
+        "trend": 16,
         "updatedAt": "2026-05-27"
       },
       "tags": [
@@ -171590,7 +171936,7 @@
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:whoisjutanlee--2.1tbofdata",
@@ -172467,7 +172813,7 @@
       "license": "MIT",
       "metrics": {
         "downloads": 1603,
-        "likes": 227,
+        "likes": 257,
         "trend": 6,
         "updatedAt": "2025-08-23"
       },
@@ -172495,7 +172841,7 @@
           "text-classification"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:wojtekb30--ref-coco-lichengunc",
@@ -172537,49 +172883,6 @@
         ]
       },
       "fetchedAt": "2026-12-14"
-    },
-    {
-      "id": "hf-datasets:wolfiesch--omp-v3-sft-deepseek-flash",
-      "name": "wolfiesch/omp-v3-sft-deepseek-flash",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "1,743 coding-agent SFT windows (1,657 train / 86 validation) distilled from public MIT, Apache-2.0, and BSD repositories (SWE-bench/SWE-smith + 14 public bug-repair repositories) using MIT-licensed DeepSeek-V4.1-Flash driving stock oh-my-pi (omp/19.4.5).",
-      "url": "https://huggingface.co/datasets/wolfiesch/omp-v3-sft-deepseek-flash",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "Apache-2.0",
-      "metrics": {
-        "downloads": 836,
-        "likes": 3,
-        "trend": 3,
-        "updatedAt": "2026-12-09"
-      },
-      "tags": [
-        "en",
-        "text",
-        "text-generation"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "wolfiesch",
-        "formats": [
-          "json"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "en"
-        ],
-        "modalities": [
-          "text"
-        ],
-        "size": "1K<n<10K",
-        "tasks": [
-          "text-generation"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
     },
     {
       "id": "hf-datasets:woog--open-text-detector-papers",
@@ -173102,8 +173405,9 @@
       },
       "license": "CC0-1.0",
       "metrics": {
-        "downloads": 10164,
-        "likes": 2,
+        "downloads": 10950,
+        "likes": 5,
+        "trend": 3,
         "updatedAt": "2026-10-20"
       },
       "tags": [
@@ -173133,7 +173437,7 @@
           "text-to-audio"
         ]
       },
-      "fetchedAt": "2026-12-13"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:x-humanoid--artvip",
@@ -173306,7 +173610,7 @@
       "name": "x-square-robot/XRZero-G1-Data-Preview-100h",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "XRZero-G1 is a collection of robot-free human demonstrations for bimanual manipulation, whole-body mobile manipulation, and contact-rich tasks. A portable visual-inertial setup captures synchronized head and wrist video, head and gripper motion, and gripper opening.",
+      "summary": "XRZero-G1-Data-Preview-100h: Cross-Embodiment Whole-Body Robot-Free Manipulation Data",
       "url": "https://huggingface.co/datasets/x-square-robot/XRZero-G1-Data-Preview-100h",
       "source": {
         "name": "Hugging Face Datasets",
@@ -173316,25 +173620,36 @@
       "metrics": {
         "downloads": 64354,
         "likes": 0,
-        "updatedAt": "2026-12-13"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "en",
+        "robotics",
+        "tabular",
+        "timeseries",
         "video"
       ],
       "preview": {
         "type": "dataset",
         "author": "x-square-robot",
+        "formats": [
+          "parquet"
+        ],
         "host": "huggingface",
         "languages": [
           "en"
         ],
         "modalities": [
+          "tabular",
+          "timeseries",
           "video"
         ],
-        "size": "10K<n<100K"
+        "size": "10M<n<100M",
+        "tasks": [
+          "robotics"
+        ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:x779--danbooruwildcards",
@@ -174500,7 +174815,7 @@
       },
       "metrics": {
         "downloads": 2020,
-        "likes": 50,
+        "likes": 95,
         "trend": 6,
         "updatedAt": "2026-11-13"
       },
@@ -174529,7 +174844,7 @@
           "text-generation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:xuejun72--hr-vilage-3k3m",
@@ -174702,8 +175017,8 @@
       "license": "CC-BY-4.0",
       "metrics": {
         "downloads": 2153,
-        "likes": 182,
-        "trend": 6,
+        "likes": 210,
+        "trend": 8,
         "updatedAt": "2026-10-24"
       },
       "tags": [
@@ -174725,7 +175040,7 @@
         ],
         "size": "10K<n<100K"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:xw27--scibench",
@@ -174901,7 +175216,7 @@
       "metrics": {
         "downloads": 11519,
         "likes": 0,
-        "updatedAt": "2026-11-24"
+        "updatedAt": "2026-12-15"
       },
       "tags": [
         "depth-estimation",
@@ -174925,7 +175240,7 @@
           "image-segmentation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:xxxspatialencoderwds4--data-4",
@@ -175578,52 +175893,6 @@
       "fetchedAt": "2026-12-11"
     },
     {
-      "id": "hf-datasets:yehor--opentts-uk",
-      "name": "Yehor/opentts-uk",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "Open Text-to-Speech voices for Ukrainian",
-      "url": "https://huggingface.co/datasets/Yehor/opentts-uk",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 685,
-        "likes": 16,
-        "trend": 2,
-        "updatedAt": "2026-12-11"
-      },
-      "tags": [
-        "audio",
-        "document",
-        "text",
-        "text-to-speech",
-        "uk"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "Yehor",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "uk"
-        ],
-        "modalities": [
-          "audio",
-          "document",
-          "text"
-        ],
-        "size": "10K<n<100K",
-        "tasks": [
-          "text-to-speech"
-        ]
-      },
-      "fetchedAt": "2026-12-14"
-    },
-    {
       "id": "hf-datasets:yeliudev--videomind-dataset",
       "name": "yeliudev/VideoMind-Dataset",
       "kind": "ai-training",
@@ -176098,9 +176367,9 @@
       "license": "CC-BY-NC-4.0",
       "metrics": {
         "downloads": 1880,
-        "likes": 124,
+        "likes": 164,
         "trend": 7,
-        "updatedAt": "2026-12-15"
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "en",
@@ -176129,7 +176398,7 @@
           "translation"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:yixiangchen--flowwam-robotwin",
@@ -176877,10 +177146,13 @@
       },
       "metrics": {
         "downloads": 19120,
-        "likes": 0,
-        "updatedAt": "2026-12-15"
+        "likes": 1,
+        "trend": 1,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
+        "document",
+        "image",
         "ja"
       ],
       "preview": {
@@ -176889,9 +177161,13 @@
         "host": "huggingface",
         "languages": [
           "ja"
+        ],
+        "modalities": [
+          "document",
+          "image"
         ]
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:yoshi-dai--financial-lakehouse2",
@@ -179207,46 +179483,6 @@
       "fetchedAt": "2026-11-30"
     },
     {
-      "id": "hf-datasets:zeyujiang1--daro-md",
-      "name": "ZeyuJiang1/DaRo-MD",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "DaRo-MD (DaRo Multi-Distribution Dataset)",
-      "url": "https://huggingface.co/datasets/ZeyuJiang1/DaRo-MD",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "metrics": {
-        "downloads": 753,
-        "likes": 45,
-        "trend": 4,
-        "updatedAt": "2026-12-10"
-      },
-      "tags": [
-        "image",
-        "text",
-        "text-to-image"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "ZeyuJiang1",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "modalities": [
-          "image",
-          "text"
-        ],
-        "size": "100K<n<1M",
-        "tasks": [
-          "text-to-image"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
       "id": "hf-datasets:zeyuling--motionhub",
       "name": "ZeyuLing/MotionHub",
       "kind": "ai-training",
@@ -179318,53 +179554,6 @@
         "tasks": [
           "text-generation",
           "question-answering"
-        ]
-      },
-      "fetchedAt": "2026-12-15"
-    },
-    {
-      "id": "hf-datasets:zgcagi--zgcm-1.5-data",
-      "name": "zgcagi/ZGCM-1.5-Data",
-      "kind": "ai-training",
-      "category": "datasets",
-      "summary": "A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
-      "url": "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data",
-      "source": {
-        "name": "Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets"
-      },
-      "license": "MIT",
-      "metrics": {
-        "downloads": 841,
-        "likes": 99,
-        "trend": 5,
-        "updatedAt": "2026-12-08"
-      },
-      "tags": [
-        "en",
-        "image",
-        "text",
-        "text-generation",
-        "zh"
-      ],
-      "preview": {
-        "type": "dataset",
-        "author": "zgcagi",
-        "formats": [
-          "parquet"
-        ],
-        "host": "huggingface",
-        "languages": [
-          "en",
-          "zh"
-        ],
-        "modalities": [
-          "image",
-          "text"
-        ],
-        "size": "1K<n<10K",
-        "tasks": [
-          "text-generation"
         ]
       },
       "fetchedAt": "2026-12-15"
@@ -179986,7 +180175,7 @@
       "name": "Zhutengjie/LocoMan",
       "kind": "ai-training",
       "category": "datasets",
-      "summary": "LocoMan is a benchmark for whole-body humanoid loco-manipulation across 36 tasks in six categories. The two LeRobot v2.1 training sets pair left-eye RGB at 50 Hz with robot state, SONIC actions and language instructions. The MuJoCo set contains 4,549 episodes and 2,574,111 frames.",
+      "summary": "LocoMan covers 121 whole-body humanoid loco-manipulation tasks in six categories. This repository provides 50 Hz CSV trajectories for all 121 tasks. The replayable scene snapshots, rendered training sets and benchmark evaluation cover a subset of 36 tasks.",
       "url": "https://huggingface.co/datasets/Zhutengjie/LocoMan",
       "source": {
         "name": "Hugging Face Datasets",
@@ -179995,8 +180184,8 @@
       "metrics": {
         "downloads": 15669,
         "likes": 5,
-        "trend": 4,
-        "updatedAt": "2026-12-14"
+        "trend": 2,
+        "updatedAt": "2026-12-16"
       },
       "tags": [
         "3d",
@@ -180019,7 +180208,7 @@
         ],
         "size": "10M<n<100M"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "id": "hf-datasets:zib-iol--evotrace",

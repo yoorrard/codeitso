@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-16",
-  "count": 1210,
+  "fetchedAt": "2026-12-17",
+  "count": 1215,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -4322,6 +4322,30 @@
       "fetchedAt": "2026-10-31"
     },
     {
+      "id": "marcelscruz:carteamare",
+      "name": "CarteaMare",
+      "kind": "business",
+      "category": "api",
+      "summary": "Romanian company data from ONRC, ANAF and the Finance Ministry: VAT, e-Factura, ANAF debts, balance sheets 2008-2025, risk score, watchlist",
+      "url": "https://carteamare.ro/en/api",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:casheva",
       "name": "Casheva",
       "kind": "finance",
@@ -5894,30 +5918,6 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-11-25"
-    },
-    {
-      "id": "marcelscruz:cruisello-routes",
-      "name": "Cruisello Routes",
-      "kind": "maps",
-      "category": "api",
-      "summary": "Sea routes between ports or coordinates as GeoJSON, with distance in km and nautical miles",
-      "url": "https://cruisello.com/business/routes",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "transportation"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Transportation"
-      },
-      "fetchedAt": "2026-12-16"
     },
     {
       "id": "marcelscruz:crustapi",
@@ -8852,6 +8852,29 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-11-05"
+    },
+    {
+      "id": "marcelscruz:fetcher-sh",
+      "name": "fetcher.sh",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Twitter/X, YouTube, Reddit, Google and more - 100+ endpoints in total. No account, no OAuth, no subscription. Pay per call in USDC, or top up once and spend one",
+      "url": "https://fetcher.sh/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:fetchproof",
@@ -13596,6 +13619,30 @@
       }
     },
     {
+      "id": "marcelscruz:kronos-quant-signal-api",
+      "name": "Kronos Quant Signal API",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Multi-asset financial intelligence API with ML-based price-path forecasts, trading signals, & calibration metrics for crypto, commodities, and equities",
+      "url": "https://kronos.seshat.markets",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:kunavo",
       "name": "Kunavo",
       "kind": "ai-other",
@@ -17760,6 +17807,30 @@
       }
     },
     {
+      "id": "marcelscruz:packopt",
+      "name": "PackOpt",
+      "kind": "business",
+      "category": "api",
+      "summary": "Pure-Rust 3D cartonization, 2027 UPS/FedEx DIM-weight & Cubic rating, Pallet Ti-Hi, and EU PPWR Art. 24 compliance REST & MCP API",
+      "url": "https://packopt.xyz/mcp",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:pagebolt",
       "name": "PageBolt",
       "kind": "dev",
@@ -20639,30 +20710,6 @@
       "fetchedAt": "2026-10-20"
     },
     {
-      "id": "marcelscruz:restaurant-web-presence",
-      "name": "Restaurant Web Presence",
-      "kind": "life",
-      "category": "api",
-      "summary": "Restaurant website checks, city comparisons and multilingual research from Porch & Paige",
-      "url": "https://research.porchandpaige.com/",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "food-drink"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Food & Drink"
-      },
-      "fetchedAt": "2026-12-16"
-    },
-    {
       "id": "marcelscruz:restosignals",
       "name": "RestoSignals",
       "kind": "business",
@@ -20777,6 +20824,29 @@
         "listCategory": "Video"
       },
       "fetchedAt": "2026-12-11"
+    },
+    {
+      "id": "marcelscruz:rizamo",
+      "name": "Rizamo",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Publish and schedule social media posts, read their analytics and answer comments and messages through one REST API and a hosted MCP server",
+      "url": "https://rizamo.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:road511",
@@ -27952,6 +28022,29 @@
       "fetchedAt": "2026-11-07"
     },
     {
+      "id": "marcelscruz:wondercraft",
+      "name": "Wondercraft",
+      "kind": "media",
+      "category": "api",
+      "summary": "Commercial AI video, image, voice discovery, music, and SFX REST API across Google Veo, Kling, Seedance, MiniMax, ElevenLabs, and Lyria",
+      "url": "https://www.wondercraft.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "video"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Video"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:woopsocial",
       "name": "WoopSocial",
       "kind": "news-social",
@@ -28811,6 +28904,29 @@
       "metrics": {
         "siteRank": 1000
       }
+    },
+    {
+      "id": "marcelscruz:zumpo",
+      "name": "Zumpo",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Schedule social posts, read inbox replies and check delivery results per connected account",
+      "url": "https://zumpo.io",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:zyntra",

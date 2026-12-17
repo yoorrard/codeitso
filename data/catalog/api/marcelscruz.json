@@ -7,7 +7,7 @@
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
   "fetchedAt": "2026-12-17",
-  "count": 1215,
+  "count": 1218,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -2421,30 +2421,6 @@
       "fetchedAt": "2026-12-13"
     },
     {
-      "id": "marcelscruz:austinsdomain",
-      "name": "AustinsDomain",
-      "kind": "open-data",
-      "category": "api",
-      "summary": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
-      "url": "https://austinsdomain.com/api/v1/",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "open-data"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Open Data"
-      },
-      "fetchedAt": "2026-12-13"
-    },
-    {
       "id": "marcelscruz:autentify-verify",
       "name": "Autentify Verify",
       "kind": "messaging",
@@ -2584,30 +2560,6 @@
         "listCategory": "Transportation"
       },
       "fetchedAt": "2026-12-08"
-    },
-    {
-      "id": "marcelscruz:awardclaw",
-      "name": "AwardClaw",
-      "kind": "finance",
-      "category": "api",
-      "summary": "US credit card welcome offers and their history since 2013, live transfer bonuses, every transfer bonus since 2016, and transfer partners",
-      "url": "https://www.awardclaw.com/mcp",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "finance"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Finance"
-      },
-      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:azurade",
@@ -3065,30 +3017,6 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-10-20"
-    },
-    {
-      "id": "marcelscruz:binapi24",
-      "name": "BinAPI24",
-      "kind": "finance",
-      "category": "api",
-      "summary": "BIN lookup API. Send the first 6 to 8 digits of a payment card and get the issuing bank, country, card brand, credit or debit type and prepaid flag as JSON.",
-      "url": "https://binapi24.com/",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-apikey",
-        "cors",
-        "finance"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "apiKey",
-        "cors": "yes",
-        "listCategory": "Finance"
-      },
-      "fetchedAt": "2026-12-13"
     },
     {
       "id": "marcelscruz:biquote",
@@ -6543,11 +6471,35 @@
       "fetchedAt": "2026-11-24"
     },
     {
+      "id": "marcelscruz:datarelay",
+      "name": "DataRelay",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Public web data over one REST API: Google Maps places, YouTube transcripts, app reviews, jobs, company registries, websites to Markdown",
+      "url": "https://datarelay.tools",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:datasportsapi",
       "name": "DataSportsAPI",
       "kind": "life",
       "category": "api",
-      "summary": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial",
+      "summary": "Live scores, fixtures, lineups, statistics and standings for 26 sports, with a 3-day free trial",
       "url": "https://datasportsapi.com",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -6564,7 +6516,7 @@
         "cors": "yes",
         "listCategory": "Sports & Fitness"
       },
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:datastream",
@@ -7417,6 +7369,30 @@
         "listCategory": "Anime"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:drawtab",
+      "name": "Drawtab",
+      "kind": "media",
+      "category": "api",
+      "summary": "Render on-brand graphics from templates or JSON with text, images, shapes and QR codes",
+      "url": "https://drawtab.app",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "art-design",
+        "auth-apikey",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Art & Design"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:drillr",
@@ -8900,6 +8876,30 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "marcelscruz:fibiz",
+      "name": "FiBiz",
+      "kind": "business",
+      "category": "api",
+      "summary": "Finnish company lookup by business ID (PRH open data) with Y-tunnus, IBAN and reference number validation",
+      "url": "https://gigs.marginnotes.me/fiapi/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "business",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:fidro",
       "name": "Fidro",
       "kind": "auth-security",
@@ -9158,6 +9158,30 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "marcelscruz:finnish-validators",
+      "name": "Finnish Validators",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed",
+      "url": "https://api.marginnotes.me",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "data-validation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Data Validation"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:finsignals",
@@ -16263,6 +16287,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:nexora",
+      "name": "NEXORA",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Real-time spot and perpetual futures market data: pairs, tickers, order books and trades for 800+ pairs, free with no API key",
+      "url": "https://nexorra.cv/api-docs.html",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:nflmeta",
       "name": "NFLMeta",
       "kind": "life",
@@ -21107,6 +21155,30 @@
       "fetchedAt": "2026-12-09"
     },
     {
+      "id": "marcelscruz:saas-facts",
+      "name": "SaaS Facts",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "SaaS pricing, plan, security and AI facts, each with the vendor's own quote, source URL and check date. CC BY 4.0, REST and MCP",
+      "url": "https://saasfacts.org/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-17"
+    },
+    {
       "id": "marcelscruz:sabre-for-developers",
       "name": "Sabre for Developers",
       "kind": "maps",
@@ -21807,30 +21879,6 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-12-10"
-    },
-    {
-      "id": "marcelscruz:securexcel",
-      "name": "SecureXcel",
-      "kind": "auth-security",
-      "category": "api",
-      "summary": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
-      "url": "https://securexcel.com/api",
-      "source": {
-        "name": "Public APIs (marcelscruz)",
-        "url": "https://github.com/marcelscruz/public-apis"
-      },
-      "tags": [
-        "auth-none",
-        "cors",
-        "security"
-      ],
-      "preview": {
-        "type": "api",
-        "auth": "none",
-        "cors": "yes",
-        "listCategory": "Security"
-      },
-      "fetchedAt": "2026-12-14"
     },
     {
       "id": "marcelscruz:secuveri",
@@ -23457,6 +23505,29 @@
         "listCategory": "Social"
       },
       "fetchedAt": "2026-12-09"
+    },
+    {
+      "id": "marcelscruz:socialtoai",
+      "name": "SocialToAI",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Read public posts, comments, profiles and trending lists from 18 social platforms, Chinese and global, over REST or MCP",
+      "url": "https://socialtoai.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-17"
     },
     {
       "id": "marcelscruz:sodax",

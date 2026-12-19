@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-17",
-  "count": 2692,
+  "fetchedAt": "2026-12-19",
+  "count": 2721,
   "items": [
     {
       "id": "public-apis:0x",
@@ -3656,6 +3656,32 @@
       "fetchedAt": "2026-12-12"
     },
     {
+      "id": "public-apis:askdatacenter",
+      "name": "askdatacenter",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
+      "url": "https://askdatacenter.com/hub/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:assinafy",
       "name": "Assinafy",
       "kind": "business",
@@ -4627,6 +4653,31 @@
         "listCategory": "Sports & Fitness"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:baltic-firms",
+      "name": "Baltic Firms",
+      "kind": "business",
+      "category": "api",
+      "summary": "Company registry data, finances and taxes for Lithuania, Latvia and Estonia",
+      "url": "https://www.balticfirms.eu/en/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:banco-do-brasil",
@@ -8477,6 +8528,32 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "public-apis:careerscape",
+      "name": "Careerscape",
+      "kind": "business",
+      "category": "api",
+      "summary": "Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder",
+      "url": "https://data.cs-recruiters.com/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:carspecs",
@@ -14273,6 +14350,31 @@
       "fetchedAt": "2026-11-30"
     },
     {
+      "id": "public-apis:cueston",
+      "name": "Cueston",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan",
+      "url": "https://cueston.com/docs/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:curatorsearch",
       "name": "CuratorSearch",
       "kind": "business",
@@ -15232,6 +15334,32 @@
         "listCategory": "Open Source Projects"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:dateclear",
+      "name": "DateClear",
+      "kind": "business",
+      "category": "api",
+      "summary": "Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale",
+      "url": "https://dateclear.nuttakul-sv.workers.dev/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:daydream",
@@ -18125,6 +18253,31 @@
       "fetchedAt": "2026-12-06"
     },
     {
+      "id": "public-apis:einvoicelint",
+      "name": "EInvoiceLint",
+      "kind": "business",
+      "category": "api",
+      "summary": "Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up",
+      "url": "https://einvoicelint.com/#api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "business",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:ek-litre",
       "name": "ek litre",
       "kind": "open-data",
@@ -18792,6 +18945,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:ergoscan",
+      "name": "ErgoScan",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool",
+      "url": "https://api.ergoscan.me/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "blockchain",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Blockchain"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:errata-air-alerts",
       "name": "Errata Air Alerts",
       "kind": "open-data",
@@ -18982,6 +19161,32 @@
       "metrics": {
         "siteRank": 1000
       }
+    },
+    {
+      "id": "public-apis:eu-b2b-compliance",
+      "name": "EU B2B Compliance",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR",
+      "url": "https://compliance.bltech.tech/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "data-validation",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Data Validation"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:eu-etf-check",
@@ -19670,6 +19875,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:fairbill",
+      "name": "FairBill",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Split bills equally, by shares or by item, with tax, tip and currency-aware rounding",
+      "url": "https://fairbill.nuttakul-sv.workers.dev/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:fake-email",
@@ -21727,6 +21958,32 @@
         "listCategory": "Personality"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:formatjet",
+      "name": "FormatJet",
+      "kind": "business",
+      "category": "api",
+      "summary": "Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier",
+      "url": "https://formatjet.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:formfeed",
@@ -24427,6 +24684,32 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "public-apis:global-quran",
+      "name": "Global Quran",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Quran text with translations in many languages, tafsir and audio recitations",
+      "url": "https://docs.globalquran.com",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "books",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Books"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:global-weather",
@@ -34021,6 +34304,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:lightningpdf",
+      "name": "LightningPDF",
+      "kind": "business",
+      "category": "api",
+      "summary": "HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier",
+      "url": "https://lightningpdf.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:line",
       "name": "Line",
       "kind": "news-social",
@@ -36140,6 +36448,32 @@
       "fetchedAt": "2026-12-17"
     },
     {
+      "id": "public-apis:marathi-shabdakosh",
+      "name": "Marathi Shabdakosh",
+      "kind": "text",
+      "category": "api",
+      "summary": "Bidirectional English-Marathi dictionary with word translations",
+      "url": "https://bitwisebro.github.io/Marathi-Shabdakosh/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "dictionaries",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Dictionaries"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:marginpad",
       "name": "MarginPad",
       "kind": "finance",
@@ -37102,6 +37436,32 @@
         "listCategory": "Documents & Productivity"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:meridian-by-mountain-wave",
+      "name": "Meridian by Mountain Wave",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA",
+      "url": "https://meridian.mountainwave.ai/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:merriam-webster",
@@ -38703,6 +39063,32 @@
       "metrics": {
         "siteRank": 10000
       }
+    },
+    {
+      "id": "public-apis:muslimsalat",
+      "name": "MuslimSalat",
+      "kind": "business",
+      "category": "api",
+      "summary": "Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla",
+      "url": "https://muslimsalat.com/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:mxverify",
@@ -40513,6 +40899,32 @@
         "listCategory": "Science & Math"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:nomadswipe-city-places",
+      "name": "NomadSwipe City Places",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0",
+      "url": "https://nomadswipe.com/data/city-places.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:nomics",
@@ -47168,6 +47580,32 @@
       }
     },
     {
+      "id": "public-apis:plainlimits",
+      "name": "PlainLimits",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP",
+      "url": "https://plainlimits.com/developers/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:playerdb",
       "name": "PlayerDB",
       "kind": "entertainment",
@@ -47560,6 +47998,32 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "public-apis:polycool-polymarket",
+      "name": "Polycool Polymarket",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds",
+      "url": "https://polycoolapp.com/polymarket-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:polydoc",
@@ -51778,6 +52242,31 @@
       "fetchedAt": "2026-12-12"
     },
     {
+      "id": "public-apis:removezero",
+      "name": "RemoveZero",
+      "kind": "media",
+      "category": "api",
+      "summary": "Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines",
+      "url": "https://removezero.com/api-docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "photography"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Photography"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:renderly",
       "name": "Renderly",
       "kind": "business",
@@ -52608,6 +53097,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:routeanyday",
+      "name": "RouteAnyDay",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Live flight, hotel, Airbnb, tour and city/airport search with OpenAPI 3.1 schema",
+      "url": "https://routeanyday.com/v1/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:rowatcher",
       "name": "RoWatcher",
       "kind": "entertainment",
@@ -53282,6 +53797,31 @@
         "listCategory": "Books"
       },
       "fetchedAt": "2026-12-17"
+    },
+    {
+      "id": "public-apis:samedaydesk",
+      "name": "SameDayDesk",
+      "kind": "business",
+      "category": "api",
+      "summary": "Read one public page as Markdown. Five free reads per IP per day",
+      "url": "https://agents.samedaydesk.com/md/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:sampuli",
@@ -54922,6 +55462,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:shelfdays",
+      "name": "ShelfDays",
+      "kind": "life",
+      "category": "api",
+      "summary": "Food storage times for pantry, fridge and freezer, with use-by date calculator",
+      "url": "https://shelfdays.nuttakul-sv.workers.dev/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "food-drink",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:shelfwatch-cpsc-recalls",
       "name": "ShelfWatch CPSC Recalls",
       "kind": "open-data",
@@ -55472,6 +56038,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:si5-global",
+      "name": "SI5 Global",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode",
+      "url": "https://global.si5.com.br/documentacao",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:siftsmith-company-jobs",
       "name": "Siftsmith Company Jobs",
       "kind": "business",
@@ -55732,6 +56324,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:slashforms",
+      "name": "SlashForms",
+      "kind": "business",
+      "category": "api",
+      "summary": "Create forms and landing pages, publish them, and read responses and analytics",
+      "url": "https://slashforms.ai/docs/quickstart",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:slashyear",
       "name": "SlashYear",
       "kind": "open-data",
@@ -55756,6 +56374,32 @@
         "listCategory": "Open Data"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:slay-money",
+      "name": "Slay Money",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading",
+      "url": "https://www.slay.money/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:sldx",
@@ -59696,6 +60340,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:technize",
+      "name": "Technize",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0",
+      "url": "https://www.technize.com/api/v1/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:techrole-index",
       "name": "TechRole Index",
       "kind": "business",
@@ -61438,6 +62108,32 @@
       "metrics": {
         "siteRank": 5000
       }
+    },
+    {
+      "id": "public-apis:tickstream",
+      "name": "tickstream",
+      "kind": "finance",
+      "category": "api",
+      "summary": "CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX)",
+      "url": "https://tick-stream.xyz/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:tides-watch",
@@ -65107,6 +65803,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:ukraine-builders",
+      "name": "Ukraine Builders",
+      "kind": "business",
+      "category": "api",
+      "summary": "Open tenders and signed contracts for Ukraine reconstruction as free JSON",
+      "url": "https://ukrainebuilders.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "business",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-19"
+    },
+    {
       "id": "public-apis:umea-open-data",
       "name": "Umeå Open Data",
       "kind": "open-data",
@@ -65287,6 +66008,32 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-11-13"
+    },
+    {
+      "id": "public-apis:unitprice",
+      "name": "UnitPrice",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Compare pack prices per kilogram, litre or item, including multipacks and deals",
+      "url": "https://unitprice.nuttakul-sv.workers.dev/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-19"
     },
     {
       "id": "public-apis:universalis",

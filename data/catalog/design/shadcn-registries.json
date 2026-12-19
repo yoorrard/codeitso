@@ -4,10 +4,10 @@
     "name": "shadcn/ui registry directory",
     "url": "https://ui.shadcn.com/docs/directory",
     "license": "Directory data from ui.shadcn.com/r/registries.json (shadcn/ui, MIT). Each registry's components keep their own license — check the registry site.",
-    "note": "673 registries listed; 61 marked unavailable by the directory's health check were skipped. Individual components of community registries (202047 in total) are not listed one by one: the directory gives no per-component popularity, so each registry is one item with preview.itemCount. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
+    "note": "673 registries listed; 60 marked unavailable by the directory's health check were skipped. Individual components of community registries (202449 in total) are not listed one by one: the directory gives no per-component popularity, so each registry is one item with preview.itemCount. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-18",
-  "count": 612,
+  "fetchedAt": "2026-12-19",
+  "count": 613,
   "items": [
     {
       "id": "shadcn-registry:000h-cojeev",
@@ -417,6 +417,41 @@
       "fetchedAt": "2026-11-01",
       "metrics": {
         "siteRank": 1000000
+      }
+    },
+    {
+      "id": "shadcn-registry:aevr",
+      "name": "@aevr",
+      "kind": "ui-registries",
+      "category": "design",
+      "summary": "A small collection of focused, production‑ready components and primitives for React/Next.js projects—built on shadcn/ui and complementary libraries.",
+      "url": "https://ui.aevr.online",
+      "source": {
+        "name": "shadcn/ui registry directory",
+        "url": "https://ui.shadcn.com/docs/directory"
+      },
+      "tags": [
+        "degraded",
+        "react",
+        "registry",
+        "shadcn"
+      ],
+      "preview": {
+        "type": "site",
+        "url": "https://ui.aevr.online",
+        "registryUrl": "https://ui.aevr.online/r/{name}.json",
+        "itemCount": 6,
+        "healthScore": 40.009,
+        "rankingScore": 38.268,
+        "health": "degraded"
+      },
+      "use": {
+        "install": "npx shadcn@latest add @aevr/<component>",
+        "docs": "https://ui.shadcn.com/docs/directory"
+      },
+      "fetchedAt": "2026-12-19",
+      "metrics": {
+        "siteRank": 500000
       }
     },
     {
@@ -848,16 +883,16 @@
         "type": "site",
         "url": "https://al-edrisy.com/components",
         "registryUrl": "https://al-edrisy.com/r/{name}.json",
-        "itemCount": 279,
-        "healthScore": 96.22,
-        "rankingScore": 95.104,
+        "itemCount": 494,
+        "healthScore": 97.184,
+        "rankingScore": 97.708,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @al-edrisy/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -4559,16 +4594,16 @@
         "type": "site",
         "url": "https://www.dentil.dev",
         "registryUrl": "https://www.dentil.dev/r/{name}.json",
-        "itemCount": 25,
-        "healthScore": 97.742,
-        "rankingScore": 88.676,
+        "itemCount": 28,
+        "healthScore": 98.26,
+        "rankingScore": 89.441,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @dentil/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-25",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -4789,7 +4824,6 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
-        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -4798,16 +4832,16 @@
         "type": "site",
         "url": "https://www.diceui.com/",
         "registryUrl": "https://diceui.com/r/{style}/{name}.json",
-        "itemCount": 267,
-        "healthScore": 88.63,
-        "rankingScore": 88.891,
-        "health": "degraded"
+        "itemCount": 279,
+        "healthScore": 86.248,
+        "rankingScore": 87.127,
+        "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @diceui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-02",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -4892,6 +4926,7 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
+        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -4901,15 +4936,15 @@
         "url": "https://s3.dimah.dev",
         "registryUrl": "https://s3.dimah.dev/r/{name}.json",
         "itemCount": 12,
-        "healthScore": 89.572,
-        "rankingScore": 79.91,
-        "health": "healthy"
+        "healthScore": 88.372,
+        "rankingScore": 78.95,
+        "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @dimah-s3/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -7489,16 +7524,16 @@
         "type": "site",
         "url": "https://gooseui.pro",
         "registryUrl": "https://gooseui.pro/r/{name}.json",
-        "itemCount": 176,
-        "healthScore": 98.648,
-        "rankingScore": 95.571,
+        "itemCount": 310,
+        "healthScore": 98.687,
+        "rankingScore": 97.416,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @gooseui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -7958,7 +7993,6 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
-        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -7968,15 +8002,15 @@
         "url": "https://hexui.sh",
         "registryUrl": "https://hexui.sh/r/{name}.json",
         "itemCount": 34,
-        "healthScore": 94.832,
-        "rankingScore": 87.304,
-        "health": "degraded"
+        "healthScore": 94.695,
+        "rankingScore": 87.194,
+        "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @hexui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -8003,15 +8037,15 @@
         "url": "https://heyompatil.me/components",
         "registryUrl": "https://heyompatil.me/r/{name}.json",
         "itemCount": 76,
-        "healthScore": 47.932,
-        "rankingScore": 52.32,
+        "healthScore": 54.84,
+        "rankingScore": 57.847,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @heyompatil/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -8822,16 +8856,16 @@
         "type": "site",
         "url": "https://jyotimoydas.in/components",
         "registryUrl": "https://jyotimoydas.in/r/{name}.json",
-        "itemCount": 34,
-        "healthScore": 94.948,
-        "rankingScore": 87.397,
+        "itemCount": 52,
+        "healthScore": 98.506,
+        "rankingScore": 91.578,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @jyotirmoydas/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-12",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -10354,15 +10388,15 @@
         "url": "https://www.lumiui.dev",
         "registryUrl": "https://www.lumiui.dev/r/{name}.json",
         "itemCount": 67,
-        "healthScore": 38.637,
-        "rankingScore": 44.485,
+        "healthScore": 43.048,
+        "rankingScore": 48.013,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @lumiui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -12674,15 +12708,15 @@
         "url": "https://ui.pacekit.dev",
         "registryUrl": "https://ui.pacekit.dev/r/{name}.json",
         "itemCount": 308,
-        "healthScore": 62.972,
-        "rankingScore": 68.823,
+        "healthScore": 70.125,
+        "rankingScore": 74.545,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @pacekit/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-17",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -13729,16 +13763,16 @@
         "type": "site",
         "url": "https://prestigeui.com",
         "registryUrl": "https://prestigeui.com/r/{name}.json",
-        "itemCount": 283,
-        "healthScore": 74.731,
-        "rankingScore": 77.959,
+        "itemCount": 318,
+        "healthScore": 74.622,
+        "rankingScore": 78.245,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @prestige/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -14538,6 +14572,7 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
+        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -14547,15 +14582,15 @@
         "url": "https://retroui.dev",
         "registryUrl": "https://retroui.dev/r/{name}.json",
         "itemCount": 54,
-        "healthScore": 96.066,
-        "rankingScore": 89.745,
-        "health": "healthy"
+        "healthScore": 92.814,
+        "rankingScore": 87.144,
+        "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @retroui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -15265,15 +15300,15 @@
         "url": "https://shadcn-map.vercel.app",
         "registryUrl": "http://shadcn-map.vercel.app/r/{name}.json",
         "itemCount": 33,
-        "healthScore": 46.131,
-        "rankingScore": 48.25,
+        "healthScore": 55.054,
+        "rankingScore": 55.388,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @shadcn-map/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-17",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -18542,15 +18577,15 @@
         "url": "https://onboarding-tour.vercel.app",
         "registryUrl": "https://onboarding-tour.vercel.app/r/{name}.json",
         "itemCount": 1,
-        "healthScore": 56.621,
-        "rankingScore": 47.527,
+        "healthScore": 63.475,
+        "rankingScore": 53.01,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @tour/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -18781,16 +18816,16 @@
         "type": "site",
         "url": "https://tween-ui.staticmania.com",
         "registryUrl": "https://tween-ui.staticmania.com/r/{name}.json",
-        "itemCount": 138,
-        "healthScore": 83.702,
-        "rankingScore": 82.837,
+        "itemCount": 142,
+        "healthScore": 95.403,
+        "rankingScore": 92.289,
         "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @tween-ui/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-28",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -19793,6 +19828,7 @@
         "url": "https://ui.shadcn.com/docs/directory"
       },
       "tags": [
+        "degraded",
         "react",
         "registry",
         "shadcn"
@@ -19802,15 +19838,15 @@
         "url": "https://verno-studio.vercel.app/components",
         "registryUrl": "https://verno-studio.vercel.app/r/{name}.json",
         "itemCount": 5,
-        "healthScore": 92.64,
-        "rankingScore": 79.876,
-        "health": "healthy"
+        "healthScore": 90.76,
+        "rankingScore": 78.372,
+        "health": "degraded"
       },
       "use": {
         "install": "npx shadcn@latest add @vernostudio/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-11-13",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }
@@ -20855,16 +20891,16 @@
         "type": "site",
         "url": "https://ui.zyx.tw",
         "registryUrl": "https://ui.zyx.tw/r/{name}.json",
-        "itemCount": 71,
-        "healthScore": 95.621,
-        "rankingScore": 90.256,
+        "itemCount": 87,
+        "healthScore": 95.68,
+        "rankingScore": 90.948,
         "health": "healthy"
       },
       "use": {
         "install": "npx shadcn@latest add @zyx1121/<component>",
         "docs": "https://ui.shadcn.com/docs/directory"
       },
-      "fetchedAt": "2026-12-02",
+      "fetchedAt": "2026-12-19",
       "metrics": {
         "siteRank": 500000
       }

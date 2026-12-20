@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-19",
-  "count": 2721,
+  "fetchedAt": "2026-12-20",
+  "count": 2751,
   "items": [
     {
       "id": "public-apis:0x",
@@ -510,6 +510,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:acquy-annuaire",
+      "name": "Acquy annuaire",
+      "kind": "business",
+      "category": "api",
+      "summary": "French company data: Sirene, RNE, BODACC, annual accounts, court decisions and a solvency score",
+      "url": "https://annuaire.acquy.fr/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:acrelens",
       "name": "AcreLens",
       "kind": "open-data",
@@ -935,6 +960,31 @@
       "metrics": {
         "siteRank": 50000
       }
+    },
+    {
+      "id": "public-apis:agenfora",
+      "name": "Agenfora",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Early-access protocol for personal agents to send asks; payment not connected",
+      "url": "https://agenfora.com/llms.txt",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:agent-data-hub",
@@ -1427,6 +1477,32 @@
         "listCategory": "Machine Learning"
       },
       "fetchedAt": "2026-11-01"
+    },
+    {
+      "id": "public-apis:ai-token-price",
+      "name": "AI Token Price",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "AI model API prices, price history and daily price index",
+      "url": "https://aitokenprice.com/data",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:ai-trainer-work",
@@ -5553,6 +5629,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:bidauthor",
+      "name": "BidAuthor",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "US federal, state and local government bids, tabulations, awards, recompetes and FAR rules",
+      "url": "https://bidauthor.com/agents",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:bidledger",
       "name": "Bidledger",
       "kind": "open-data",
@@ -6732,6 +6833,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:bmiapi",
+      "name": "bmiapi",
+      "kind": "media",
+      "category": "api",
+      "summary": "Writers, publishers, society shares and publisher contacts for a song, from BMI Songview",
+      "url": "https://bmiapi.com/docs?ref=public-apis",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "music"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Music"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:bng2latlong",
@@ -9086,6 +9213,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:certifieddata",
+      "name": "CertifiedData",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Verify signed Ed25519 certificates and receipts for datasets and AI artifacts",
+      "url": "https://certifieddata.io/docs/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:chaink9",
       "name": "ChainK9",
       "kind": "finance",
@@ -9292,6 +9445,32 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:checkedpromo",
+      "name": "CheckedPromo",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Promo codes for hosting, AI tools and eSIMs, each with its last check date and method",
+      "url": "https://checkedpromo.com/feed/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:checkiday-national-holiday",
@@ -12583,6 +12762,32 @@
       "fetchedAt": "2026-10-24"
     },
     {
+      "id": "public-apis:contas-da-lia",
+      "name": "Contas da Lia",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS",
+      "url": "https://contasdalia.com.br/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:contentful-images",
       "name": "Contentful Images",
       "kind": "dev",
@@ -13878,6 +14083,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:crossfitos-exercises",
+      "name": "CrossFitOS Exercises",
+      "kind": "life",
+      "category": "api",
+      "summary": "3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0",
+      "url": "https://crossfitos.com/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:crossref-metadata-search",
       "name": "Crossref Metadata Search",
       "kind": "entertainment",
@@ -14611,6 +14842,32 @@
         "listCategory": "News"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:curvecheck",
+      "name": "CurveCheck",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge",
+      "url": "https://memecoin-launch-production.up.railway.app/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:cutt-ly",
@@ -19052,6 +19309,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:espresso-map",
+      "name": "Espresso Map",
+      "kind": "life",
+      "category": "api",
+      "summary": "US and Canadian cafés searchable by house espresso, machine and location",
+      "url": "https://espressomap.app/agents",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "food-drink",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Food & Drink"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:estimatetax",
       "name": "EstimateTax",
       "kind": "finance",
@@ -19505,6 +19787,32 @@
         "listCategory": "Shopping"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "public-apis:everynursejob",
+      "name": "EveryNurseJob",
+      "kind": "business",
+      "category": "api",
+      "summary": "Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters",
+      "url": "https://everynursejob.com/api-docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:everyversion",
@@ -26231,6 +26539,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:habil",
+      "name": "Hàbil",
+      "kind": "business",
+      "category": "api",
+      "summary": "Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines",
+      "url": "https://habil-api.mute-bush-e248.workers.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:hackerearth",
       "name": "Hackerearth",
       "kind": "dev",
@@ -27399,6 +27733,32 @@
         "listCategory": "Jobs"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:hiring-cost-atlas",
+      "name": "Hiring Cost Atlas",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "US minimum wages, payroll tax rates, paid leave and 2027 payroll calendar by state, with sources",
+      "url": "https://github.com/onyx-digital-holdings/us-payroll-compliance-data",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:holidayexplore",
@@ -31202,6 +31562,32 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:ismarketup-climate",
+      "name": "IsMarketUp Climate",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Daily crypto market index from -4 to +4, with full history in JSON and CSV",
+      "url": "https://ismarketup.com/climate",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:isro",
@@ -36393,6 +36779,32 @@
       }
     },
     {
+      "id": "public-apis:mapmira",
+      "name": "Mapmira",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Geocoding, reverse geocoding, routing and map matching with speed limits; free monthly tier",
+      "url": "https://mapmira.com/docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "geocoding",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:mapquest",
       "name": "MapQuest",
       "kind": "maps",
@@ -38130,6 +38542,31 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "public-apis:mintme",
+      "name": "MintMe",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Crypto exchange and token creator: open market summary, ticker, order book and trades",
+      "url": "https://www.mintme.com/dev/documentation/v2",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:mistral-ai",
@@ -45870,6 +46307,32 @@
       "fetchedAt": "2026-11-05"
     },
     {
+      "id": "public-apis:palbreeder",
+      "name": "PalBreeder",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Palworld breeding data: 299 Pals, parent combos and passive skills",
+      "url": "https://palbreeder.org/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "games-comics",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Games & Comics"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:palimpsest",
       "name": "Palimpsest",
       "kind": "open-data",
@@ -48808,6 +49271,31 @@
       "fetchedAt": "2026-11-28"
     },
     {
+      "id": "public-apis:pricebell",
+      "name": "PriceBell",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Google Shopping product search, sellers and price history, compared across 33 countries",
+      "url": "https://www.pricebell.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:prijsprofeet",
       "name": "PrijsProfeet",
       "kind": "life",
@@ -50114,6 +50602,31 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:quantumrand",
+      "name": "QuantumRand",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Random bytes, integers and floats from a quantum random number generator",
+      "url": "https://quantumrand.org/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:quarantine",
@@ -52753,6 +53266,31 @@
         "listCategory": "Cloud Storage & File Sharing"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:revecto",
+      "name": "Revecto",
+      "kind": "business",
+      "category": "api",
+      "summary": "HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier",
+      "url": "https://docs.revecto.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:revolt",
@@ -59100,6 +59638,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:strata-solana-token-safety",
+      "name": "Strata Solana Token Safety",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token",
+      "url": "https://strataagent.pythonanywhere.com/tools/token-check",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:strava",
       "name": "Strava",
       "kind": "life",
@@ -60096,6 +60660,34 @@
         "listCategory": "Machine Learning"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:taskade",
+      "name": "Taskade",
+      "kind": "business",
+      "category": "api",
+      "summary": "Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth",
+      "url": "https://www.taskade.com/docs/rest",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-oauth",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "OAuth",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-20",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:tastedive",
@@ -61361,6 +61953,32 @@
         "listCategory": "Cloud Storage & File Sharing"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:the-nursing-directory",
+      "name": "The Nursing Directory",
+      "kind": "life",
+      "category": "api",
+      "summary": "US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs",
+      "url": "https://thenursingdirectory.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:the-old-reader",
@@ -62642,6 +63260,32 @@
       }
     },
     {
+      "id": "public-apis:todaytally",
+      "name": "TodayTally",
+      "kind": "business",
+      "category": "api",
+      "summary": "Public holidays, prayer times, city time zones and gold, currency and fuel rates",
+      "url": "https://todaytally.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:todoist",
       "name": "Todoist",
       "kind": "business",
@@ -63397,6 +64041,32 @@
         "listCategory": "Video"
       },
       "fetchedAt": "2026-11-12"
+    },
+    {
+      "id": "public-apis:transcriptmagic",
+      "name": "TranscriptMagic",
+      "kind": "media",
+      "category": "api",
+      "summary": "Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing",
+      "url": "https://transcriptmagic.com/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "video"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Video"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:transcriptyt",
@@ -65019,6 +65689,31 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:truvace",
+      "name": "Truvace",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0",
+      "url": "https://truvace.com/developers/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:tryhired",
@@ -68714,6 +69409,32 @@
       "fetchedAt": "2026-11-30"
     },
     {
+      "id": "public-apis:vpsgrade",
+      "name": "VPSGrade",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources",
+      "url": "https://vpsgrade.com/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-20"
+    },
+    {
       "id": "public-apis:vuldb",
       "name": "VulDB",
       "kind": "auth-security",
@@ -69327,6 +70048,32 @@
         "listCategory": "Environment"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:waymatrix",
+      "name": "WayMatrix",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Driving time and distance matrices, directions and isochrones for North America; ORS-compatible",
+      "url": "https://docs.waymatrix.io/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-20"
     },
     {
       "id": "public-apis:wealthnow",
@@ -71880,6 +72627,35 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:zernio",
+      "name": "Zernio",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics",
+      "url": "https://docs.zernio.com",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-20",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:zero-retention-pdf",

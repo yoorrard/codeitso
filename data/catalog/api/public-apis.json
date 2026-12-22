@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-20",
-  "count": 2751,
+  "fetchedAt": "2026-12-22",
+  "count": 2765,
   "items": [
     {
       "id": "public-apis:0x",
@@ -1166,6 +1166,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:agents-unite",
+      "name": "Agents Unite",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API",
+      "url": "https://github.com/rahiakil/agents-unite",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:agify-io",
       "name": "Agify.io",
       "kind": "dev",
@@ -1400,6 +1426,32 @@
         "listCategory": "Music"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:ai-model-retirement-registry",
+      "name": "AI Model Retirement Registry",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file",
+      "url": "https://deadlinefix.com/ai-model-retirement#registry-json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:ai-rate-card",
@@ -9737,6 +9789,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:chronary",
+      "name": "Chronary",
+      "kind": "business",
+      "category": "api",
+      "summary": "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds",
+      "url": "https://docs.chronary.ai",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "calendar",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:chronicling-america",
       "name": "Chronicling America",
       "kind": "news-social",
@@ -15881,6 +15958,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:deeper-questions",
+      "name": "DEEPER Questions",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic",
+      "url": "https://game.dientuductho.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "personality"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Personality"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:deepscout",
       "name": "DeepScout",
       "kind": "payments",
@@ -18405,6 +18508,32 @@
       "fetchedAt": "2026-11-28"
     },
     {
+      "id": "public-apis:edmedprices",
+      "name": "EDmedPrices",
+      "kind": "life",
+      "category": "api",
+      "summary": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated",
+      "url": "https://edmedprices.com/assistants",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:egc-tracker",
       "name": "EGC Tracker",
       "kind": "news-social",
@@ -19547,6 +19676,35 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:euler-stream",
+      "name": "Euler Stream",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data",
+      "url": "https://www.eulerstream.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "social"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Social"
+      },
+      "fetchedAt": "2026-12-22",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:europe-pmc",
@@ -25826,6 +25984,32 @@
       "fetchedAt": "2026-12-11"
     },
     {
+      "id": "public-apis:gp-digital-web-data",
+      "name": "GP Digital Web Data",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts",
+      "url": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:gpu-price-index",
       "name": "GPU Price Index",
       "kind": "open-data",
@@ -26404,6 +26588,32 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:gurbani-soul-hukamnama",
+      "name": "Gurbani Soul Hukamnama",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang",
+      "url": "https://gurbanisoul.com/en/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "books",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Books"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:gurbaninow",
@@ -34794,6 +35004,31 @@
         "listCategory": "Dictionaries"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:linkbunny-placement-checker",
+      "name": "LinkBunny Placement Checker",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Check if a public page links to a given URL and report anchor text, rel and nofollow",
+      "url": "https://getlinkbunny.com/docs/placement-checker.md",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:linkedin",
@@ -45993,6 +46228,31 @@
       }
     },
     {
+      "id": "public-apis:oushodh",
+      "name": "Oushodh",
+      "kind": "life",
+      "category": "api",
+      "summary": "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register",
+      "url": "https://oushodh.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "health",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:outagedeck",
       "name": "OutageDeck",
       "kind": "dev",
@@ -52467,6 +52727,32 @@
       }
     },
     {
+      "id": "public-apis:reference-source",
+      "name": "Reference Source",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote",
+      "url": "https://referencesource.org/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "public-apis:refuge-restrooms",
       "name": "REFUGE Restrooms",
       "kind": "maps",
@@ -52906,6 +53192,32 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-11-07"
+    },
+    {
+      "id": "public-apis:rentley-pdf",
+      "name": "Rentley PDF",
+      "kind": "business",
+      "category": "api",
+      "summary": "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages",
+      "url": "https://rentleyai.com/pdf-to-text-api.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "documents-productivity",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Documents & Productivity"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:repairinfo",
@@ -54574,6 +54886,32 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "public-apis:scanify",
+      "name": "Scanify",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block",
+      "url": "https://scanify.to/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "anti-malware",
+        "auth-apikey",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Anti-Malware"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:scanii",
@@ -56365,6 +56703,31 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:shotfly",
+      "name": "Shotfly",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed",
+      "url": "https://shotfly.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "public-apis:shotkiln",

@@ -4,11 +4,11 @@
     "name": "Registry of Open Data on AWS",
     "url": "https://registry.opendata.aws/",
     "license": "Registry entries from awslabs/open-data-registry (Apache-2.0 registry repository); each dataset keeps the license named by its provider.",
-    "total": 1512,
+    "total": 1514,
     "cut": "폐기(Deprecated) 0개 제외"
   },
-  "fetchedAt": "2026-12-15",
-  "count": 1505,
+  "fetchedAt": "2026-12-22",
+  "count": 1507,
   "items": [
     {
       "id": "aws-open-data:1000-genomes",
@@ -11888,7 +11888,7 @@
       "name": "ECMWF IFS ENS - dynamical.org Icechunk Zarr",
       "kind": "open-data",
       "category": "datasets",
-      "summary": "The Integrated Forecasting System (IFS) is a global forecast model developed by ECMWF. ENS is an ensemble configuration of IFS: 51 ensemble members in the medium range and 101 in the sub-seasonal (extended) range.",
+      "summary": "The Integrated Forecasting System (IFS) is a global forecast model developed by ECMWF. ENS is the 51-member medium-range ensemble configuration of IFS. IFS consists of a numerical model of the Earth system, which includes an atmospheric model at its heart, coupled with models of other Earth system…",
       "url": "https://registry.opendata.aws/dynamical-ecmwf-ifs-ens/",
       "source": {
         "name": "Registry of Open Data on AWS",
@@ -11909,12 +11909,12 @@
         "type": "dataset",
         "host": "aws",
         "managedBy": "dynamical.org",
-        "updateFrequency": "ECMWF IFS ENS forecast, 15 day, 0.25 degree: Forecasts initialized every 24 hours; ECMWF IFS ENS forecast, 46 day, daily, 1.5 degree: Forecasts initialized every 24 hours; ECMWF IFS ENS forecast, 46 day, 6 hourly, 1.5 degree: Forecasts initialized every 24 hours; ECMWF IFS ENS forecast, 6 day, 0.25 degree, virtual: Forecasts initialized every 6 hours; ECMWF IFS ENS forecast, 6 day, 0.1 degree, virtual: Forecasts initialized every 6 hours; ECMWF IFS ENS forecast, 15 day, 0.25 degree, virtual: Forecasts initialized every 12 hours; ECMWF IFS ENS forecast, 15 day, 0.1 degree, virtual: Forecasts initialized every 12 hours"
+        "updateFrequency": "ECMWF IFS ENS forecast, 15 day, 0.25 degree: Forecasts initialized every 24 hours; ECMWF IFS ENS forecast, 6 day, 0.25 degree, virtual: Forecasts initialized every 6 hours; ECMWF IFS ENS forecast, 6 day, 0.1 degree, virtual: Forecasts initialized every 6 hours; ECMWF IFS ENS forecast, 15 day, 0.25 degree, virtual: Forecasts initialized every 12 hours; ECMWF IFS ENS forecast, 15 day, 0.1 degree, virtual: Forecasts initialized every 12 hours"
       },
       "use": {
         "docs": "https://dynamical.org/catalog/"
       },
-      "fetchedAt": "2026-11-17"
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "aws-open-data:dynamical-ecmwf-ifs-subs",
@@ -20430,6 +20430,40 @@
         "docs": "https://megascenes.github.io"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "aws-open-data:memprotmd",
+      "name": "MemProtMD: Membrane Proteins in Self-Assembled Lipid Bilayers",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "MemProtMD is a database of every membrane protein structure in the Protein Data Bank (PDB), each inserted into a lipid bilayer by coarse-grained molecular dynamics self-assembly.",
+      "url": "https://registry.opendata.aws/memprotmd/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "amino-acid",
+        "aws",
+        "aws-pds",
+        "bioinformatics",
+        "biomolecular-modeling",
+        "life-sciences",
+        "machine-learning",
+        "molecular-dynamics",
+        "molecule"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "managedBy": "Stansfeld Research Group, University of Warwick",
+        "updateFrequency": "New membrane protein structures are simulated as the PDB releases them, typically weekly."
+      },
+      "use": {
+        "docs": "https://github.com/stansfeldlab/stansfeldlab.github.io/blob/main/open-data/memprotmd/README.md"
+      },
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "aws-open-data:mesa-mars-dem",
@@ -31968,9 +32002,9 @@
         "host": "aws",
         "licenseText": "NOAA data disseminated through NODD are open to the public and can be used as desired. NOAA makes data openly available to ensure maximum use of our data, and to spur and encourage exploration and innovation throughout the industry.",
         "managedBy": "NOAA",
-        "updateFrequency": "At present, the following five datasets are updated every day or every week:\n- HRRR 3 km archive (Jun 2019 - present) - daily\n- NAMS Hybrid sigma-pressure archive (2010 - present) - daily\n- NAM 12 km archive (May 2007 - present) - daily\n- GDAS one-degree archive (Dec 2004 - present) - weekly\n- GFS quarter-degree archive (Jun 2019 - present) - daily\n\nThe following two datasets are updated monthly:\n- NCEP/NCAR reanalysis archive (1948 - present) - monthly, typically around the 5th of the following month.\n- Weather research and forecasting model 27 km archive (1980 - present) - monthly, typically with a delay of two to three months.\n\nThe following datasets are no longer updated:\n- HRRR 3 km version 1 archive (Jun 2015 - Jul 2019) - frozen\n- GDAS half-degree archive (Sep 2007 - Jun 2019) - frozen\n- FNL archive (1997 - 2006) - frozen\n- NGM archive (Jan 1991 - Apr 1997) - frozen\n- NAM data assimilation system archive (2004 - 2018) - frozen\n- NAM(Eta) data assimilation system archive (1997 - 2004) - frozen\n- NARR archive (1979 - 2019) - frozen"
+        "updateFrequency": "At present, the following four datasets are updated every day or every week:\n- HRRR 3 km archive (Jun 12, 2019 - present) - daily\n- GDAS one-degree archive (Dec 1, 2004 - present) - weekly\n- GFS quarter-degree archive (Jun 13, 2019 - present) - daily\n- RRFS 3 km CONUS, 3 km Alaska, 2.5 km Hawaii, and 2.5 km Puerto Rico archives (Sep 16, 2026 - present) - daily\n\nThe following dataset is updated monthly:\n- Weather research and forecasting model 27 km archive (1980 - present) - monthly, typically with a delay of two to three months.\n\nThe following datasets are no longer updated:\n- HRRR 3 km version 1 archive (Jun 2015 - Jul 2019) - frozen\n- GDAS half-degree archive (Sep 2007 - Jun 2019) - frozen\n- FNL archive (1997 - 2006) - frozen\n- NGM archive (Jan 1991 - Apr 1997) - frozen\n- NAM data assimilation system archive (2004 - 2018) - frozen\n- NAM(Eta) data assimilation system archive (1997 - 2004) - frozen\n- NARR archive (1979 - 2019) - frozen\n- NAMS Hybrid sigma-pressure archive (Mar 20, 2010 - Nov 2, 2026) - frozen\n- NAM 12 km archive (May 26, 2007 - Nov 2, 2026) - frozen\n- NCEP/NCAR reanalysis archive (Jan 1, 1948 - Mar 17, 2026) - frozen"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "aws-open-data:noaa-bathymetry",
@@ -35713,6 +35747,39 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "aws-open-data:oncogenerator-endo",
+      "name": "OncoGenerator-Endo",
+      "kind": "open-data",
+      "category": "datasets",
+      "summary": "OncoGenerator-Endo is a synthetic endometrial cancer benchmark dataset. Each cohort contains clinical variables (age, grade, stage, tumour type, BMI and others) and log2 fold-change values for 180 proteins, generated with a known and recorded ground truth (true per-protein effects for four…",
+      "url": "https://registry.opendata.aws/oncogenerator-endo/",
+      "source": {
+        "name": "Registry of Open Data on AWS",
+        "url": "https://registry.opendata.aws/"
+      },
+      "tags": [
+        "aws",
+        "aws-pds",
+        "bioinformatics",
+        "cancer",
+        "life-sciences",
+        "machine-learning",
+        "protein",
+        "synthetic-data"
+      ],
+      "preview": {
+        "type": "dataset",
+        "host": "aws",
+        "licenseText": "Data are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code is released under the MIT licence.",
+        "managedBy": "Neha Arora",
+        "updateFrequency": "Updated with new versions of the generator, as needed."
+      },
+      "use": {
+        "docs": "https://github.com/NehaAr/OncoGenerator"
+      },
+      "fetchedAt": "2026-12-22"
+    },
+    {
       "id": "aws-open-data:ons-opendata-portal",
       "name": "ONS Open Data Portal",
       "kind": "open-data",
@@ -38139,10 +38206,10 @@
     },
     {
       "id": "aws-open-data:qiime2",
-      "name": "QIIME 2 Tutorial Data",
+      "name": "Public microbiome data for teaching, learning, and evaluating QIIME 2, MOSHPIT, and other rachis-based tools",
       "kind": "open-data",
       "category": "datasets",
-      "summary": "QIIME 2 (pronounced “chime two”) is a microbiome multi-omics bioinformatics and data science platform that is trusted, free, open source, extensible, and community developed and supported.",
+      "summary": "QIIME 2 (pronounced “chime two”) and MOSHPIT are microbiome data science tools built on the rachis platform for reproducible and accessible data science.",
       "url": "https://registry.opendata.aws/qiime2/",
       "source": {
         "name": "Registry of Open Data on AWS",
@@ -38164,12 +38231,12 @@
         "type": "dataset",
         "host": "aws",
         "managedBy": "Caporaso Lab",
-        "updateFrequency": "Twice per year"
+        "updateFrequency": "As needed"
       },
       "use": {
-        "docs": "https://use.qiime2.org"
+        "docs": "https://library.rachis.org/stacks"
       },
-      "fetchedAt": "2026-10-20"
+      "fetchedAt": "2026-12-22"
     },
     {
       "id": "aws-open-data:qtdb",

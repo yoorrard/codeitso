@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-20",
+  "fetchedAt": "2026-12-22",
   "count": 225,
   "items": [
     {
@@ -622,6 +622,9 @@
         "name": "learn.microsoft.com",
         "url": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
+      "metrics": {
+        "downloads": 842081
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -630,7 +633,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / Entra ID",
-        "freeTierCheckedAt": "2026-12-20",
+        "downloadsOf": "npm:microsoft-cognitiveservices-speech-sdk",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Real-time Transcription: 5 audio hours free per month2.",
         "keyServerSide": true,
         "pricingUrl": "https://azure.microsoft.com/pricing/details/cognitive-services/speech-services/",
@@ -641,10 +645,7 @@
         "install": "npm install microsoft-cognitiveservices-speech-sdk",
         "docs": "https://learn.microsoft.com/azure/ai-services/speech-service/"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:azure-translator",
@@ -1052,7 +1053,7 @@
       "name": "BytePlus ModelArk",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "All-in-one AI model service platform, offering top-rated models to empower diverse scenarios",
+      "summary": "Build, deploy, and scale AI with BytePlus — cutting-edge models, tools, and infrastructure proven on global platforms.",
       "summaryKo": "ByteDance의 Seed 모델(글·이미지·영상)을 쓰는 BytePlus ModelArk",
       "written": "codeshopper",
       "url": "https://www.byteplus.com/en/product/modelark",
@@ -1575,7 +1576,8 @@
       "name": "Daum 우편번호 서비스",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "주소 검색 창을 무료로 붙이는 카카오 우편번호 서비스",
+      "summary": "우편번호 검색과 도로명 주소 입력 기능을 너무 간단하게 적용할 수 있는 방법. Kakao 우편번호 서비스를 이용해보세요. 어느 사이트에서나 무료로 제약없이 사용 가능하답니다.",
+      "summaryKo": "주소 검색 창을 무료로 붙이는 카카오 우편번호 서비스",
       "written": "codeshopper",
       "url": "https://postcode.map.daum.net/guide",
       "source": {
@@ -1589,7 +1591,8 @@
       ],
       "preview": {
         "type": "api",
-        "auth": "none"
+        "auth": "none",
+        "summarySource": "https://postcode.map.daum.net/guide"
       },
       "use": {
         "docs": "https://postcode.map.daum.net/guide"
@@ -2297,7 +2300,7 @@
       "name": "Gladia API",
       "kind": "ai-audio",
       "category": "api",
-      "summary": "Gladia is the AI audio infrastructure that transcribes and enriches every conversation through a single API - so developers can turn audio into structured, actionable data for their products.",
+      "summary": "Gladia is the AI audio infrastructure that transcribes and enriches every conversation through a single API, turning audio into structured, actionable data.",
       "summaryKo": "실시간·녹음 받아쓰기를 하는 Gladia API",
       "written": "codeshopper",
       "url": "https://www.gladia.io",
@@ -2313,7 +2316,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-10-30",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "500 hours of async audio on Solaria-3 Start with 50€ free Talk to sales.",
         "keyServerSide": true,
         "pricingUrl": "https://www.gladia.io/pricing",
@@ -2590,7 +2593,7 @@
         "url": "https://cloud.google.com/speech-to-text/docs"
       },
       "metrics": {
-        "downloads": 1228006
+        "downloads": 1086106
       },
       "tags": [
         "ai",
@@ -2601,7 +2604,7 @@
         "type": "api",
         "auth": "cloud IAM / apiKey",
         "downloadsOf": "npm:@google-cloud/speech",
-        "freeTierCheckedAt": "2026-12-17",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "$0.00 (Free) / 1 minute, per 1 month / account.",
         "keyServerSide": true,
         "pricingUrl": "https://cloud.google.com/speech-to-text/pricing",
@@ -3112,7 +3115,8 @@
       "name": "카카오 로컬 API",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "주소 검색·좌표 변환·장소 검색을 하는 카카오 로컬 API",
+      "summary": "이 문서는 로컬(Local) API 구현 방법을 소개합니다.",
+      "summaryKo": "주소 검색·좌표 변환·장소 검색을 하는 카카오 로컬 API",
       "written": "codeshopper",
       "url": "https://developers.kakao.com/docs/latest/ko/local/dev-guide",
       "source": {
@@ -3128,7 +3132,8 @@
       "preview": {
         "type": "api",
         "auth": "REST API key",
-        "keyServerSide": true
+        "keyServerSide": true,
+        "summarySource": "https://developers.kakao.com/docs/latest/ko/local/dev-guide"
       },
       "use": {
         "docs": "https://developers.kakao.com/docs/latest/ko/local/dev-guide"
@@ -3269,7 +3274,7 @@
       "category": "api",
       "summary": "국립국어원 한국어기초사전 낱말 검색 API",
       "written": "codeshopper",
-      "url": "https://krdict.korean.go.kr/kor/openApi/openApiInfo",
+      "url": "https://krdict.korean.go.kr",
       "source": {
         "name": "krdict.korean.go.kr",
         "url": "https://krdict.korean.go.kr/kor/openApi/openApiInfo"
@@ -3593,6 +3598,9 @@
         "name": "docs.lumalabs.ai",
         "url": "https://docs.lumalabs.ai"
       },
+      "metrics": {
+        "downloads": 22293
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -3601,6 +3609,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:lumaai",
         "keyServerSide": true,
         "pricingUrl": "https://lumalabs.ai/api/pricing",
         "sdk": "lumaai",
@@ -3610,10 +3619,7 @@
         "install": "npm install lumaai",
         "docs": "https://docs.lumalabs.ai"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mailchimp-transactional",
@@ -3663,6 +3669,9 @@
         "name": "documentation.mailgun.com",
         "url": "https://documentation.mailgun.com"
       },
+      "metrics": {
+        "downloads": 1856893
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3671,7 +3680,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-20",
+        "downloadsOf": "npm:mailgun.js",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Free plans are limited to 1 user per account.",
         "keyServerSide": true,
         "pricingUrl": "https://www.mailgun.com/pricing/",
@@ -3682,10 +3692,7 @@
         "install": "npm install mailgun.js",
         "docs": "https://documentation.mailgun.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mailjet",
@@ -3902,6 +3909,9 @@
         "name": "docs.mindee.com",
         "url": "https://docs.mindee.com"
       },
+      "metrics": {
+        "downloads": 67914
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -3911,6 +3921,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:mindee",
         "keyServerSide": true,
         "pricingUrl": "https://www.mindee.com/pricing",
         "sdk": "mindee",
@@ -4307,9 +4318,10 @@
       "name": "나이스페이먼츠 개발자센터",
       "kind": "kr-dev",
       "category": "api",
-      "summary": "나이스페이먼츠 결제 연동 API",
+      "summary": "NICEPAY 결제 서비스 연동을 위한 공식 개발자 문서",
+      "summaryKo": "나이스페이먼츠 결제 연동 API",
       "written": "codeshopper",
-      "url": "https://developers.nicepay.co.kr",
+      "url": "https://www.nicepay.co.kr",
       "source": {
         "name": "developers.nicepay.co.kr",
         "url": "https://developers.nicepay.co.kr"
@@ -4322,7 +4334,8 @@
       "preview": {
         "type": "api",
         "auth": "client key / secret",
-        "keyServerSide": true
+        "keyServerSide": true,
+        "summarySource": "https://developers.nicepay.co.kr"
       },
       "use": {
         "docs": "https://developers.nicepay.co.kr"
@@ -4467,6 +4480,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/speech-to-text"
       },
+      "metrics": {
+        "downloads": 66852703
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4475,6 +4491,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4484,10 +4501,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/speech-to-text"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-embeddings",
@@ -4502,6 +4516,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/embeddings"
       },
+      "metrics": {
+        "downloads": 66852703
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4510,6 +4527,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4519,10 +4537,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/embeddings"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-images",
@@ -4537,6 +4552,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/image-generation"
       },
+      "metrics": {
+        "downloads": 66852703
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4545,6 +4563,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4554,10 +4573,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/image-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openai-video",
@@ -4572,6 +4588,9 @@
         "name": "platform.openai.com",
         "url": "https://platform.openai.com/docs/guides/video-generation"
       },
+      "metrics": {
+        "downloads": 66852703
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4580,6 +4599,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:openai",
         "keyServerSide": true,
         "pricingUrl": "https://openai.com/api/pricing/",
         "sdk": "openai",
@@ -4589,10 +4609,7 @@
         "install": "npm install openai",
         "docs": "https://platform.openai.com/docs/guides/video-generation"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 5000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:openrouteservice",
@@ -4860,7 +4877,7 @@
       "name": "Picsart Creative APIs",
       "kind": "ai-image",
       "category": "api",
-      "summary": "One API for 270+ AI models: image, video, audio and LLMs, plus Picsart's own photo editing like background removal. SDK, REST, CLI, MCP and playground.",
+      "summary": "One API for 280+ AI models: image, video, audio and LLMs, plus Picsart's own photo editing like background removal. SDK, REST, CLI, MCP and playground.",
       "summaryKo": "사진 편집·배경 지우기·이미지 생성을 하는 Picsart API",
       "written": "codeshopper",
       "url": "https://picsart.io",
@@ -4897,9 +4914,6 @@
         "name": "plivo.com",
         "url": "https://www.plivo.com/docs/"
       },
-      "metrics": {
-        "downloads": 74708
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -4907,7 +4921,6 @@
       "preview": {
         "type": "api",
         "auth": "auth id / token",
-        "downloadsOf": "npm:plivo",
         "keyServerSide": true,
         "sdk": "plivo",
         "summarySource": "https://www.plivo.com"
@@ -4916,7 +4929,10 @@
         "install": "npm install plivo",
         "docs": "https://www.plivo.com/docs/"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:polar",
@@ -4966,9 +4982,6 @@
         "name": "portkey.ai",
         "url": "https://portkey.ai/docs"
       },
-      "metrics": {
-        "downloads": 301251
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -4977,7 +4990,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:portkey-ai",
         "keyServerSide": true,
         "pricingUrl": "https://portkey.ai/pricing",
         "sdk": "portkey-ai",
@@ -5037,9 +5049,6 @@
         "name": "postmarkapp.com",
         "url": "https://postmarkapp.com/developer"
       },
-      "metrics": {
-        "downloads": 2092348
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5048,8 +5057,7 @@
       "preview": {
         "type": "api",
         "auth": "server token",
-        "downloadsOf": "npm:postmark",
-        "freeTierCheckedAt": "2026-12-17",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Start Free Trial No Credit Card Required.",
         "keyServerSide": true,
         "pricingUrl": "https://postmarkapp.com/pricing",
@@ -5060,7 +5068,10 @@
         "install": "npm install postmark",
         "docs": "https://postmarkapp.com/developer"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:publicai",
@@ -5471,6 +5482,9 @@
         "name": "docs.rev.ai",
         "url": "https://docs.rev.ai"
       },
+      "metrics": {
+        "downloads": 5710
+      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5479,7 +5493,8 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "freeTierCheckedAt": "2026-12-19",
+        "downloadsOf": "npm:revai-node-sdk",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Free credits equivalent to 5 hours of Reverb ASR (free credits can be used for all products).",
         "keyServerSide": true,
         "pricingUrl": "https://www.rev.ai/pricing",
@@ -5833,9 +5848,6 @@
         "name": "twilio.com",
         "url": "https://www.twilio.com/docs/sendgrid"
       },
-      "metrics": {
-        "downloads": 7839646
-      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5844,7 +5856,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@sendgrid/mail",
         "keyServerSide": true,
         "sdk": "@sendgrid/mail",
         "summarySource": "https://sendgrid.com"
@@ -5853,7 +5864,10 @@
         "install": "npm install @sendgrid/mail",
         "docs": "https://www.twilio.com/docs/sendgrid"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 1000000
+      }
     },
     {
       "id": "official:serpapi",
@@ -6099,6 +6113,9 @@
         "name": "solapi.com",
         "url": "https://solapi.com/developers"
       },
+      "metrics": {
+        "downloads": 47000
+      },
       "tags": [
         "auth-apikey",
         "messaging",
@@ -6108,6 +6125,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
+        "downloadsOf": "npm:solapi",
         "keyServerSide": true,
         "sdk": "solapi",
         "summarySource": "https://solapi.com"
@@ -6384,6 +6402,9 @@
         "name": "docs.stripe.com",
         "url": "https://docs.stripe.com/api"
       },
+      "metrics": {
+        "downloads": 36483084
+      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -6391,6 +6412,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:stripe",
         "keyServerSide": true,
         "pricingUrl": "https://stripe.com/pricing",
         "sdk": "stripe",
@@ -6400,10 +6422,7 @@
         "install": "npm install stripe",
         "docs": "https://docs.stripe.com/api"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 50000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:stytch",
@@ -6816,9 +6835,6 @@
         "name": "docs.twelvelabs.io",
         "url": "https://docs.twelvelabs.io"
       },
-      "metrics": {
-        "downloads": 22451
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -6828,8 +6844,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:twelvelabs-js",
-        "freeTierCheckedAt": "2026-12-19",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Start for Free Assets 3 GB Cumulative storage.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twelvelabs.io/pricing",
@@ -6855,9 +6870,6 @@
         "name": "twilio.com",
         "url": "https://www.twilio.com/docs"
       },
-      "metrics": {
-        "downloads": 10385260
-      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -6865,8 +6877,7 @@
       "preview": {
         "type": "api",
         "auth": "account SID / auth token",
-        "downloadsOf": "npm:twilio",
-        "freeTierCheckedAt": "2026-12-19",
+        "freeTierCheckedAt": "2026-12-22",
         "freeTierQuote": "Sign up for a free trial—no credit card required.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twilio.com/en-us/pricing",
@@ -6877,7 +6888,10 @@
         "install": "npm install twilio",
         "docs": "https://www.twilio.com/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:typecast",
@@ -7241,7 +7255,7 @@
       "category": "api",
       "summary": "채용·직업훈련 정보를 주는 고용노동부 고용24 API",
       "written": "codeshopper",
-      "url": "https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do",
+      "url": "https://www.work24.go.kr",
       "source": {
         "name": "work24.go.kr",
         "url": "https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do"

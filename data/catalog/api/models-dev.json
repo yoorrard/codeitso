@@ -6,7 +6,7 @@
     "license": "MIT (models.dev data); each provider has its own terms",
     "note": "Every provider in api.json. summary = the provider page's own meta description when readable, otherwise a line built from models.dev data. Korean lines (summaryKo) for the big providers are written by 코드잇소. Per-model facts (prices per 1M tokens, limits, modalities, dates) are copied as-is into data/catalog-models/models-dev.json with the collection date (D141); freeTierQuote is a sentence copied as-is from the official pricing page; limitsUrl is the official rate-limit / usage-tier page, hand-checked on limitsCheckedAt and checked alive on every import. metrics.downloads = npm weekly downloads of the official SDK or of the provider's own AI SDK package (named by models.dev, or @ai-sdk/<provider id> when that package exists), whichever is larger (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "count": 330,
   "items": [
     {
@@ -36,18 +36,18 @@
           "302AI_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 140,
+        "modelCount": 143,
         "models": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "MiniMax-M4",
           "GLM-5.4",
           "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "Qwen4 Max",
-          "Gemini 4 Hydrogen"
+          "GPT-6.2 Astra"
         ],
-        "openWeightModels": 35,
+        "openWeightModels": 37,
         "outputs": [
           "image",
           "text"
@@ -59,7 +59,7 @@
         "snippet": "302AI_API_KEY=",
         "docs": "https://doc.302.ai"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 1000000
       }
@@ -124,7 +124,7 @@
       "name": "AbliteratedLLM",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "List or look up models with capabilities, reasoning_efforts, prices per 1M tokens, optional auth for custom pricing, and billing rules.",
+      "summary": "AbliteratedLLM: 16 models listed on models.dev (newest: Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017, DeepSeek V4.1 Flash 1017 Ultrafast).",
       "url": "https://abliteratedllm.dev/docs/models",
       "source": {
         "name": "models.dev",
@@ -160,14 +160,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "official page meta description"
+        "summarySource": "models.dev data"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "ABLITERATEDLLM_API_KEY=",
         "docs": "https://abliteratedllm.dev/docs/models"
       },
-      "fetchedAt": "2026-11-28"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:abliteration-ai",
@@ -628,7 +628,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 35377
+        "downloads": 35936
       },
       "tags": [
         "ai",
@@ -645,16 +645,16 @@
           "AIHUBMIX_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 148,
+        "modelCount": 149,
         "models": [
+          "GPT-6.3 Astra",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Gemini 4 Hydrogen",
           "Gemini 4 Carbon",
           "Claude Fable 5.2",
-          "GPT-6.1 Terra",
-          "Gemini 4 Argon"
+          "GPT-6.1 Terra"
         ],
         "openWeightModels": 51,
         "outputs": [
@@ -668,7 +668,7 @@
         "snippet": "AIHUBMIX_API_KEY=",
         "docs": "https://docs.aihubmix.com"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:aimlapi",
@@ -884,16 +884,16 @@
           "AIXY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 23,
+        "modelCount": 24,
         "models": [
           "Qwen4 35B-A3B",
           "Gemini 4 Neon",
           "Qwen4 Max",
           "Gemini 4 Hydrogen",
           "Gemini 4 Carbon",
+          "Claude Fable 5.2",
           "DeepSeek V4.1 Flash",
-          "Gemini 4 Argon",
-          "Claude Haiku 5.5"
+          "Gemini 4 Argon"
         ],
         "openWeightModels": 3,
         "outputs": [
@@ -906,7 +906,7 @@
         "snippet": "AIXY_API_KEY=",
         "docs": "https://docs.aixy-gateway.com/integrations/overview"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:aki-io",
@@ -972,7 +972,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 418081
+        "downloads": 398651
       },
       "tags": [
         "ai",
@@ -1004,7 +1004,7 @@
           "Macaron V1.1 Coding Venti",
           "Macaron V1.1 Venti"
         ],
-        "openWeightModels": 23,
+        "openWeightModels": 24,
         "outputs": [
           "audio",
           "text"
@@ -1017,7 +1017,7 @@
         "snippet": "DASHSCOPE_API_KEY=",
         "docs": "https://www.alibabacloud.com/help/en/model-studio/"
       },
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:alibaba-cn",
@@ -1058,7 +1058,7 @@
           "GLM-5.4",
           "GLM-5.4"
         ],
-        "openWeightModels": 45,
+        "openWeightModels": 47,
         "outputs": [
           "audio",
           "text"
@@ -1070,7 +1070,7 @@
         "snippet": "DASHSCOPE_API_KEY=",
         "docs": "https://www.alibabacloud.com/help/en/model-studio/models"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -1220,7 +1220,7 @@
           "DeepSeek V4.1 Flash",
           "Qwen3.8 Flash"
         ],
-        "openWeightModels": 15,
+        "openWeightModels": 16,
         "outputs": [
           "image",
           "text",
@@ -1233,7 +1233,7 @@
         "snippet": "ALIBABA_TOKEN_PLAN_API_KEY=",
         "docs": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -1279,7 +1279,7 @@
           "DeepSeek V4.1 Flash",
           "Qwen3.8 Flash"
         ],
-        "openWeightModels": 15,
+        "openWeightModels": 16,
         "outputs": [
           "image",
           "text",
@@ -1292,7 +1292,7 @@
         "snippet": "ALIBABA_TOKEN_PLAN_API_KEY=",
         "docs": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -1311,7 +1311,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 29211185
+        "downloads": 29200723
       },
       "tags": [
         "ai",
@@ -1329,7 +1329,7 @@
           "AWS_REGION",
           "AWS_BEARER_TOKEN_BEDROCK"
         ],
-        "freeTierCheckedAt": "2026-12-22",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "AWS Free Tier Get free, hands-on experience with AWS products and services.",
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
@@ -1345,7 +1345,7 @@
           "GPT-6.3 Astra (Global)",
           "GPT-6.3 Astra (US)"
         ],
-        "openWeightModels": 65,
+        "openWeightModels": 67,
         "outputs": [
           "text"
         ],
@@ -1358,7 +1358,7 @@
         "snippet": "AWS_ACCESS_KEY_ID=\nAWS_SECRET_ACCESS_KEY=\nAWS_REGION=\nAWS_BEARER_TOKEN_BEDROCK=",
         "docs": "https://docs.aws.amazon.com/bedrock/"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:ambient",
@@ -1969,7 +1969,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 4463147
+        "downloads": 4306145
       },
       "tags": [
         "ai",
@@ -2000,7 +2000,7 @@
           "Claude Fable 5.2",
           "Claude Fable 5.2 Fast"
         ],
-        "openWeightModels": 34,
+        "openWeightModels": 31,
         "outputs": [
           "image",
           "text"
@@ -2013,7 +2013,7 @@
         "snippet": "AZURE_RESOURCE_NAME=\nAZURE_API_KEY=",
         "docs": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:azure-cognitive-services",
@@ -2054,7 +2054,7 @@
           "Claude Fable 5.2",
           "Claude Fable 5.2 Fast"
         ],
-        "openWeightModels": 34,
+        "openWeightModels": 31,
         "outputs": [
           "image",
           "text"
@@ -2066,7 +2066,7 @@
         "snippet": "AZURE_COGNITIVE_SERVICES_RESOURCE_NAME=\nAZURE_COGNITIVE_SERVICES_API_KEY=",
         "docs": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 5000
       }
@@ -2132,7 +2132,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 62864
+        "downloads": 65896
       },
       "tags": [
         "ai",
@@ -2161,7 +2161,7 @@
           "Beam",
           "Muse Spark Open"
         ],
-        "openWeightModels": 20,
+        "openWeightModels": 21,
         "outputs": [
           "text"
         ],
@@ -2172,7 +2172,7 @@
         "snippet": "BASETEN_API_KEY=",
         "docs": "https://docs.baseten.co/inference/model-apis/overview"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:bee",
@@ -3254,7 +3254,7 @@
           "DeepSeek V4.1 Flash 1214",
           "MiniMax-M4-Highspeed"
         ],
-        "openWeightModels": 83,
+        "openWeightModels": 84,
         "outputs": [
           "text"
         ],
@@ -3265,7 +3265,7 @@
         "snippet": "CONCENTRATE_API_KEY=",
         "docs": "https://concentrate.ai/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:confidential-ai",
@@ -3361,7 +3361,7 @@
       "name": "Cortecs",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Cortecs: 116 models listed on models.dev (newest: Orion Plus 27.1, DeepSeek V4.1 Flash 1214, GPT-6.3 Astra).",
+      "summary": "Cortecs: 114 models listed on models.dev (newest: Orion Plus 27.1, DeepSeek V4.1 Flash 1214, GPT-6.3 Astra).",
       "url": "https://api.cortecs.ai/v1/models",
       "source": {
         "name": "models.dev",
@@ -3382,7 +3382,7 @@
           "CORTECS_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 116,
+        "modelCount": 114,
         "models": [
           "Orion Plus 27.1",
           "DeepSeek V4.1 Flash 1214",
@@ -3393,7 +3393,7 @@
           "Gemini 4 Neon",
           "GPT-6.2 Astra"
         ],
-        "openWeightModels": 58,
+        "openWeightModels": 57,
         "outputs": [
           "text"
         ],
@@ -3404,7 +3404,7 @@
         "snippet": "CORTECS_API_KEY=",
         "docs": "https://api.cortecs.ai/v1/models"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:crossmodel",
@@ -3443,7 +3443,7 @@
           "Gemini 4 Neon",
           "GPT-6.2 Astra"
         ],
-        "openWeightModels": 14,
+        "openWeightModels": 15,
         "outputs": [
           "text"
         ],
@@ -3454,7 +3454,7 @@
         "snippet": "CROSSMODEL_API_KEY=",
         "docs": "https://www.crossmodel.ai/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:crusoe",
@@ -3597,7 +3597,7 @@
           "Gemini 4 Neon",
           "GPT-6.2 Astra"
         ],
-        "openWeightModels": 18,
+        "openWeightModels": 19,
         "outputs": [
           "text"
         ],
@@ -3608,7 +3608,7 @@
         "snippet": "DATABRICKS_HOST=\nDATABRICKS_TOKEN=",
         "docs": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -4101,7 +4101,7 @@
           "Mistral 5 Nano",
           "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1214)"
         ],
-        "openWeightModels": 130,
+        "openWeightModels": 132,
         "outputs": [
           "image",
           "text"
@@ -4113,7 +4113,7 @@
         "snippet": "EDENAI_API_KEY=",
         "docs": "https://docs.edenai.co"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:empiriolabs",
@@ -4153,7 +4153,7 @@
           "Qwen Audio 3.1 Understanding",
           "Qwen4 35B-A3B"
         ],
-        "openWeightModels": 41,
+        "openWeightModels": 42,
         "outputs": [
           "audio",
           "text"
@@ -4165,7 +4165,7 @@
         "snippet": "EMPIRIOLABS_API_KEY=",
         "docs": "https://docs.empiriolabs.ai"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:engy",
@@ -4694,7 +4694,7 @@
           "GLM-5.2",
           "Gemma 4 31B IT"
         ],
-        "openWeightModels": 5,
+        "openWeightModels": 6,
         "outputs": [
           "text"
         ],
@@ -4705,7 +4705,7 @@
         "snippet": "FRIENDLI_TOKEN=",
         "docs": "https://friendli.ai/docs/guides/serverless_endpoints/introduction"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:frogbot",
@@ -5824,18 +5824,18 @@
           "HYPER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 25,
+        "modelCount": 27,
         "models": [
+          "DeepSeek V4.1 Flash 1214 (Economy)",
+          "GLM-5.4 (Economy)",
           "DeepSeek V4.1 Flash 1214",
           "GLM 5.3 Flash (Economy)",
           "Kimi K3.1 Pro (Economy)",
           "Qwen4 35B-A3B",
           "Ergo 1.0",
-          "GLM-5.4",
-          "Qwen4 Max",
-          "DeepSeek V4.1 Flash 1017 (Economy)"
+          "GLM-5.4"
         ],
-        "openWeightModels": 15,
+        "openWeightModels": 16,
         "outputs": [
           "text"
         ],
@@ -5846,7 +5846,7 @@
         "snippet": "HYPER_API_KEY=",
         "docs": "https://hyper.charm.land"
       },
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:impossibl",
@@ -6852,7 +6852,7 @@
           "DeepSeek V4.1 Flash 1017",
           "GLM-5.3-Flash"
         ],
-        "openWeightModels": 11,
+        "openWeightModels": 12,
         "outputs": [
           "text"
         ],
@@ -6863,7 +6863,7 @@
         "snippet": "KELN_API_KEY=",
         "docs": "https://docs.keln.ai/models-pricing/"
       },
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:kenari",
@@ -6893,18 +6893,18 @@
           "KENARI_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 82,
+        "modelCount": 84,
         "models": [
+          "Gemini Helium",
           "Mistral 5 Nano",
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214 Fast",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "Qwen4 35B A3B Uncensored",
-          "MiniMax-M4",
-          "Solar Mini 4.5"
+          "MiniMax-M4"
         ],
-        "openWeightModels": 32,
+        "openWeightModels": 34,
         "outputs": [
           "audio",
           "image",
@@ -6917,7 +6917,7 @@
         "snippet": "KENARI_API_KEY=",
         "docs": "https://kenari.id/docs"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 1000000
       }
@@ -6954,15 +6954,15 @@
         "modelCount": 474,
         "models": [
           "Anthropic: Claude Opus 5.6 (new)",
-          "Anthropic: Claude Sonnet 5.6",
-          "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast",
-          "Subquadratic: SubQ Savant 1.5",
-          "Prime Intellect: INTELLECT-4",
+          "Anthropic: Claude Sonnet 5.6 (new)",
+          "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast (new)",
+          "Subquadratic: SubQ Savant 1.5 (new)",
           "Prime Intellect: INTELLECT-4 (free)",
-          "Google: Gemini Helium",
+          "Prime Intellect: INTELLECT-4 (new)",
+          "Google: Gemini Helium (new)",
           "Google: Gemini Helium Latest"
         ],
-        "openWeightModels": 186,
+        "openWeightModels": 187,
         "outputs": [
           "audio",
           "image",
@@ -6976,7 +6976,7 @@
         "snippet": "KILO_API_KEY=",
         "docs": "https://kilo.ai"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 500000
       }
@@ -7590,18 +7590,18 @@
           "LLMGATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 239,
+        "modelCount": 240,
         "models": [
+          "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM)",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
           "INTELLECT-4",
           "Muse Glimmer 1.5",
           "DeepSeek V4.1 Flash 1214 Abliterated",
-          "Mistral 5 Flash",
-          "Mistral 5 Nano"
+          "Mistral 5 Flash"
         ],
-        "openWeightModels": 96,
+        "openWeightModels": 97,
         "outputs": [
           "image",
           "text"
@@ -7613,7 +7613,7 @@
         "snippet": "LLMGATEWAY_API_KEY=",
         "docs": "https://llmgateway.io/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:llmgateway-providers",
@@ -7642,18 +7642,18 @@
           "LLMGATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 572,
+        "modelCount": 574,
         "models": [
+          "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM) (consensusprotocol)",
           "Claude Opus 5.6 (AWS Bedrock)",
           "Claude Opus 5.6 (Anthropic)",
           "Claude Opus 5.6 (Azure Anthropic)",
           "Claude Opus 5.6 (Vertex AI (Anthropic))",
           "Claude Sonnet 5.6 (AWS Bedrock)",
           "Claude Sonnet 5.6 (Anthropic)",
-          "Claude Sonnet 5.6 (Azure Anthropic)",
-          "Claude Sonnet 5.6 (Vertex AI (Anthropic))"
+          "Claude Sonnet 5.6 (Azure Anthropic)"
         ],
-        "openWeightModels": 295,
+        "openWeightModels": 303,
         "outputs": [
           "image",
           "text"
@@ -7665,7 +7665,7 @@
         "snippet": "LLMGATEWAY_API_KEY=",
         "docs": "https://llmgateway.io/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:llmtr",
@@ -8247,7 +8247,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1218
+        "downloads": 1493
       },
       "tags": [
         "ai",
@@ -8276,7 +8276,7 @@
           "Amazon Ergo-1.0",
           "GLM-5.4"
         ],
-        "openWeightModels": 96,
+        "openWeightModels": 97,
         "outputs": [
           "image",
           "text"
@@ -8288,7 +8288,7 @@
         "snippet": "MERGE_GATEWAY_API_KEY=",
         "docs": "https://docs.merge.dev/merge-gateway"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:meta",
@@ -8354,7 +8354,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 81213
+        "downloads": 91355
       },
       "tags": [
         "ai",
@@ -8395,7 +8395,7 @@
         "snippet": "MINIMAX_API_KEY=",
         "docs": "https://platform.minimax.io/docs"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:minimax-cn",
@@ -8455,7 +8455,7 @@
       "kind": "ai-llm",
       "category": "api",
       "summary": "了解 M Plan 的档位、可用模型、用量与支持的产品。",
-      "url": "https://platform.minimaxi.com/docs/m-plan/intro",
+      "url": "https://platform.minimax.cn/docs/m-plan/intro",
       "source": {
         "name": "models.dev",
         "url": "https://models.dev"
@@ -8495,9 +8495,12 @@
       "use": {
         "install": "npm install @ai-sdk/anthropic",
         "snippet": "MINIMAX_API_KEY=",
-        "docs": "https://platform.minimaxi.com/docs/m-plan/intro"
+        "docs": "https://platform.minimax.cn/docs/m-plan/intro"
       },
-      "fetchedAt": "2026-12-18"
+      "fetchedAt": "2026-12-23",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "models-dev:minimax-coding-plan",
@@ -8566,7 +8569,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 4810755
+        "downloads": 4966563
       },
       "tags": [
         "ai",
@@ -8594,7 +8597,7 @@
           "GLM-5.3-Flash",
           "GLM-5.3"
         ],
-        "openWeightModels": 23,
+        "openWeightModels": 24,
         "outputs": [
           "audio",
           "text"
@@ -8608,7 +8611,7 @@
         "snippet": "MISTRAL_API_KEY=",
         "docs": "https://docs.mistral.ai"
       },
-      "fetchedAt": "2026-12-18"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:mixlayer",
@@ -9029,7 +9032,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 166097
+        "downloads": 190152
       },
       "tags": [
         "ai",
@@ -9069,7 +9072,7 @@
         "snippet": "MOONSHOT_API_KEY=",
         "docs": "https://platform.moonshot.ai/docs"
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:moonshotai-cn",
@@ -9349,18 +9352,18 @@
           "NANO_GPT_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 598,
+        "modelCount": 590,
         "models": [
+          "Arlen 1",
           "DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
           "DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Abliterated Large Flash v2",
           "Phala: Kimi K3.1 Pro Uncensored",
-          "DeepSeek V4.1 Flash 1214 Uncensored TEE",
-          "DeepSeek V4.1 Flash 1214 Uncensored by Heabsy"
+          "DeepSeek V4.1 Flash 1214 Uncensored TEE"
         ],
-        "openWeightModels": 324,
+        "openWeightModels": 318,
         "outputs": [
           "text"
         ],
@@ -9371,7 +9374,7 @@
         "snippet": "NANO_GPT_API_KEY=",
         "docs": "https://docs.nano-gpt.com"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 500000
       }
@@ -9403,16 +9406,16 @@
           "NEARAI_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 60,
+        "modelCount": 61,
         "models": [
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
+          "Gemini Helium",
           "DeepSeek V4.1 Flash 1214 Abliterated",
           "Kimi K3.1 Pro Abliterated",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra"
+          "Gemini 4 Neon"
         ],
         "openWeightModels": 14,
         "outputs": [
@@ -9426,7 +9429,7 @@
         "snippet": "NEARAI_API_KEY=",
         "docs": "https://docs.near.ai/"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:nebius",
@@ -9467,7 +9470,7 @@
           "Beam 1.0 501B A23B",
           "Muse Spark Open"
         ],
-        "openWeightModels": 24,
+        "openWeightModels": 25,
         "outputs": [
           "text"
         ],
@@ -9478,7 +9481,7 @@
         "snippet": "NEBIUS_API_KEY=",
         "docs": "https://docs.tokenfactory.nebius.com/"
       },
-      "fetchedAt": "2026-12-03"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:neon",
@@ -9633,7 +9636,7 @@
       "name": "Nodecode",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Quickstart for Cyber v1 (nodecode-cyber-v1), Nodecode's abliterated, uncensored DeepSeek V4.1 Flash 1214 API operated by Foresight Labs (EU, GDPR) with memory-only ZDR, 1M context, and OpenAI/Anthropic endpoints.",
+      "summary": "Cyber v1 (nodecode-cyber-v1) is an abliterated, uncensored DeepSeek V4.1 Flash 1214 API for cybersecurity work. No application needed, EU company (GDPR), memory-only zero data retention.",
       "url": "https://nodecode.ai/docs/cyber",
       "source": {
         "name": "models.dev",
@@ -9669,7 +9672,7 @@
         "snippet": "NODECODE_API_KEY=",
         "docs": "https://nodecode.ai/docs/cyber"
       },
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:nokeep",
@@ -9801,7 +9804,7 @@
           "Hy4 flash",
           "Qwen4 Max"
         ],
-        "openWeightModels": 64,
+        "openWeightModels": 65,
         "outputs": [
           "text"
         ],
@@ -9812,7 +9815,7 @@
         "snippet": "NOVITA_API_KEY=",
         "docs": "https://novita.ai/docs/guides/introduction"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:nvidia",
@@ -10063,7 +10066,7 @@
           "GPT-6.2 Astra",
           "GPT-6.2 Sol"
         ],
-        "openWeightModels": 25,
+        "openWeightModels": 26,
         "outputs": [
           "text"
         ],
@@ -10074,7 +10077,7 @@
         "snippet": "OFOX_API_KEY=",
         "docs": "https://ofox.ai/docs"
       },
-      "fetchedAt": "2026-12-19"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:ollama-cloud",
@@ -10115,7 +10118,7 @@
           "MiniMax-M3.1-Flash",
           "DeepSeek V4.1 Flash 1017"
         ],
-        "openWeightModels": 30,
+        "openWeightModels": 31,
         "outputs": [
           "text"
         ],
@@ -10126,7 +10129,7 @@
         "snippet": "OLLAMA_API_KEY=",
         "docs": "https://docs.ollama.com/cloud"
       },
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 50000
       }
@@ -10269,18 +10272,18 @@
           "OPENCODE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 54,
+        "modelCount": 56,
         "models": [
           "Kimi K3.2 Flash",
+          "SubQ Savant 1.4",
+          "SubQ Savant 1.5",
           "GLM-5.3 Fast",
           "Kimi K3.1 Pro Fast",
           "Muse Ember 1.1",
           "DeepSeek V4.1 Flash 1214 Fast",
-          "DeepSeek V4.1 Flash 1214",
-          "Muse Ember 1.1 Free",
-          "SubQ Savant 1.4 Free"
+          "DeepSeek V4.1 Flash 1214"
         ],
-        "openWeightModels": 29,
+        "openWeightModels": 30,
         "outputs": [
           "text"
         ],
@@ -10291,7 +10294,7 @@
         "snippet": "OPENCODE_API_KEY=",
         "docs": "https://opencode.ai/v2/docs/console/go/"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 50000
       }
@@ -10355,7 +10358,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 4720663
+        "downloads": 4723032
       },
       "tags": [
         "ai",
@@ -10374,7 +10377,7 @@
         "env": [
           "OPENROUTER_API_KEY"
         ],
-        "freeTierCheckedAt": "2026-12-22",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits.",
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
@@ -10390,7 +10393,7 @@
           "Gemini Helium Latest",
           "Muse Glimmer 1.5"
         ],
-        "openWeightModels": 171,
+        "openWeightModels": 172,
         "outputs": [
           "audio",
           "image",
@@ -10405,7 +10408,7 @@
         "snippet": "OPENROUTER_API_KEY=",
         "docs": "https://openrouter.ai/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:opper",
@@ -10483,18 +10486,18 @@
           "ORCAROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 141,
+        "modelCount": 143,
         "models": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214 (free)",
           "GPT-6.3 Astra",
           "MiniMax-M4",
           "Ergo 1.0",
-          "GLM-5.4",
-          "Inkling 2 Mini",
-          "GPT-6.2 Astra"
+          "GLM-5.4"
         ],
-        "openWeightModels": 49,
+        "openWeightModels": 50,
         "outputs": [
           "text"
         ],
@@ -10505,7 +10508,7 @@
         "snippet": "ORCAROUTER_API_KEY=",
         "docs": "https://docs.orcarouter.ai"
       },
-      "fetchedAt": "2026-12-17",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 500000
       }
@@ -11233,7 +11236,7 @@
           "GPT-6.2 Sol",
           "Gemini 4 Hydrogen"
         ],
-        "openWeightModels": 24,
+        "openWeightModels": 25,
         "outputs": [
           "text"
         ],
@@ -11244,7 +11247,7 @@
         "snippet": "PRIME_API_KEY=",
         "docs": "https://docs.primeintellect.ai/inference/overview"
       },
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:privatemode-ai",
@@ -11301,7 +11304,7 @@
       "name": "ProxyStacks Relay",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Copy-paste opencode.jsonc & auth.json configs: macOS/Linux/Windows file paths, custom API baseURL (/connect), max_tokens (limit.output), MCP & serve.",
+      "summary": "Verified OpenCode V2 opencode.jsonc & auth.json guide: macOS/Linux/Windows paths, V1→V2 migration (providers/package/settings), /connect & limit.output.",
       "url": "https://proxystacks.com/en/docs/opencode",
       "source": {
         "name": "models.dev",
@@ -11344,7 +11347,7 @@
         "snippet": "RELAY_API_KEY=",
         "docs": "https://proxystacks.com/en/docs/opencode"
       },
-      "fetchedAt": "2026-12-19"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:qihang-ai",
@@ -11688,7 +11691,7 @@
       "name": "Requesty",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Every AI model in one list: 840 LLMs from OpenAI, Anthropic, Google, xAI, DeepSeek and more. Includes the latest models: Claude Opus 5.6, Claude Sonnet 5.6, Gemini Helium. Compare API pricing per 1M tokens, context windows and benchmarks, and call any of them through one OpenAI-compatible API.",
+      "summary": "Every AI model in one list: 841 LLMs from OpenAI, Anthropic, Google, xAI, DeepSeek and more. Includes the latest models: Claude Opus 5.6, Claude Sonnet 5.6, Gemini Helium. Compare API pricing per 1M tokens, context windows and benchmarks, and call any of them through one OpenAI-compatible API.",
       "url": "https://requesty.ai/solution/llm-routing/models",
       "source": {
         "name": "models.dev",
@@ -11721,7 +11724,7 @@
           "GPT-6.3 Astra",
           "GPT-6.3 Astra (EU)"
         ],
-        "openWeightModels": 65,
+        "openWeightModels": 67,
         "outputs": [
           "image",
           "text"
@@ -11733,7 +11736,7 @@
         "snippet": "REQUESTY_API_KEY=",
         "docs": "https://requesty.ai/solution/llm-routing/models"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:respan",
@@ -12232,7 +12235,7 @@
       ],
       "preview": {
         "type": "api",
-        "aiSdk": "@jerome-benoit/sap-ai-provider-v2",
+        "aiSdk": "@jerome-benoit/sap-ai-provider",
         "auth": "apiKey",
         "env": [
           "AICORE_SERVICE_KEY"
@@ -12256,11 +12259,11 @@
         "summarySource": "models.dev data"
       },
       "use": {
-        "install": "npm install @jerome-benoit/sap-ai-provider-v2",
+        "install": "npm install @jerome-benoit/sap-ai-provider",
         "snippet": "AICORE_SERVICE_KEY=",
         "docs": "https://help.sap.com/docs/sap-ai-core"
       },
-      "fetchedAt": "2026-12-01",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -12345,16 +12348,16 @@
           "SAYGM_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 73,
+        "modelCount": 75,
         "models": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214 TEE",
           "DeepSeek V4.1 Flash 1214 Uncensored TEE",
           "GPT-6.3 Astra",
           "Ergo 1.0",
-          "Ergo 1.0 TEE",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra"
+          "Ergo 1.0 TEE"
         ],
         "openWeightModels": 31,
         "outputs": [
@@ -12368,7 +12371,7 @@
         "snippet": "SAYGM_API_KEY=",
         "docs": "https://saygm.com"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:scaleway",
@@ -12514,7 +12517,7 @@
           "Qwen3.8 Max",
           "Kimi K3"
         ],
-        "openWeightModels": 11,
+        "openWeightModels": 12,
         "outputs": [
           "text"
         ],
@@ -12525,7 +12528,7 @@
         "snippet": "SCX_API_KEY=",
         "docs": "https://platform.scx.ai/docs"
       },
-      "fetchedAt": "2026-12-14"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:sensenova",
@@ -12965,7 +12968,7 @@
           "Claude Fable 5.2",
           "Kimi K3.1 Pro"
         ],
-        "openWeightModels": 8,
+        "openWeightModels": 9,
         "outputs": [
           "image",
           "text"
@@ -12977,14 +12980,14 @@
         "snippet": "STEADYROUTER_API_KEY=",
         "docs": "https://www.steadyrouter.com/site/docs.html?utm_source=models.dev"
       },
-      "fetchedAt": "2026-12-13"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:stepfun",
       "name": "StepFun (China)",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "StepFun (China): 11 models listed on models.dev (newest: StepAudio 3 Chat, Step 5, Step 5 Preview).",
+      "summary": "StepFun (China): 12 models listed on models.dev (newest: StepAudio 3 Chat, Step 5, Step 5 Preview).",
       "url": "https://platform.stepfun.com/docs/zh/overview/concept",
       "source": {
         "name": "models.dev",
@@ -13007,18 +13010,18 @@
           "STEPFUN_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 11,
+        "modelCount": 12,
         "models": [
           "StepAudio 3 Chat",
           "Step 5",
           "Step 5 Preview",
+          "DeepSeek V4.1 Flash",
           "Step TTS 2",
           "StepAudio 2.5 ASR",
           "StepAudio 2.5 TTS",
-          "Step 3.7 Flash",
-          "StepAudio 2.5 Chat"
+          "Step 3.7 Flash"
         ],
-        "openWeightModels": 3,
+        "openWeightModels": 4,
         "outputs": [
           "audio",
           "text"
@@ -13030,7 +13033,7 @@
         "snippet": "STEPFUN_API_KEY=",
         "docs": "https://platform.stepfun.com/docs/zh/overview/concept"
       },
-      "fetchedAt": "2026-12-18"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:stepfun-ai",
@@ -13136,7 +13139,7 @@
       "name": "StepFun Step Plan (China)",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "StepFun Step Plan (China): 5 models listed on models.dev (newest: Step 5, Step 3.7 Flash, StepAudio 2.5 Chat).",
+      "summary": "StepFun Step Plan (China): 6 models listed on models.dev (newest: Step 5, DeepSeek V4.1 Flash, Step 3.7 Flash).",
       "url": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
       "source": {
         "name": "models.dev",
@@ -13159,15 +13162,16 @@
           "STEPFUN_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 5,
+        "modelCount": 6,
         "models": [
           "Step 5",
+          "DeepSeek V4.1 Flash",
           "Step 3.7 Flash",
           "StepAudio 2.5 Chat",
           "Step 3.5 Flash 2603",
           "Step 3.5 Flash"
         ],
-        "openWeightModels": 2,
+        "openWeightModels": 3,
         "outputs": [
           "text"
         ],
@@ -13178,7 +13182,7 @@
         "snippet": "STEPFUN_API_KEY=",
         "docs": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:stepping-stone",
@@ -13699,7 +13703,7 @@
           "Hy4 flash",
           "Hy4"
         ],
-        "openWeightModels": 21,
+        "openWeightModels": 22,
         "outputs": [
           "text"
         ],
@@ -13710,7 +13714,7 @@
         "snippet": "TENCENT_TOKEN_PLAN_API_KEY=",
         "docs": "https://cloud.tencent.com/document/product/1823/130060"
       },
-      "fetchedAt": "2026-12-16",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 50000
       }
@@ -13753,7 +13757,7 @@
           "Hy4 flash",
           "Hy4"
         ],
-        "openWeightModels": 13,
+        "openWeightModels": 14,
         "outputs": [
           "text"
         ],
@@ -13764,7 +13768,7 @@
         "snippet": "TENCENT_TOKEN_PLAN_API_KEY=",
         "docs": "https://intl.cloud.tencent.com/document/product/1300/81315"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:tencent-tokenhub",
@@ -13803,7 +13807,7 @@
           "Hy-MT3 Plus",
           "Hy-MT3 Pro"
         ],
-        "openWeightModels": 29,
+        "openWeightModels": 30,
         "outputs": [
           "text"
         ],
@@ -13814,7 +13818,7 @@
         "snippet": "TENCENT_TOKENHUB_API_KEY=",
         "docs": "https://cloud.tencent.com/document/product/1823/130050"
       },
-      "fetchedAt": "2026-12-16",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 50000
       }
@@ -14512,7 +14516,7 @@
           "TRUSTEDROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 248,
+        "modelCount": 244,
         "models": [
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -14523,7 +14527,7 @@
           "DeepSeek V4.1 Flash 1214 Fast",
           "GPT-6.3 Astra"
         ],
-        "openWeightModels": 141,
+        "openWeightModels": 139,
         "outputs": [
           "text"
         ],
@@ -14534,7 +14538,7 @@
         "snippet": "TRUSTEDROUTER_API_KEY=",
         "docs": "https://trustedrouter.com/docs"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:trustedtokens",
@@ -15037,7 +15041,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 265240
+        "downloads": 262628
       },
       "tags": [
         "ai",
@@ -15053,18 +15057,18 @@
           "VENICE_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 138,
+        "modelCount": 137,
         "models": [
+          "Arlen",
           "DeepSeek V4.1 Flash 1214 Unrestricted",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
           "Muse Glimmer 1.5",
           "Abliterated Large Flash v2",
-          "Mistral 5 Flash",
-          "Mistral 5 Nano"
+          "Mistral 5 Flash"
         ],
-        "openWeightModels": 59,
+        "openWeightModels": 57,
         "outputs": [
           "text"
         ],
@@ -15075,7 +15079,7 @@
         "snippet": "VENICE_API_KEY=",
         "docs": "https://docs.venice.ai"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:vercel",
@@ -15091,7 +15095,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 392307
+        "downloads": 378655
       },
       "tags": [
         "ai",
@@ -15110,18 +15114,18 @@
           "AI_GATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 428,
+        "modelCount": 430,
         "models": [
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
-          "DeepSeek V4.1 Flash 1214 Ultrafast",
           "SubQ Savant 1.5",
           "Gemini Helium",
           "Muse Glimmer 1.5",
           "Mistral 5 Flash",
-          "Mistral 5 Nano"
+          "Mistral 5 Nano",
+          "Arrow 2.5"
         ],
-        "openWeightModels": 114,
+        "openWeightModels": 116,
         "outputs": [
           "audio",
           "image",
@@ -15135,7 +15139,7 @@
         "snippet": "AI_GATEWAY_API_KEY=",
         "docs": "https://vercel.com/docs/ai-gateway"
       },
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:verda",
@@ -15170,7 +15174,7 @@
           "Kimi K3.1 Pro",
           "DeepSeek V4.1 Flash 1017"
         ],
-        "openWeightModels": 3,
+        "openWeightModels": 4,
         "outputs": [
           "text"
         ],
@@ -15181,7 +15185,7 @@
         "snippet": "VERDA_INFERENCE_API_KEY=",
         "docs": "https://docs.verda.com/inference/quickstart/"
       },
-      "fetchedAt": "2026-12-17",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 1000000
       }
@@ -15266,7 +15270,7 @@
           "Gemini 4 Hydrogen",
           "Gemini 4 Carbon"
         ],
-        "openWeightModels": 8,
+        "openWeightModels": 9,
         "outputs": [
           "text"
         ],
@@ -15277,7 +15281,7 @@
         "snippet": "VIVGRID_API_KEY=",
         "docs": "https://docs.vivgrid.com/models"
       },
-      "fetchedAt": "2026-12-11"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:volcengine",
@@ -15318,7 +15322,7 @@
           "Kimi K3.1 Pro",
           "DeepSeek V4.1 Flash 1017"
         ],
-        "openWeightModels": 10,
+        "openWeightModels": 11,
         "outputs": [
           "text"
         ],
@@ -15329,7 +15333,7 @@
         "snippet": "ARK_API_KEY=",
         "docs": "https://www.volcengine.com/docs/82379/1330310"
       },
-      "fetchedAt": "2026-12-18",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 500000
       }
@@ -15361,18 +15365,18 @@
           "ARK_CODING_PLAN_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 14,
+        "modelCount": 17,
         "models": [
+          "Kimi K3.2 Flash",
+          "Coze 2.2 Turbo",
+          "Seed 2.2 Turbo",
           "Seed Evolving",
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214",
-          "GLM-5.4",
-          "Kimi K3.1 Pro",
-          "DeepSeek V4.1 Flash 1017",
-          "Seed 2.1 Lite",
-          "Kimi K2.8 Preview"
+          "DeepSeek V4.1 Flash 1214",
+          "GLM-5.4"
         ],
-        "openWeightModels": 8,
+        "openWeightModels": 9,
         "outputs": [
           "text"
         ],
@@ -15383,7 +15387,7 @@
         "snippet": "ARK_CODING_PLAN_API_KEY=",
         "docs": "https://www.volcengine.com/docs/82379/1928261"
       },
-      "fetchedAt": "2026-12-19",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 500000
       }
@@ -15609,7 +15613,7 @@
           "WANDB_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 26,
+        "modelCount": 24,
         "models": [
           "DeepSeek V4.1 Flash 1214",
           "Qwen4 35B A3B",
@@ -15620,7 +15624,7 @@
           "GLM 5.3 Flash",
           "Granite 4.2 8B"
         ],
-        "openWeightModels": 26,
+        "openWeightModels": 24,
         "outputs": [
           "text"
         ],
@@ -15631,7 +15635,7 @@
         "snippet": "WANDB_API_KEY=",
         "docs": "https://docs.coreweave.com/products/inference/serverless"
       },
-      "fetchedAt": "2026-12-19",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 1000000
       }
@@ -16105,7 +16109,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 27074
+        "downloads": 23445
       },
       "tags": [
         "ai",
@@ -16134,7 +16138,7 @@
           "GLM-5.1",
           "GLM-5V-Turbo"
         ],
-        "openWeightModels": 16,
+        "openWeightModels": 17,
         "outputs": [
           "text"
         ],
@@ -16145,7 +16149,7 @@
         "snippet": "ZHIPU_API_KEY=",
         "docs": "https://docs.z.ai"
       },
-      "fetchedAt": "2026-12-19"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "models-dev:zai-coding-plan",
@@ -16180,7 +16184,7 @@
           "GLM-5.3-Flash",
           "GLM-5.3"
         ],
-        "openWeightModels": 2,
+        "openWeightModels": 3,
         "outputs": [
           "text"
         ],
@@ -16191,7 +16195,7 @@
         "snippet": "ZHIPU_API_KEY=",
         "docs": "https://docs.z.ai/devpack/overview"
       },
-      "fetchedAt": "2026-12-13",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -16435,7 +16439,7 @@
           "GLM-5.1",
           "GLM-5V-Turbo"
         ],
-        "openWeightModels": 15,
+        "openWeightModels": 16,
         "outputs": [
           "text"
         ],
@@ -16446,7 +16450,7 @@
         "snippet": "ZHIPU_API_KEY=",
         "docs": "https://docs.bigmodel.cn/cn/guide/start/pricing"
       },
-      "fetchedAt": "2026-12-02",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }
@@ -16484,7 +16488,7 @@
           "GLM-5.3-Flash",
           "GLM-5.3"
         ],
-        "openWeightModels": 2,
+        "openWeightModels": 3,
         "outputs": [
           "text"
         ],
@@ -16495,7 +16499,7 @@
         "snippet": "ZHIPU_API_KEY=",
         "docs": "https://docs.bigmodel.cn/cn/coding-plan/overview"
       },
-      "fetchedAt": "2026-12-01",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 100000
       }

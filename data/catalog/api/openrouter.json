@@ -4,10 +4,10 @@
     "name": "OpenRouter providers (AI inference companies)",
     "url": "https://openrouter.ai/docs/api-reference/providers/list-providers",
     "license": "Facts (provider names, links) from OpenRouter's public providers endpoint; one-line descriptions are each company's own homepage meta description",
-    "note": "OpenRouter lists 137 providers; kept the 39 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
+    "note": "OpenRouter lists 137 providers; kept the 40 not already in models.dev or the hand-checked list (and not test/placeholder entries). Every one can be called through OpenRouter (preview.viaOpenRouter); many also sell their own API. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-22",
-  "count": 39,
+  "fetchedAt": "2026-12-23",
+  "count": 40,
   "items": [
     {
       "id": "openrouter:ai21",
@@ -63,12 +63,12 @@
         "auth": "apiKey",
         "headquarters": "PL",
         "keyServerSide": true,
-        "privacyPolicy": "https://www.aionlabs.ai/privacy-policy/",
+        "privacyPolicy": "https://www.aionlabs.ai/privacy/",
         "summarySource": "official page meta description",
         "terms": "https://www.aionlabs.ai/terms/",
         "viaOpenRouter": "https://openrouter.ai/provider/aion-labs"
       },
-      "fetchedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23",
       "metrics": {
         "siteRank": 1000000
       }
@@ -379,12 +379,12 @@
         ],
         "headquarters": "ID",
         "keyServerSide": true,
-        "privacyPolicy": "https://www.cloudeka.id/id/privacy-policy/",
+        "privacyPolicy": "https://www.cloudeka.id/privacy-policy/",
         "summarySource": "official page meta description",
         "terms": "https://docs.cloudeka.ai/service-portal-ai/end-user-license-agreement",
         "viaOpenRouter": "https://openrouter.ai/provider/dekallm"
       },
-      "fetchedAt": "2026-11-10"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "openrouter:inferact-vllm",
@@ -607,6 +607,37 @@
       }
     },
     {
+      "id": "openrouter:makora",
+      "name": "Makora",
+      "kind": "ai-inference",
+      "category": "api",
+      "summary": "Makora inference endpoints use AI agents to optimize every layer of the stack — from GPU kernels and inference engines to algorithms and orchestration.",
+      "url": "https://www.makora.com",
+      "source": {
+        "name": "OpenRouter providers",
+        "url": "https://openrouter.ai/api/v1/providers"
+      },
+      "tags": [
+        "ai",
+        "hq-us",
+        "inference",
+        "server-key",
+        "via-openrouter"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "headquarters": "US",
+        "keyServerSide": true,
+        "privacyPolicy": "https://www.makora.com/privacy-policy",
+        "statusPage": "https://status.makora.com",
+        "summarySource": "official page meta description",
+        "terms": "https://www.makora.com/terms-of-service",
+        "viaOpenRouter": "https://openrouter.ai/provider/makora"
+      },
+      "fetchedAt": "2026-12-23"
+    },
+    {
       "id": "openrouter:mancer",
       "name": "Mancer 2",
       "kind": "ai-inference",
@@ -775,6 +806,7 @@
       },
       "tags": [
         "ai",
+        "hq-us",
         "inference",
         "server-key",
         "via-openrouter"
@@ -782,6 +814,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "headquarters": "US",
         "keyServerSide": true,
         "privacyPolicy": "https://ornn.com/privacy-policy",
         "statusPage": "https://status.ornn.com",
@@ -789,7 +822,7 @@
         "terms": "https://ornn.com/terms-of-use",
         "viaOpenRouter": "https://openrouter.ai/provider/ornn"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-23"
     },
     {
       "id": "openrouter:parasail",

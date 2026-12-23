@@ -6,7 +6,7 @@
     "license": "Facts (names, official URLs) and the official pages' own one-line descriptions; Korean lines written by 코드잇소",
     "note": "AI APIs not in models.dev, Korean developer and public APIs not in public-apis-4Kr, and popular payment, messaging, login and map APIs. freeTierQuote is copied as-is from the official pricing page on the check date; it is not a promise. metrics.downloads = npm weekly downloads of the official SDK (preview.downloadsOf). metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "count": 225,
   "items": [
     {
@@ -1024,7 +1024,7 @@
         "url": "https://docs.browserbase.com"
       },
       "metrics": {
-        "downloads": 3839291
+        "downloads": 3404793
       },
       "tags": [
         "ai",
@@ -1035,7 +1035,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:@browserbasehq/sdk",
-        "freeTierCheckedAt": "2026-12-11",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "Browserbase Pricing: Free, $20, $99, or Custom",
         "keyServerSide": true,
         "pricingUrl": "https://www.browserbase.com/pricing",
@@ -2013,9 +2013,6 @@
         "name": "firebase.google.com",
         "url": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "metrics": {
-        "downloads": 16441085
-      },
       "tags": [
         "auth-oauth",
         "push",
@@ -2024,7 +2021,6 @@
       "preview": {
         "type": "api",
         "auth": "service account (OAuth)",
-        "downloadsOf": "npm:firebase-admin",
         "keyServerSide": true,
         "sdk": "firebase-admin",
         "summarySource": "https://firebase.google.com/docs/cloud-messaging"
@@ -2033,7 +2029,10 @@
         "install": "npm install firebase-admin",
         "docs": "https://firebase.google.com/docs/cloud-messaging"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 50000
+      }
     },
     {
       "id": "official:firecrawl",
@@ -3712,6 +3711,9 @@
         "name": "dev.mailjet.com",
         "url": "https://dev.mailjet.com"
       },
+      "metrics": {
+        "downloads": 231607
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -3720,6 +3722,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
+        "downloadsOf": "npm:node-mailjet",
         "keyServerSide": true,
         "pricingUrl": "https://www.mailjet.com/pricing/",
         "sdk": "node-mailjet",
@@ -3729,10 +3732,7 @@
         "install": "npm install node-mailjet",
         "docs": "https://dev.mailjet.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:mapbox",
@@ -4106,7 +4106,7 @@
       "name": "Murf API",
       "kind": "ai-audio",
       "category": "api",
-      "summary": "Turn any text into expressive speech with Murf’s Text-to-Speech API, delivering a pronunciation accuracy of 99.38%. Build your applications with 130+ authentic voices across 13+ languages. Explore Dubbing API and Voice Changer API from our API suite.",
+      "summary": "Murf’s voice API suite: Falcon 2 streaming TTS with sub-100 ms time-to-first-audio, 150+ voices in 35+ languages at $0.01 per 1,000 characters, plus speech-to-text, dubbing and voice changer APIs.",
       "summaryKo": "성우 목소리로 글을 읽어 주는 Murf API",
       "written": "codeshopper",
       "url": "https://murf.ai/api",
@@ -4979,7 +4979,7 @@
       "name": "Portkey AI Gateway",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Democratize and productionize Gen AI across your entire org with Portkey",
+      "summary": "Observe, govern, and secure every AI interaction across your enterprise. Now generally available.",
       "summaryKo": "여러 AI API 호출을 한곳에서 묶고 기록하는 Portkey",
       "written": "codeshopper",
       "url": "https://portkey.ai",
@@ -4996,7 +4996,6 @@
         "type": "api",
         "auth": "apiKey",
         "keyServerSide": true,
-        "pricingUrl": "https://portkey.ai/pricing",
         "sdk": "portkey-ai",
         "summarySource": "https://portkey.ai"
       },
@@ -5054,6 +5053,9 @@
         "name": "postmarkapp.com",
         "url": "https://postmarkapp.com/developer"
       },
+      "metrics": {
+        "downloads": 2074289
+      },
       "tags": [
         "auth-apikey",
         "email",
@@ -5062,7 +5064,8 @@
       "preview": {
         "type": "api",
         "auth": "server token",
-        "freeTierCheckedAt": "2026-12-22",
+        "downloadsOf": "npm:postmark",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "Start Free Trial No Credit Card Required.",
         "keyServerSide": true,
         "pricingUrl": "https://postmarkapp.com/pricing",
@@ -5073,10 +5076,7 @@
         "install": "npm install postmark",
         "docs": "https://postmarkapp.com/developer"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 1000000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:publicai",
@@ -5715,9 +5715,6 @@
         "name": "runware.ai",
         "url": "https://runware.ai/docs"
       },
-      "metrics": {
-        "downloads": 3470
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5726,8 +5723,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@runware/sdk",
-        "freeTierCheckedAt": "2026-12-20",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "New users who sign up with a business email receive $2 in free credits to explore the platform and test various models.",
         "keyServerSide": true,
         "pricingUrl": "https://runware.ai/pricing",
@@ -5738,7 +5734,10 @@
         "install": "npm install @runware/sdk",
         "docs": "https://runware.ai/docs"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "official:runway",
@@ -5753,9 +5752,6 @@
         "name": "docs.dev.runwayml.com",
         "url": "https://docs.dev.runwayml.com"
       },
-      "metrics": {
-        "downloads": 111084
-      },
       "tags": [
         "ai",
         "auth-apikey",
@@ -5764,7 +5760,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
-        "downloadsOf": "npm:@runwayml/sdk",
         "keyServerSide": true,
         "pricingUrl": "https://docs.dev.runwayml.com/guides/pricing/",
         "sdk": "@runwayml/sdk",
@@ -6119,9 +6114,6 @@
         "name": "solapi.com",
         "url": "https://solapi.com/developers"
       },
-      "metrics": {
-        "downloads": 47000
-      },
       "tags": [
         "auth-apikey",
         "messaging",
@@ -6131,7 +6123,6 @@
       "preview": {
         "type": "api",
         "auth": "apiKey / secret",
-        "downloadsOf": "npm:solapi",
         "keyServerSide": true,
         "sdk": "solapi",
         "summarySource": "https://solapi.com"
@@ -6180,7 +6171,7 @@
       "name": "Speechify Text to Speech API",
       "kind": "ai-audio",
       "category": "api",
-      "summary": "Meet Simba: expressive text-to-speech models and voice cloning for developers. Hear the voices, explore streaming speech, and start building with a free API…",
+      "summary": "SpeechifyAI is a frontier research lab that trains, inferences, and optimizes speech models at scale. Build with our models or partner with us on research.",
       "summaryKo": "글을 자연스러운 목소리로 읽는 Speechify API",
       "written": "codeshopper",
       "url": "https://speechify.ai",
@@ -6476,9 +6467,6 @@
         "name": "supabase.com",
         "url": "https://supabase.com/docs/guides/auth"
       },
-      "metrics": {
-        "downloads": 66477177
-      },
       "tags": [
         "auth-apikey",
         "supabase"
@@ -6486,8 +6474,7 @@
       "preview": {
         "type": "api",
         "auth": "anon key (public) / service key",
-        "downloadsOf": "npm:@supabase/supabase-js",
-        "freeTierCheckedAt": "2026-12-22",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "Our Free Plan gives you 2 free projects, but you can have as many paused projects as you want.",
         "pricingUrl": "https://supabase.com/pricing",
         "sdk": "@supabase/supabase-js",
@@ -6497,7 +6484,10 @@
         "install": "npm install @supabase/supabase-js",
         "docs": "https://supabase.com/docs/guides/auth"
       },
-      "fetchedAt": "2026-10-14"
+      "fetchedAt": "2026-10-14",
+      "metrics": {
+        "siteRank": 10000
+      }
     },
     {
       "id": "official:synthesia",
@@ -6645,6 +6635,9 @@
         "name": "developers.telnyx.com",
         "url": "https://developers.telnyx.com"
       },
+      "metrics": {
+        "downloads": 524504
+      },
       "tags": [
         "auth-apikey",
         "server-key"
@@ -6652,6 +6645,7 @@
       "preview": {
         "type": "api",
         "auth": "apiKey",
+        "downloadsOf": "npm:telnyx",
         "keyServerSide": true,
         "sdk": "telnyx",
         "summarySource": "https://telnyx.com"
@@ -6660,10 +6654,7 @@
         "install": "npm install telnyx",
         "docs": "https://developers.telnyx.com"
       },
-      "fetchedAt": "2026-10-14",
-      "metrics": {
-        "siteRank": 500000
-      }
+      "fetchedAt": "2026-10-14"
     },
     {
       "id": "official:tencent-hunyuan",
@@ -6838,7 +6829,7 @@
         "url": "https://docs.twelvelabs.io"
       },
       "metrics": {
-        "downloads": 22839
+        "downloads": 25127
       },
       "tags": [
         "ai",
@@ -6850,7 +6841,7 @@
         "type": "api",
         "auth": "apiKey",
         "downloadsOf": "npm:twelvelabs-js",
-        "freeTierCheckedAt": "2026-12-22",
+        "freeTierCheckedAt": "2026-12-23",
         "freeTierQuote": "Start for Free Assets 3 GB Cumulative storage.",
         "keyServerSide": true,
         "pricingUrl": "https://www.twelvelabs.io/pricing",

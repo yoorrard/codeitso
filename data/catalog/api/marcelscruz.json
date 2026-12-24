@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-23",
-  "count": 1365,
+  "fetchedAt": "2026-12-24",
+  "count": 1371,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -4044,6 +4044,30 @@
         "listCategory": "Security"
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "marcelscruz:breachrate",
+      "name": "BreachRate",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Passive external cyber-risk rating API scoring public domains across TLS, headers, and email auth",
+      "url": "https://breachrate.com/openapi.json",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "security"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Security"
+      },
+      "fetchedAt": "2026-12-24"
     },
     {
       "id": "marcelscruz:breakreach",
@@ -10015,6 +10039,30 @@
       "fetchedAt": "2026-12-15"
     },
     {
+      "id": "marcelscruz:fiber-tether-calculators",
+      "name": "Fiber Tether Calculators",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Planning calculators for fiber tethers on ground robots and ROVs: optical loss, cable pull around bends, battery range, tether weight in water; JSON",
+      "url": "https://www.fiberopticlinks.com/tools/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-24"
+    },
+    {
       "id": "marcelscruz:fibiz",
       "name": "FiBiz",
       "kind": "business",
@@ -15612,6 +15660,29 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-12-23"
+    },
+    {
+      "id": "marcelscruz:leadfuze",
+      "name": "LeadFuze",
+      "kind": "business",
+      "category": "api",
+      "summary": "US B2B lead database, buyer intent data, contact enrichment and validation (paid)",
+      "url": "https://www.leadfuze.com/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "unknown",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-24"
     },
     {
       "id": "marcelscruz:leadsets",
@@ -22504,6 +22575,29 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-12-11"
+    },
+    {
+      "id": "marcelscruz:questionpunk",
+      "name": "QuestionPunk",
+      "kind": "business",
+      "category": "api",
+      "summary": "Survey and AI interview platform: create, edit and publish surveys, read and export responses as JSON or CSV, and manage webhooks",
+      "url": "https://www.questionpunk.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-24"
     },
     {
       "id": "marcelscruz:quizbase",
@@ -29964,6 +30058,30 @@
       "fetchedAt": "2026-12-05"
     },
     {
+      "id": "marcelscruz:uyo-esim",
+      "name": "UYO eSIM",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "5G/4G travel eSIM plans, local mobile carriers and PGW exit-IP routing in 101+ countries: REST API, OpenAPI spec and MCP, no key",
+      "url": "https://www.uyosim.com/en/developers",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "phone"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Phone"
+      },
+      "fetchedAt": "2026-12-24"
+    },
+    {
       "id": "marcelscruz:validalatam",
       "name": "ValidaLatam",
       "kind": "dev",
@@ -31326,6 +31444,30 @@
       "fetchedAt": "2026-11-23"
     },
     {
+      "id": "marcelscruz:who-sponsors",
+      "name": "Who Sponsors",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Which brands sponsor which YouTube channels, with the moment of each ad (non-commercial use)",
+      "url": "https://whosponsors.org",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-24"
+    },
+    {
       "id": "marcelscruz:wikidata",
       "name": "Wikidata",
       "kind": "open-data",
@@ -31403,7 +31545,7 @@
       "name": "Wondercraft",
       "kind": "media",
       "category": "api",
-      "summary": "Commercial AI video, image, voice discovery, music, and SFX REST API across Google Veo, Kling, Seedance, MiniMax, ElevenLabs, and Lyria",
+      "summary": "Commercial AI video, image, voiceover, music, and SFX REST API across Gemini Omni, Kling, Seedance, MiniMax, ElevenLabs, and Lyria",
       "url": "https://www.wondercraft.ai",
       "source": {
         "name": "Public APIs (marcelscruz)",
@@ -31419,7 +31561,7 @@
         "cors": "no",
         "listCategory": "Video"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2026-12-24"
     },
     {
       "id": "marcelscruz:woopsocial",

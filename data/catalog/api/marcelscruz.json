@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "Only rows whose URL is not already in the lists above (public-apis first), minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-24",
-  "count": 1371,
+  "fetchedAt": "2026-12-26",
+  "count": 1379,
   "items": [
     {
       "id": "marcelscruz:0xarchive",
@@ -4733,6 +4733,30 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:carbium",
+      "name": "Carbium",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Solana JSON-RPC, DAS, WebSocket and a quote API returning unsigned transactions, with a free key. Yellowstone gRPC and webhooks on paid plans",
+      "url": "https://carbium.sh",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "blockchain",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "Blockchain"
+      },
+      "fetchedAt": "2026-12-26"
+    },
+    {
       "id": "marcelscruz:carbonmark-x402",
       "name": "Carbonmark x402",
       "kind": "weather",
@@ -8392,6 +8416,29 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:dropify",
+      "name": "Dropify",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Restocks, new drops and stock at official artist and brand merch stores",
+      "url": "https://dropify.cloud/",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-26"
     },
     {
       "id": "marcelscruz:drug-patent-expiration-tracker",
@@ -16670,6 +16717,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:mailman",
+      "name": "Mailman",
+      "kind": "business",
+      "category": "api",
+      "summary": "Send US letters, Certified Mail and postcards from code or an AI agent over REST or MCP. Drafts need no key; a person approves and pays per piece",
+      "url": "https://mailmanapi.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "business"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Business"
+      },
+      "fetchedAt": "2026-12-26"
+    },
+    {
       "id": "marcelscruz:mailtester-ninja",
       "name": "MailTester Ninja",
       "kind": "messaging",
@@ -20222,6 +20292,30 @@
       "fetchedAt": "2026-11-23"
     },
     {
+      "id": "marcelscruz:paint-color-hq",
+      "name": "Paint Color HQ",
+      "kind": "media",
+      "category": "api",
+      "summary": "Look up paint colors by name or number, or get the closest matches to any hex across 13 brands, ranked by CIEDE2000. No key",
+      "url": "https://www.paintcolorhq.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "art-design",
+        "auth-none",
+        "cors"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "listCategory": "Art & Design"
+      },
+      "fetchedAt": "2026-12-26"
+    },
+    {
       "id": "marcelscruz:palbreeder",
       "name": "PalBreeder",
       "kind": "entertainment",
@@ -21047,6 +21141,30 @@
       "metrics": {
         "siteRank": 1000000
       }
+    },
+    {
+      "id": "marcelscruz:pipfeed",
+      "name": "PipFeed",
+      "kind": "news-social",
+      "category": "api",
+      "summary": "Send an article URL, get title, full text, Markdown, summary and sentiment score as JSON",
+      "url": "https://pipfeed.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "news"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "listCategory": "News"
+      },
+      "fetchedAt": "2026-12-26"
     },
     {
       "id": "marcelscruz:pitchapi",
@@ -26694,6 +26812,29 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "marcelscruz:spain-odds",
+      "name": "Spain Odds",
+      "kind": "life",
+      "category": "api",
+      "summary": "Pre-match odds from up to 11 Spanish-licensed bookmakers for LaLiga, Segunda, Liga ACB and EuroLeague, with odds history and a free 7-day key",
+      "url": "https://spainodds.com",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-26"
+    },
+    {
       "id": "marcelscruz:spare-mailbox",
       "name": "Spare Mailbox",
       "kind": "messaging",
@@ -31681,6 +31822,52 @@
         "listCategory": "News"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "marcelscruz:world-price-index",
+      "name": "World Price Index",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Exchange rates, inflation, GDP, interest rates and commodity prices from official sources, with Apple and subscription prices by country on paid plans",
+      "url": "https://worldpriceindex.org",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-26"
+    },
+    {
+      "id": "marcelscruz:worldrouter",
+      "name": "WorldRouter",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "OpenAI-compatible chat completions with streaming and tool calling across multiple model providers, billed by usage",
+      "url": "https://worldrouter.ai",
+      "source": {
+        "name": "Public APIs (marcelscruz)",
+        "url": "https://github.com/marcelscruz/public-apis"
+      },
+      "tags": [
+        "ai",
+        "auth-apikey"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "listCategory": "AI"
+      },
+      "fetchedAt": "2026-12-26"
     },
     {
       "id": "marcelscruz:wtsmyip",

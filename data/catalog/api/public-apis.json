@@ -6,8 +6,8 @@
     "license": "MIT (list text); each API has its own terms",
     "note": "All rows of the README tables, minus products already in the hand-checked list (official.json, models-dev.json). Korean one-liners (summaryKo) come from yybmion/public-apis-4Kr (MIT), matched by URL. metrics.siteRank = global Chrome UX Report rank bucket of the item's site (1000, 5000, 10000, 50000, 100000, 500000, 1000000; Chrome UX Report top lists (CC BY 4.0, via github.com/zakird/crux-top-lists), 2026-12), set only when the item has no other metric. Used only for sorting."
   },
-  "fetchedAt": "2026-12-25",
-  "count": 2787,
+  "fetchedAt": "2026-12-27",
+  "count": 2822,
   "items": [
     {
       "id": "public-apis:0x",
@@ -112,6 +112,31 @@
         "listCategory": "Geocoding"
       },
       "fetchedAt": "2026-10-30"
+    },
+    {
+      "id": "public-apis:1club",
+      "name": "1club",
+      "kind": "life",
+      "category": "api",
+      "summary": "Search sports clubs, gyms and studios, and find bookable court times with exact prices",
+      "url": "https://docs.1club.ai/api-reference/marketplace-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:1forge",
@@ -1217,6 +1242,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:agnost-ai",
+      "name": "Agnost AI",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors",
+      "url": "https://docs.agnost.ai/developer-resources",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:agpc-domain-check",
@@ -3617,6 +3668,35 @@
         "listCategory": "Phone"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "public-apis:arkhas-feen",
+      "name": "Arkhas Feen",
+      "kind": "payments",
+      "category": "api",
+      "summary": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+      "url": "https://arkhasfeen.com/api/v1/openapi.json",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-27",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:arkleon",
@@ -6585,6 +6665,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:bitview",
+      "name": "Bitview",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Bitcoin on-chain metrics, blocks, mempool, fees and mining",
+      "url": "https://bitview.space/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "blockchain",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Blockchain"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:bitwarden",
       "name": "BitWarden",
       "kind": "auth-security",
@@ -7994,6 +8100,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:btcmox",
+      "name": "BTCMox",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Bitcoin fee estimates, order book slippage and perpetual funding calculations",
+      "url": "https://www.btcmox.com/api-documentation/#public-research-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:btcnode-uk",
       "name": "btcnode.uk",
       "kind": "finance",
@@ -9285,6 +9416,32 @@
         "listCategory": "Business"
       },
       "fetchedAt": "2026-11-23"
+    },
+    {
+      "id": "public-apis:cellect-data",
+      "name": "Cellect Data",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+      "url": "https://www.cellect.ai/data/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:census-ev",
@@ -12583,6 +12740,32 @@
       }
     },
     {
+      "id": "public-apis:commercelogica",
+      "name": "Commercelogica",
+      "kind": "payments",
+      "category": "api",
+      "summary": "E-commerce software plans, prices and US marketplace seller fees",
+      "url": "https://commercelogica.com/api/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "shopping"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Shopping"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:common-crawl",
       "name": "Common Crawl",
       "kind": "dev",
@@ -14342,6 +14525,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:crossfit-results",
+      "name": "CrossFit Results",
+      "kind": "life",
+      "category": "api",
+      "summary": "CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms",
+      "url": "https://crossfitapi.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:crossfitos-exercises",
       "name": "CrossFitOS Exercises",
       "kind": "life",
@@ -14598,6 +14806,32 @@
         "listCategory": "Cryptocurrency"
       },
       "fetchedAt": "2026-12-11"
+    },
+    {
+      "id": "public-apis:crypto-papi",
+      "name": "Crypto Papi",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion",
+      "url": "https://cryptopapi.dev/en/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:crypto-vision",
@@ -15958,6 +16192,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:dealmahal",
+      "name": "DealMahal",
+      "kind": "business",
+      "category": "api",
+      "summary": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+      "url": "https://dealmahal.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "jobs"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Jobs"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:deck-of-cards",
       "name": "Deck of Cards",
       "kind": "entertainment",
@@ -17144,6 +17404,31 @@
         "listCategory": "Government"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:divr",
+      "name": "Divr",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone",
+      "url": "https://api.divr.es/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:doccheap",
@@ -19051,6 +19336,32 @@
         "listCategory": "Email"
       },
       "fetchedAt": "2026-12-03"
+    },
+    {
+      "id": "public-apis:emaildomaincheck",
+      "name": "EmailDomainCheck",
+      "kind": "messaging",
+      "category": "api",
+      "summary": "Disposable email domain check against four open blocklists, domain only",
+      "url": "https://emaildomaincheck.com/email-api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "email",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Email"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:emailit",
@@ -21289,6 +21600,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:feutex",
+      "name": "FeuTex",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Convert units of measurement and look up supported conversion pairs",
+      "url": "https://feutex.com/developers/api-reference/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "https",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:ffmpeg-micro",
       "name": "FFmpeg Micro",
       "kind": "media",
@@ -21426,6 +21762,32 @@
       "metrics": {
         "siteRank": 500000
       }
+    },
+    {
+      "id": "public-apis:fileion",
+      "name": "Fileion",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles",
+      "url": "https://developers.fileion.com/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:filestack",
@@ -25729,6 +26091,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:goldprice-earth",
+      "name": "GoldPrice Earth",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+      "url": "https://goldprice.earth/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:golfcourse",
       "name": "GolfCourse",
       "kind": "life",
@@ -27402,6 +27790,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:harvard-dataverse",
+      "name": "Harvard Dataverse",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Search public research datasets, files and collections in Harvard Dataverse",
+      "url": "https://guides.dataverse.org/en/latest/api/search.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:hashable",
       "name": "Hashable",
       "kind": "auth-security",
@@ -27688,16 +28102,18 @@
       },
       "tags": [
         "auth-none",
-        "calendar"
+        "calendar",
+        "cors",
+        "https"
       ],
       "preview": {
         "type": "api",
         "auth": "none",
-        "cors": "unknown",
-        "https": false,
+        "cors": "yes",
+        "https": true,
         "listCategory": "Calendar"
       },
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-12-27",
       "metrics": {
         "siteRank": 500000
       }
@@ -29614,6 +30030,32 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:iiinu-dog-breeds",
+      "name": "Iiinu Dog Breeds",
+      "kind": "life",
+      "category": "api",
+      "summary": "Data on 1,000+ dog breeds in English and Japanese, via GraphQL",
+      "url": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "animals",
+        "auth-none",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Animals"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:ilovepdf",
@@ -31663,6 +32105,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:iplore",
+      "name": "iplore",
+      "kind": "maps",
+      "category": "api",
+      "summary": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+      "url": "https://ip.tn3w.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "geocoding",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:ipma",
       "name": "IPMA",
       "kind": "weather",
@@ -33146,6 +33614,32 @@
       "fetchedAt": "2026-11-30"
     },
     {
+      "id": "public-apis:k7labs-date-maths",
+      "name": "k7labs Date Maths",
+      "kind": "business",
+      "category": "api",
+      "summary": "ISO week numbers, business days that skip public holidays, and holiday lists",
+      "url": "https://k7labs.dev/dates/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "calendar",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Calendar"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:kaggle",
       "name": "Kaggle",
       "kind": "open-data",
@@ -34049,6 +34543,32 @@
       "fetchedAt": "2026-12-06"
     },
     {
+      "id": "public-apis:koubo-radar",
+      "name": "Koubo Radar",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Japanese municipal public procurement notices (open sample, no key)",
+      "url": "https://koubo-radar-ivory.vercel.app/agents/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "government",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Government"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:kpainter",
       "name": "KPainter",
       "kind": "media",
@@ -34392,6 +34912,32 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:la-grande-carte",
+      "name": "La Grande Carte",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "French cadastral parcels and communes: property sales, energy ratings, natural risks, census data",
+      "url": "https://lagrandecarte.fr/api-doc",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "open-data"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Open Data"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:label-clerk",
@@ -39435,6 +39981,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:moderator-labs",
+      "name": "Moderator Labs",
+      "kind": "ai-other",
+      "category": "api",
+      "summary": "Says if anyone in a real or AI-generated photo looks under 18, with an age per face; free tier",
+      "url": "https://moderatorlabs.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "machine-learning"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Machine Learning"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:mojang",
       "name": "Mojang",
       "kind": "entertainment",
@@ -43053,6 +43624,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:oddsgrid",
+      "name": "OddsGrid",
+      "kind": "life",
+      "category": "api",
+      "summary": "Football odds, live and pre-match, with closing prices, history and match stats",
+      "url": "https://oddsgrid.dev/docs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "cors",
+        "https",
+        "sports-fitness"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Sports & Fitness"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:oddsmagnet",
       "name": "Oddsmagnet",
       "kind": "life",
@@ -46266,6 +46863,35 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:opentopography-catalog",
+      "name": "OpenTopography Catalog",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Find lidar point clouds and raster elevation datasets within a geographic bounding box",
+      "url": "https://portal.opentopography.org/apidocs/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "geocoding",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Geocoding"
+      },
+      "fetchedAt": "2026-12-27",
+      "metrics": {
+        "siteRank": 500000
+      }
+    },
+    {
       "id": "public-apis:openuv",
       "name": "OpenUV",
       "kind": "weather",
@@ -47003,6 +47629,35 @@
         "listCategory": "Games & Comics"
       },
       "fetchedAt": "2026-12-20"
+    },
+    {
+      "id": "public-apis:paleobiology-database",
+      "name": "Paleobiology Database",
+      "kind": "open-data",
+      "category": "api",
+      "summary": "Search fossil occurrences, collections and taxonomic records by location and geological age",
+      "url": "https://paleobiodb.org/data1.2/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "https",
+        "science-math"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Science & Math"
+      },
+      "fetchedAt": "2026-12-27",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "public-apis:palimpsest",
@@ -48791,6 +49446,31 @@
       "fetchedAt": "2026-12-19"
     },
     {
+      "id": "public-apis:planetrack",
+      "name": "PlaneTrack",
+      "kind": "maps",
+      "category": "api",
+      "summary": "Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data",
+      "url": "https://planetrack.ai/docs.html",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-apikey",
+        "https",
+        "transportation"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "apiKey",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Transportation"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:playerdb",
       "name": "PlayerDB",
       "kind": "entertainment",
@@ -49889,6 +50569,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:presagiora",
+      "name": "Presagiora",
+      "kind": "entertainment",
+      "category": "api",
+      "summary": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+      "url": "https://www.presagiora.com/en/developers",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-x-mashape-key",
+        "cors",
+        "https",
+        "personality"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "X-Mashape-Key",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Personality"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:presend",
       "name": "Presend",
       "kind": "auth-security",
@@ -50537,6 +51243,32 @@
         "listCategory": "Development"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:psx-lens",
+      "name": "PSX Lens",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Pakistan Stock Exchange quotes, dividends, financials and company announcements",
+      "url": "https://api.psxlens.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "finance",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Finance"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:psychonauts",
@@ -58653,6 +59385,32 @@
       "fetchedAt": "2026-12-14"
     },
     {
+      "id": "public-apis:somenano",
+      "name": "SomeNano",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+      "url": "https://node.somenano.com",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "cryptocurrency",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Cryptocurrency"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:sonar",
       "name": "Sonar",
       "kind": "dev",
@@ -60671,6 +61429,31 @@
         "listCategory": "Video"
       },
       "fetchedAt": "2026-10-20"
+    },
+    {
+      "id": "public-apis:studid",
+      "name": "Studid",
+      "kind": "auth-security",
+      "category": "api",
+      "summary": "Verify students and staff through their university login (SAML/eduGAIN), no account needed",
+      "url": "https://studid.io/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "authentication-authorization",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Authentication & Authorization"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:studio-ghibli",
@@ -67048,6 +67831,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:uaid",
+      "name": "uaid",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+      "url": "https://ua.tn3w.dev/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:uber",
       "name": "Uber",
       "kind": "maps",
@@ -69417,6 +70226,32 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:verifieddose",
+      "name": "VerifiedDose",
+      "kind": "life",
+      "category": "api",
+      "summary": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+      "url": "https://verifieddose.com/data/",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "cors",
+        "health",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Health"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:verifier",
       "name": "Verifier",
       "kind": "messaging",
@@ -71163,6 +71998,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:web-checks",
+      "name": "Web checks",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+      "url": "https://webchecks.app/integrations/api",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "no",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:web-metadata-contact-extractor",
       "name": "Web Metadata & Contact Extractor",
       "kind": "dev",
@@ -72654,6 +73514,31 @@
       "fetchedAt": "2026-10-20"
     },
     {
+      "id": "public-apis:wuqiongzhiwai-llms-txt-validator",
+      "name": "Wuqiongzhiwai llms.txt Validator",
+      "kind": "dev",
+      "category": "api",
+      "summary": "Validate llms.txt drafts, detect soft-404 and missing files",
+      "url": "https://gate.wuqiongzhiwai.com/llms-check",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "development",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "unknown",
+        "https": true,
+        "listCategory": "Development"
+      },
+      "fetchedAt": "2026-12-27"
+    },
+    {
       "id": "public-apis:xaxios",
       "name": "xAxios",
       "kind": "finance",
@@ -73424,6 +74309,32 @@
         "listCategory": "Finance"
       },
       "fetchedAt": "2026-12-12"
+    },
+    {
+      "id": "public-apis:zecblock",
+      "name": "ZecBlock",
+      "kind": "finance",
+      "category": "api",
+      "summary": "Zcash blocks, transactions, addresses, mempool and shielded pool balances",
+      "url": "https://zecblock.com/docs",
+      "source": {
+        "name": "public-apis",
+        "url": "https://github.com/public-apis/public-apis"
+      },
+      "tags": [
+        "auth-none",
+        "blockchain",
+        "cors",
+        "https"
+      ],
+      "preview": {
+        "type": "api",
+        "auth": "none",
+        "cors": "yes",
+        "https": true,
+        "listCategory": "Blockchain"
+      },
+      "fetchedAt": "2026-12-27"
     },
     {
       "id": "public-apis:zelothorn",

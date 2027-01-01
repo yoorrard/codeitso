@@ -13,6 +13,8 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function axeClean(page: Page): Promise<void> {
+  // 되돌리기로 다시 나타난 줄처럼 흐려졌다 또렷해지는 중에 재면 글자 대비가 낮게 잡힌다: 한 번 도는 움직임이 끝난 뒤 잰다
+  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity));
   const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
   const bad = r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
   expect(bad.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(' ')).join(' | ')}`)).toEqual([]);

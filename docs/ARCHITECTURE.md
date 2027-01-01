@@ -12,7 +12,7 @@
 | 진열대 자료 | `data/catalog/<대분류>/<출처>.json` (약 13만 개, 124MB) | 가져오기 스크립트 `scripts/import/`(`npm run import`, 네트워크 필요)가 쓴다. 빌드는 커밋된 자료만 쓴다. 안내는 `docs/DATA.md`. |
 | 진열대 빌드 | `scripts/catalog/build.ts` (`npm run catalog`, `build`·`dev`가 먼저 돌린다) | 원본을 읽어 화면용 JSON(`public/catalog/`)과 Astro용 요약(`.cache/catalog/site.json`)을 쓴다. 4절. |
 | 진열대 계산 | `src/lib/catalog/core.ts` (순수 함수) | 정렬·인기 점수·쪽과 묶음·상세 조각 번호·카드 모양·관련 상품. 빌드와 섬이 같이 쓴다. |
-| 배포 | Cloudflare Workers 정적 파일 무료 플랜 | 한 판 2만 개·파일 하나 25MiB 한도. 진열대 자료는 5천 개 아래로 (4절). |
+| 배포 | Cloudflare Workers 정적 파일 무료 플랜 | 한 판 2만 개·파일 하나 25MiB 한도. 진열대 자료는 8천 개 아래로 (4절, D165). |
 | 집계 | Worker 함수 `/api/event` + D1 | 날짜별 이벤트 횟수만 (7절). |
 | AI 에이전트 연결 | Worker 함수 `/mcp` (원격 MCP, 공식 SDK `@modelcontextprotocol/server`) | 읽기 전용 도구 7·프롬프트 1. 진열대 정적 JSON만 읽는다 (7.1절, D154·D156). 안내 쪽 `/connect`, Claude Code 플러그인 `plugins/codeitso`. |
 | 방문 통계 | Cloudflare Web Analytics | 쿠키 없음. 장바구니·영수증 쪽은 싣지 않는다. |
@@ -118,7 +118,7 @@ public/catalog/models/p/<제공자>.json · direct.json · hosts.json   AI 모�
 - **소분류 안 검색 (N1 D137):** 전체 검색과 같은 메타·낱말 조각을 받고, 소분류 파일(`SubDocsFile`)로 문서 번호를 소분류 인기순 자리로 바꾼다. 대분류 문서 번호도 같은 인기 비교로 매겼으므로 자리 순서대로 번호가 커져 차이·연속 줄임 글자로 짧게 싣고, 순서를 어기는 자리(다른 소분류에 먼저 놓인 같은 재료)만 따로 싣는다. 질의는 낱말마다 소분류 문서만 남긴 뒤 '그리고'·넓히기를 정한다(`runQuery` keep). 결과가 목록과 같은 자리 번호라 거르기(`applySelection` within)·정렬 순서 파일·목록 묶음을 그대로 쓴다(정렬 순서 파일은 거르기 칸이 없는 소분류에도 쓴다).
 - **상세 조각:** 원본 항목 그대로(거르기·미리 보기가 쓸 칸을 줄이지 않는다) + 관련 상품. 평균 gzip 40KB, 가장 큰 것 85KB. 같은 id가 두 진열대에 있으면(10건) 상세는 처음 것.
 - **인기순 (D133):** 소분류 안에서 지표마다 log 크기를 가장 큰 값으로 나눠 출처끼리 견준다(`rankScores`). 가장 많이 채워진 지표가 으뜸, 없는 상품은 다른 지표 × 0.85, 오래 멈춘 저장소의 스타는 깎고 요즘 뜨는 정도는 얹는다. 손으로 고른 상품은 잰 상품 24개 뒤에는 서고, 같은 신호를 나눠 가진 상품은 두 번째부터 줄인다. 지표가 없는 사이트·API는 가져오기가 붙인 Chrome UX Report 순위 묶음(`metrics.siteRank`)으로 잰다.
-- **한도 지킴:** 빌드가 파일 수가 5천 개(`MAX_CATALOG_FILES`)를 넘으면 실패하고, 시험(`tests/lib/catalog.test.ts`)과 `npm run qa:budget`이 다시 본다.
+- **한도 지킴:** 빌드가 파일 수가 8천 개(`MAX_CATALOG_FILES`, D165)를 넘으면 실패하고, 시험(`tests/lib/catalog.test.ts`)과 `npm run qa:budget`이 다시 본다.
 
 ## 5. 상태와 저장
 

@@ -169,10 +169,13 @@ const lazyRows: [string, number, number][] = [
   ['풀이 자료 + 매처 /glossary.json + term-engine', gzSize(join(DIST, 'glossary.json')) + chunk(/[\\/]term-engine\.[^\\/]+\.js$/), 17 * KB],
   // 전체 검색 (D114): 메타는 검색 쪽마다, 낱말 조각·결과 블록은 질의마다 몇 개씩 받는다
   ['검색 메타 /catalog/search/meta.json', gzSize(join(DIST, 'catalog', 'search', 'meta.json')), 10 * KB],
-  [`가장 큰 검색 조각·블록 ${relative(DIST, bigShard.f)}`, bigShard.n, 80 * KB],
+  // 낱말 조각은 앞 세 글자로 묶여(앞부분 찾기) 'pro…' 같은 큰 묶음은 조각 수를 늘려도 나뉘지 않는다.
+  // 상품 22만 개에서 88KB라 임시로 100KB, 큰 앞부분 묶음을 나누는 방식으로 다시 짠다 (D165)
+  [`가장 큰 검색 조각·블록 ${relative(DIST, bigShard.f)}`, bigShard.n, 100 * KB],
   // 거르기 (D115): 거르기를 켤 때만 받는다. MCP 서버(5만 개)가 가장 크다. 정렬 순서 파일은 상품 수만큼의 순열이라
-  // (5만 개 117KB, 이론 바닥 약 88KB) MCP가 날마다 늘면 같이 큰다 → 200KB (D143). 약 8만 개(이 크기로 200KB)에 닿기 전에 순서 파일을 다시 짠다
-  [`가장 큰 거르기 파일 ${relative(DIST, bigFacet.f)}`, bigFacet.n, 200 * KB],
+  // (5만 개 117KB, 이론 바닥 약 88KB) MCP가 날마다 늘면 같이 큰다 → 200KB (D143).
+  // 공식 MCP 레지스트리가 급히 늘어(2026-12 약 11만 개, 283KB) 순열로는 200KB 아래가 안 된다 → 임시로 400KB, 순서 파일을 다시 짠다 (D165)
+  [`가장 큰 거르기 파일 ${relative(DIST, bigFacet.f)}`, bigFacet.n, 400 * KB],
   // 묶음 하나는 보통 30KB 안팎이다. 배경 패턴처럼 SVG 조각을 싣는 소분류만 크다 (D103)
   [`가장 큰 목록 묶음 ${relative(DIST, bigList.f)}`, bigList.n, 160 * KB],
   [`가장 큰 상세 조각 ${relative(DIST, bigItem.f)}`, bigItem.n, 100 * KB],
@@ -202,7 +205,8 @@ const countAll = (d: string): void => {
   }
 };
 countAll(DIST);
-const FILE_LIMIT = 6_000;
+// 진열대 자료 8천 개 아래(D165) + 쪽·정적 파일. Cloudflare 한 판 2만 개의 절반 아래
+const FILE_LIMIT = 9_000;
 const SIZE_LIMIT = 25 * KB * KB;
 const filesOk = files <= FILE_LIMIT && biggest.n <= SIZE_LIMIT;
 if (!filesOk) failed += 1;

@@ -36,7 +36,8 @@ test.describe('PC 1440', () => {
     await expect(page.locator('.search-sum')).toBeFocused();
     await expect(page.locator('.search-grid.is-all > li')).toHaveCount(60);
     const first = await page.locator('.search-grid .card-name').first().textContent();
-    await page.locator('.pager').getByRole('link', { name: fill(ko.list.pageLabel, { n: 2 }) }).click();
+    // 결과가 12쪽을 넘으면 '2페이지'가 '12페이지'에도 걸리므로 이름을 그대로 맞춘다
+    await page.locator('.pager').getByRole('link', { name: fill(ko.list.pageLabel, { n: 2 }), exact: true }).click();
     await expect(page).toHaveURL(/cat=api&page=2$/);
     await expect(page.locator('.search-grid .card-name').first()).not.toHaveText(first ?? '');
     await page.goBack();
@@ -97,13 +98,20 @@ test.describe('PC 1440', () => {
     await expect(page.locator('html')).not.toHaveAttribute('data-list-pending', '');
     await expect(page.locator('.list-range')).toContainText('61–120');
     await expect(page.locator('.facet-side').getByRole('checkbox', { name: /원격/ })).toBeChecked();
+    // 넘치는 쪽 번호는 마지막 쪽으로. 날씨 API는 매일 갱신으로 늘어나므로 쪽 수를 박지 않는다:
+    // 쪽 번호 줄이 있으면 지금 쪽이 그 줄의 가장 큰 수, 한 쪽뿐이면 쪽 번호 줄 없이 첫 상품부터
+    const landsOnLast = async (): Promise<string> => {
+      if ((await page.locator('.pager').count()) === 0) return ((await page.locator('.list-range').textContent()) ?? '').includes('1–') ? 'one' : '';
+      const current = Number(await page.locator('.pager [aria-current="page"]').textContent());
+      const nums = (await page.locator('.pager .pager-num').allTextContents()).map(Number).filter((n) => n > 0);
+      return current > 1 && current === Math.max(...nums) ? 'last' : '';
+    };
     await page.goto('/c/api/weather?page=999');
     await islandsReady(page);
-    await expect(page.locator('.pager [aria-current="page"]')).toHaveText('2');
+    await expect.poll(landsOnLast).toBe('last');
     await page.goto('/c/api/weather?auth=none&page=999');
     await islandsReady(page);
-    await expect(page.locator('.list-range')).toContainText('1–');
-    await expect(page.locator('.pager')).toHaveCount(0);
+    await expect.poll(landsOnLast).not.toBe('');
   });
 
   test('폰트 견본: 보일 때 출처 CSS를 받아 입히고, 못 받으면 기본 모양으로 둔다', async ({ page }) => {

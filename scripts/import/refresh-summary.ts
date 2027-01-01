@@ -6,6 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { sourceFileName } from '../lib/catalog-files.ts';
 import { changedKeys, type StableItem } from '../lib/catalog-stable.ts';
 import { ROOT } from './oss-lib.ts';
 
@@ -38,7 +39,8 @@ const git = (...args: string[]): string => execFileSync('git', ['-C', ROOT, ...a
 
 function headText(path: string): string | undefined {
   try {
-    return git('show', `HEAD:${path}`);
+    // 새 파일이면 git이 'fatal:'을 찍는데 정상이라 감춘다
+    return execFileSync('git', ['-C', ROOT, 'show', `HEAD:${path}`], { encoding: 'utf8', maxBuffer: 1 << 30, stdio: ['ignore', 'pipe', 'ignore'] });
   } catch {
     return undefined;
   }
@@ -63,11 +65,13 @@ export function changedDataFiles(): string[] {
   return [...new Set([...tracked, ...fresh])].filter(Boolean).sort();
 }
 
-export function compareFile(path: string): FileRow | undefined {
-  const before = itemsOf(headText(path)) ?? [];
-  const nowText = existsSync(join(ROOT, path)) ? readFileSync(join(ROOT, path), 'utf8') : undefined;
-  const after = itemsOf(nowText);
-  if (!after) return undefined;
+/** 출처 하나의 바뀐 파일들(보통 하나, 나눈 출처는 여럿 D167)을 마지막 커밋과 견준다. 나누는 수가 바뀌어도 상품이 그대로면 바뀐 것으로 세지 않는다 */
+export function compareSource(paths: readonly string[]): FileRow | undefined {
+  const before = paths.flatMap((p) => itemsOf(headText(p)) ?? []);
+  const now = paths.map((p) => itemsOf(existsSync(join(ROOT, p)) ? readFileSync(join(ROOT, p), 'utf8') : undefined)).filter((x) => x !== undefined);
+  if (now.length === 0) return undefined;
+  const after = now.flat();
+  const path = sourceFileName(paths[0] ?? '');
   const old = new Map(before.map((it) => [it.id, it]));
   const ids = new Set(after.map((it) => it.id));
   const row: FileRow = { file: path.replace(/^data\/catalog\//, ''), before: before.length, after: after.length, added: 0, removed: 0, changed: 0, keys: new Map() };
@@ -97,7 +101,9 @@ function main(): void {
   const resultsPath = join(ROOT, '.cache', 'refresh', 'results.json');
   const results = existsSync(resultsPath) ? (JSON.parse(readFileSync(resultsPath, 'utf8')) as Results) : undefined;
   const files = changedDataFiles();
-  const rows = files.filter((f) => f.startsWith('data/catalog/') && !f.endsWith('/index.json')).map(compareFile).filter((r): r is FileRow => !!r);
+  const bySource = new Map<string, string[]>();
+  for (const f of files.filter((x) => x.startsWith('data/catalog/') && !x.endsWith('/index.json'))) bySource.set(sourceFileName(f), [...(bySource.get(sourceFileName(f)) ?? []), f]);
+  const rows = [...bySource.values()].map(compareSource).filter((r): r is FileRow => !!r);
   const other = files.filter((f) => !f.startsWith('data/catalog/') || f.endsWith('/index.json'));
   const t = rows.reduce((a, r) => ({ added: a.added + r.added, removed: a.removed + r.removed, changed: a.changed + r.changed }), { added: 0, removed: 0, changed: 0 });
 

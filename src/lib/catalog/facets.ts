@@ -57,7 +57,13 @@ export interface FacetFile {
   post: Partial<Record<FacetKey, string[]>>;
 }
 
-/** 정렬 순서 파일 (/catalog/facet/<대분류>/<소분류>-<정렬>.json): 그 정렬 순서대로 인기순 자리 */
+/**
+ * 정렬 순서 파일 하나에 싣는 상품 수 (D167). 순서는 줄일 수 없는 순열이라(11만 개에 300KB) 나눠 두고 필요한 앞부분만 받는다.
+ * 파일 하나 gzip 약 21KB로, 소분류가 아무리 커져도 같다.
+ */
+export const ORDER_CHUNK = 8192;
+
+/** 정렬 순서 파일 (/catalog/facet/<대분류>/<소분류>-<정렬>-<묶음>.json): 그 정렬 순서대로 인기순 자리, ORDER_CHUNK개씩 */
 export interface OrderFile {
   v: 1;
   order: string;
@@ -291,11 +297,43 @@ export function decodeOrder(s: string): number[] {
   return s === '' ? [] : s.split('.').map((x) => parseInt(x, 36));
 }
 
-/** 정렬 순서 파일 → 자리별 그 정렬의 순위 */
-export function rankOf(order: readonly number[], total: number): Int32Array {
-  const r = new Int32Array(total).fill(-1);
-  order.forEach((p, i) => {
-    if (p >= 0 && p < total) r[p] = i;
-  });
-  return r;
+/** 상품 하나의 자리: pos = 인기순, rank = 지금 정렬의 순위 */
+export interface Spot {
+  pos: number;
+  rank: number;
+}
+
+/**
+ * 거른 상품(인기순 자리)을 정렬 순서로 늘어놓은 한 쪽 [first, first + size). load(k) = k번째 순서 묶음.
+ * 순서 묶음을 앞에서부터(뒤쪽 쪽이면 뒤에서부터) 그 쪽이 찰 때까지만 받는다: 많이 남는 거르기일수록 적게 받는다.
+ */
+export async function orderedPage(hits: readonly number[], total: number, first: number, size: number, load: (k: number) => Promise<readonly number[]>): Promise<Spot[]> {
+  const take = Math.min(size, hits.length - first);
+  if (take <= 0) return [];
+  const mask = new Uint8Array(total);
+  for (const p of hits) mask[p] = 1;
+  const chunks = Math.ceil(total / ORDER_CHUNK);
+  const after = hits.length - first - take;
+  const back = after < first;
+  const skip = back ? after : first;
+  const out: Spot[] = [];
+  let seen = 0;
+  let next = 0;
+  while (out.length < take && next < chunks) {
+    // 고르게 흩어져 있다고 보고 모자란 만큼을 한꺼번에 받는다. 덜 찼으면 이어서 더 받는다
+    const guess = Math.min(chunks - next, Math.max(1, Math.ceil(((skip + take - seen) / hits.length) * chunks)));
+    const ks = Array.from({ length: guess }, (_, i) => (back ? chunks - 1 - next - i : next + i));
+    const parts = await Promise.all(ks.map(load));
+    parts.forEach((order, j) => {
+      for (let i = 0; i < order.length && out.length < take; i += 1) {
+        const at = back ? order.length - 1 - i : i;
+        const pos = order[at] ?? -1;
+        if (mask[pos] !== 1) continue;
+        seen += 1;
+        if (seen > skip) out.push({ pos, rank: (ks[j] ?? 0) * ORDER_CHUNK + at });
+      }
+    });
+    next += guess;
+  }
+  return back ? out.reverse() : out;
 }

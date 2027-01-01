@@ -54,14 +54,14 @@ export const LIMITS = {
   modelOffset: 200,
   /** 장바구니 링크에 넣을 재료 수 (사이트 장바구니는 300줄까지) */
   cartLink: 30,
-  /** 장바구니 한 쪽 재료 수 = 한 번에 읽는 상세 조각 수 (조각 평균 200KB: 첫 요청 CPU를 자세히 도구와 같게 묶는다, D156) */
+  /** 장바구니 한 쪽 재료 수 = 한 번에 읽는 상세 조각 수 (조각 평균 75KB: 첫 요청 CPU를 자세히 도구와 같게 묶는다, D156) */
   cartPage: 5,
   /** 질의 낱말 수 (에이전트는 문장을 통째로 넣기도 한다: 읽는 조각과 계산을 묶는다) */
   terms: 6,
   /** 친 꼴만으로 이만큼 넘게 맞은 낱말은 같은 뜻 낱말로 넓히지 않는다 (CPU, 맞는 묶음이 바뀌지 않을 때만, agentQuery) */
   altSkip: 300,
-  /** 검색 한 쪽이 읽는 결과 카드 블록 수 (블록 하나 평균 80KB) */
-  blocks: 6,
+  /** 검색 한 쪽이 읽는 결과 카드 블록 수 (블록 하나 평균 40KB, D167에서 블록을 반으로 줄이고 수를 늘렸다) */
+  blocks: 10,
   /** 검색 한 번에 읽는 낱말 조각 수 (질의 낱말 × 꼴·같은 뜻·두 글자 조각). 넘치면 뒤 낱말을 통째로 뺀다 */
   shards: 20,
   share: 12_000,
@@ -396,7 +396,7 @@ function sortedTokens(shard: TokenShard): readonly string[] {
 export function agentQuery(
   terms: readonly QueryTerm[],
   get: (n: number) => TokenShard | undefined,
-  meta: Pick<SearchMeta, 'cats' | 'shards'>,
+  meta: Pick<SearchMeta, 'cats' | 'shards' | 'split'>,
   keep?: (doc: number) => boolean,
   need = Number.POSITIVE_INFINITY,
 ): { hits: { doc: number; score: number }[]; loose: boolean; dropped: string[] } {
@@ -418,12 +418,12 @@ export function agentQuery(
   };
   // 소분류 거르기(keep)는 opts.only로 목록을 풀 때 바로 건다
   const match = (t: QueryTerm, o: MatchOptions): { own: Map<number, number>; m: Map<number, number>; optional: boolean } => {
-    const own = termMatches({ ...t, alts: [] }, get, meta.shards, o);
+    const own = termMatches({ ...t, alts: [] }, get, meta, o);
     const optional = t.optional === true;
     const skip = t.alts.length === 0 || (own.size >= LIMITS.altSkip && (optional || requiredCount <= 1));
     if (skip) return { own, m: own, optional };
     // 작은 쪽을 큰 쪽에 합친다 (own은 순위 계산에 그대로 남겨 둔다)
-    const alt = termMatches({ text: t.text, forms: [], alts: t.alts }, get, meta.shards, o);
+    const alt = termMatches({ text: t.text, forms: [], alts: t.alts }, get, meta, o);
     const [m, add] = alt.size >= own.size ? [alt, own] : [new Map(own), alt];
     for (const [d, sc] of add) if ((m.get(d) ?? 0) < sc) m.set(d, sc);
     return { own, m, optional };
@@ -438,7 +438,7 @@ export function agentQuery(
   let rarest = -1;
   let per: Matched[];
   if (req.length >= 2) {
-    for (const i of req) weight.set(i, termWeight(terms[i] as QueryTerm, get, meta.shards, opts));
+    for (const i of req) weight.set(i, termWeight(terms[i] as QueryTerm, get, meta, opts));
     const byRare = [...req].sort((a, b) => (weight.get(a) ?? 0) - (weight.get(b) ?? 0) || a - b);
     let first: Matched | undefined;
     for (const i of byRare) {
@@ -454,6 +454,13 @@ export function agentQuery(
     const narrow: MatchOptions = { ...opts, only: (d) => r.m.has(d) };
     const none: Matched = { own: new Map(), m: new Map(), optional: false };
     per = terms.map((t, j) => (j === rarest ? r : missing.has(j) ? none : match(t, narrow)));
+  } else if (req.length === 1) {
+    // 흔한 말은 결과를 고르지 않고 점수만 더하므로, 꼭 드는 낱말의 재료 안에서만 센다 (흔한 말 하나가 7만 개를 넘기도 한다, D167).
+    // 같은 뜻으로 넓힐지는 좁히기 전 개수로 정한다(altSkip): 친 꼴로 이미 많으면(server) 넓히지 않고, 적으면('서버') 넓힌다. 그 수까지만 세고 멈춘다
+    const r = match(terms[req[0] as number] as QueryTerm, opts);
+    const narrow: MatchOptions = { ...opts, only: (d) => r.m.has(d) };
+    const many = (t: QueryTerm): boolean => termMatches({ ...t, alts: [] }, get, meta, { ...opts, enough: LIMITS.altSkip }).size >= LIMITS.altSkip;
+    per = terms.map((t) => (t.optional === true ? match(many(t) ? { ...t, alts: [] } : t, narrow) : r));
   } else per = terms.map((t) => match(t, opts));
   // 모든 낱말이 든 재료가 없으면, 꼭 드는 낱말 가운데 가장 흔해 보이는 것부터 하나씩 빼고 다시 '그리고'로 찾는다(넓은 '또는'은 결과 수만 개·CPU).
   // 가장 드문 낱말은 빼지 않으므로 좁힌 목록을 그대로 쓴다. 꼭 드는 낱말이 둘 남을 때까지도 없으면 그때만 사이트처럼 하나라도 든 재료로 넓힌다
@@ -516,7 +523,7 @@ export function agentTerms(query: string, meta: SearchMeta): { terms: QueryTerm[
   const all = queryTerms(query, t.syn, t.common);
   const terms: QueryTerm[] = [];
   for (const term of all) {
-    if (terms.length >= LIMITS.terms || shardsFor([...terms, term], meta.shards).length > LIMITS.shards) break;
+    if (terms.length >= LIMITS.terms || shardsFor([...terms, term], meta).length > LIMITS.shards) break;
     terms.push(term);
   }
   return { terms, ignored: all.slice(terms.length).map((x) => x.text) };
@@ -552,7 +559,7 @@ export async function searchMaterials(ctx: ToolContext, args: SearchArgs): Promi
     keep = range ? (d) => d >= range.start && d < range.start + range.count : () => false;
   }
 
-  const ids = shardsFor(terms, meta.shards);
+  const ids = shardsFor(terms, meta);
   const loaded = await Promise.all(ids.map((n) => ctx.load.json(searchShardPath(n))));
   const shards = new Map<number, TokenShard>();
   ids.forEach((n, i) => {

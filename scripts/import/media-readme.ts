@@ -7,6 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { blockedImage } from '../../src/lib/catalog/hosts.ts';
+import { readSource, sourceEntries } from '../lib/catalog-files.ts';
 import { CATALOG_DIR, FETCHED_AT, ROOT, fetchRaw, main, mapLimit, progress } from './oss-lib.ts';
 
 export const MEDIA_FILE = join(ROOT, 'data', 'catalog-media', 'readme-images.json');
@@ -220,8 +221,8 @@ function readItems(): ItemLike[] {
   for (const cat of readdirSync(CATALOG_DIR).sort()) {
     const dir = join(CATALOG_DIR, cat);
     if (!existsSync(join(dir, 'index.json'))) continue;
-    for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== 'index.json').sort()) {
-      const file = JSON.parse(readFileSync(join(dir, name), 'utf8')) as { items?: ItemLike[] };
+    for (const entry of sourceEntries(dir)) {
+      const file = readSource<{ items?: ItemLike[] }>(dir, entry);
       if (Array.isArray(file.items)) out.push(...file.items);
     }
   }

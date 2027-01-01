@@ -22,12 +22,14 @@ import {
   safeSvg,
   shardOf,
   shortName,
+  sortCards,
   sortRanked,
   thumbOf,
   truncate,
   withCommas,
 } from '../../src/lib/catalog/core.ts';
 import { catalog, categories, homeRows, listOf, navData, shards } from '../../scripts/catalog/load.ts';
+import { ORDER_CHUNK } from '../../src/lib/catalog/facets.ts';
 import { SEARCH_BLOCK, SEARCH_SHARDS } from '../../src/lib/catalog/search.ts';
 import type { CatalogItem } from '../../src/lib/catalog/types.ts';
 import { CATEGORY_ORDER, CHUNK_PAGES, MAX_CATALOG_FILES, PAGE_SIZE, SHARDS, SORTS } from '../../src/lib/catalog/types.ts';
@@ -301,6 +303,15 @@ describe('인기 점수와 정렬', () => {
     expect(sortRanked(r, 'recent').map((x) => x.item.id)).toEqual(['c', 'b', 'a']);
   });
 
+  it('인기순 카드 몇 장을 다시 정렬한 차례(sortCards)는 전체 정렬(sortRanked)과 같다 (D167)', () => {
+    const popular = listOf('ai', 'mcp', 'popular');
+    const some = popular.filter((_, i) => i % 1999 === 0);
+    for (const sort of SORTS) {
+      const want = listOf('ai', 'mcp', sort).filter((r) => some.includes(r)).map((r) => r.item.id);
+      expect(sortCards(some.map((r) => cardOf(r.item)), sort).map((c) => c.id)).toEqual(want);
+    }
+  });
+
   it('인기순(D152): 지표가 없는 상품끼리는 이름이 아니라 출처 순서(ord)를 지킨다, 이름순은 기호를 빼고', () => {
     const r = [
       { item: item('zeta'), pop: 0, ord: 0 },
@@ -357,12 +368,12 @@ describe('실제 자료 (data/catalog/**)', { timeout: 120_000 }, () => {
     expect(sample?.rel.length).toBeGreaterThan(0);
   });
 
-  it('배포 파일 수가 8천 개 아래다 (Cloudflare 한 판 2만 개, D103·D114·D115·D165): 목록 묶음 + 상세 조각 + 검색 + 거르기 + 쪽 + 정적 파일', () => {
+  it('배포 파일 수가 1만 8천 개 아래다 (Cloudflare 한 판 2만 개, D103·D114·D115·D167): 목록 묶음 + 상세 조각 + 검색 + 거르기 + 쪽 + 정적 파일', () => {
     let listFiles = 0;
     for (const c of categories()) for (const s of c.subcategories) listFiles += chunkCount(s.count) * SORTS.length;
     const subs = categories().reduce((n, c) => n + c.subcategories.length, 0);
-    const searchFiles = 1 + SEARCH_SHARDS + categories().reduce((n, c) => n + Math.ceil(c.total / SEARCH_BLOCK), 0);
-    const facetFiles = subs * 3;
+    const searchFiles = 1 + SEARCH_SHARDS + 200 + subs + categories().reduce((n, c) => n + Math.ceil(c.total / SEARCH_BLOCK), 0);
+    const facetFiles = subs + categories().reduce((n, c) => n + c.subcategories.reduce((m, s) => m + 2 * Math.ceil(s.count / ORDER_CHUNK), 0), 0);
     const pages = categories().length + subs + 20;
     expect(listFiles + SHARDS + searchFiles + facetFiles + pages + 200).toBeLessThan(MAX_CATALOG_FILES);
   });

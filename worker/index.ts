@@ -59,11 +59,11 @@ function statsResponse(stats: { today: number; total: number }, cache: string): 
   return new Response(JSON.stringify(stats), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': cache } });
 }
 
-/** GET /api/stats: { today, total } 방문 수. 기본 키로 두 줄만 읽고, 브라우저는 60초 동안 다시 묻지 않는다 */
+/** GET /api/stats: { today, total } 방문 수. 기본 키로 두 줄만 읽고, 브라우저는 10분 동안 다시 묻지 않는다 (무료 한도는 Worker 요청 하루 10만 번이라 쪽을 넘길 때마다 세지 않게, D167) */
 export async function handleStats(request: Request, env: Pick<Env, 'DB'>, now: number): Promise<Response> {
   if (request.method !== 'GET') return empty(405, { Allow: 'GET' });
   try {
-    return statsResponse(await readStats(env, now), 'public, max-age=60');
+    return statsResponse(await readStats(env, now), 'public, max-age=600');
   } catch {
     return empty(503);
   }

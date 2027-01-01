@@ -97,6 +97,41 @@ export interface ModelsBundle {
   rows: BundleRow[];
 }
 
+/**
+ * 호스팅 묶음의 저장 꼴 (D167): 줄마다 칸 이름을 되풀이하지 않고 칸마다 값을 모은다(없는 값은 null). 같은 모델이 제공자마다 되풀이되므로
+ * 모델 id 순으로 놓으면 거의 절반으로 준다. 모델은 두 달에 20%쯤 늘어 그대로 두면 받는 양도 같이 커진다.
+ */
+export interface PackedBundle {
+  v: 2;
+  fetched: string;
+  cols: Record<string, unknown[]>;
+}
+
+/** 모델 id에서 회사 앞머리를 뺀 것 (anthropic/claude-x → claude-x) */
+const idTail = (id: string): string => id.slice(id.lastIndexOf('/') + 1);
+
+export function packBundle(b: ModelsBundle): PackedBundle {
+  // 같은 id끼리는 원래 차례(제공자 순)를 지킨다 → 펼친 뒤 정렬했을 때 비긴 줄의 차례가 바뀌지 않는다
+  const rows = b.rows.map((r, i) => ({ r, i })).sort((x, y) => cmpText(idTail(x.r.id), idTail(y.r.id)) || cmpText(x.r.id, y.r.id) || x.i - y.i).map((x) => x.r as unknown as Record<string, unknown>);
+  const cols: Record<string, unknown[]> = {};
+  for (const k of new Set(rows.flatMap((r) => Object.keys(r)))) cols[k] = rows.map((r) => r[k] ?? null);
+  return { v: 2, fetched: b.fetched, cols };
+}
+
+export function openBundle(p: PackedBundle): ModelsBundle {
+  const keys = Object.keys(p.cols);
+  const n = p.cols['id']?.length ?? 0;
+  const rows = Array.from({ length: n }, (_, i) => {
+    const r: Record<string, unknown> = {};
+    for (const k of keys) {
+      const v = p.cols[k]?.[i];
+      if (v !== null && v !== undefined) r[k] = v;
+    }
+    return r as unknown as BundleRow;
+  });
+  return { v: 1, fetched: p.fetched, rows };
+}
+
 /** 비교 쪽의 제공자 이름표 (진열대 요약 site.json에 싣는다) */
 export interface ModelProvider {
   /** models.dev 제공자 id */

@@ -9,10 +9,11 @@ import { announce } from '../lib/announce.ts';
 import { CARDS_EVENT } from '../lib/cart-ui.ts';
 import { pageCount, withCommas } from '../lib/catalog/core.ts';
 import type { Hit, QueryTerm, SearchMeta, TokenShard } from '../lib/catalog/search.ts';
-import { SEARCH_PAGE, blockOf, groupByCategory, matchSubs, queryTerms, runQuery, shardsFor, synonymMap } from '../lib/catalog/search.ts';
+import { SEARCH_PAGE, groupByCategory, matchSubs, queryTerms, runQuery, shardsFor, synonymMap } from '../lib/catalog/search.ts';
 import type { Card, NavCategory } from '../lib/catalog/types.ts';
 import { CATEGORY_ICON } from '../lib/icons.ts';
-import { FILES, ROUTES, listPath, searchBlockPath, searchPath, searchShardPath } from '../lib/routes.ts';
+import { FILES, ROUTES, listPath, searchPath, searchShardPath } from '../lib/routes.ts';
+import { cardsByDoc } from '../lib/search-cards.ts';
 import { fill } from '../lib/text.ts';
 import { useHeld } from '../lib/wait.ts';
 import { Icon } from './Icon.tsx';
@@ -67,7 +68,6 @@ function cached<T>(map: Map<string, Promise<T>>, url: string): Promise<T> {
 
 const metaCache = new Map<string, Promise<SearchMeta>>();
 const shardCache = new Map<string, Promise<TokenShard>>();
-const blockCache = new Map<string, Promise<Card[]>>();
 
 function readUrl(): Want {
   const p = new URLSearchParams(window.location.search);
@@ -83,19 +83,6 @@ function orderGroups(groups: Map<string, Hit[]>, order: readonly string[]): Grou
     .filter(([, h]) => h.length > 0)
     .map(([cat, hits]) => ({ cat, hits }))
     .sort((a, b) => top(b.hits) - top(a.hits) || atTop(b.hits) - atTop(a.hits) || order.indexOf(a.cat) - order.indexOf(b.cat));
-}
-
-async function cardsFor(hits: readonly Hit[], meta: SearchMeta): Promise<Card[]> {
-  const where = hits.map((h) => blockOf(h.doc, meta.cats, meta.block));
-  const keys = [...new Set(where.filter((w) => w !== null).map((w) => `${w.cat}-${w.k}`))];
-  const loaded = new Map<string, Card[]>();
-  await Promise.all(
-    keys.map(async (k) => {
-      const i = k.lastIndexOf('-');
-      loaded.set(k, await cached(blockCache, searchBlockPath(k.slice(0, i), Number(k.slice(i + 1)))));
-    }),
-  );
-  return where.map((w) => (w ? loaded.get(`${w.cat}-${w.k}`)?.[w.at] : undefined)).filter((c): c is Card => c !== undefined);
 }
 
 export default function SearchPage({ nav }: Props) {
@@ -135,11 +122,11 @@ export default function SearchPage({ nav }: Props) {
     try {
       const meta = await cached(metaCache, FILES.searchMeta);
       const terms: QueryTerm[] = queryTerms(w.q, synonymMap(meta.syn), new Set(meta.common));
-      const ids = shardsFor(terms, meta.shards);
+      const ids = shardsFor(terms, meta);
       const loaded = new Map<number, TokenShard>();
       await Promise.all(ids.map(async (n) => loaded.set(n, await cached(shardCache, searchShardPath(n)))));
       if (my !== ticket.current) return;
-      const res = runQuery(terms, (n) => loaded.get(n), meta.shards);
+      const res = runQuery(terms, (n) => loaded.get(n), meta);
       const groups = orderGroups(groupByCategory(res.hits, meta.cats), catOrder);
       // 아는 대분류만 지킨다 (결과가 없어도 지켜서 '여기에는 없다'를 알린다)
       const cat = w.cat && (catOrder as readonly string[]).includes(w.cat) ? w.cat : null;
@@ -148,9 +135,9 @@ export default function SearchPage({ nav }: Props) {
       if (cat) {
         const hits = groups.find((g) => g.cat === cat)?.hits ?? [];
         page = Math.min(w.page, pageCount(hits.length, SEARCH_PAGE));
-        cards.set(cat, await cardsFor(hits.slice((page - 1) * SEARCH_PAGE, page * SEARCH_PAGE), meta));
+        cards.set(cat, await cardsByDoc(hits.slice((page - 1) * SEARCH_PAGE, page * SEARCH_PAGE).map((h) => h.doc), meta));
       } else {
-        const lists = await Promise.all(groups.map((g) => cardsFor(g.hits.slice(0, GROUP_SHOW), meta)));
+        const lists = await Promise.all(groups.map((g) => cardsByDoc(g.hits.slice(0, GROUP_SHOW).map((h) => h.doc), meta)));
         groups.forEach((g, i) => cards.set(g.cat, lists[i] ?? []));
       }
       if (my !== ticket.current) return;

@@ -96,7 +96,7 @@ describe('검색 계산', () => {
   it('모든 낱말이 든 재료는 사이트 검색의 \'그리고\'와 같다 (가장 드문 낱말로 좁혀 세도)', () => {
     for (const q of ['weather overlay', 'free weather', 'weather maps', '날씨 weather', 'claude api', 'weather']) {
       const { terms } = agentTerms(q, meta);
-      const site = runQuery(terms, get, meta.shards);
+      const site = runQuery(terms, get, meta);
       const agent = agentQuery(terms, get, meta);
       expect(site.loose, q).toBe(false);
       expect(agent.loose, q).toBe(false);

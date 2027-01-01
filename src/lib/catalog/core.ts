@@ -635,15 +635,25 @@ export function sortRanked(list: readonly Ranked[], sort: SortKey): Ranked[] {
   const out = [...list];
   const metricValue = (r: Ranked): number => metricOf(r.item)?.value ?? -1;
   const ord = (r: Ranked): number => r.ord ?? 0;
+  const byPopular = (a: Ranked, b: Ranked): number => b.pop - a.pop || metricValue(b) - metricValue(a) || ord(a) - ord(b) || cmpName(a.item.name, b.item.name) || cmpText(a.item.id, b.item.id);
   if (sort === 'name') out.sort((a, b) => cmpName(a.item.name, b.item.name) || cmpText(a.item.id, b.item.id));
   else if (sort === 'recent') {
     out.sort((a, b) => {
       const x = dateOf(a.item) ?? '';
       const y = dateOf(b.item) ?? '';
+      // 같은 날이면 인기순 그대로 (sortCards와 같은 차례)
       if (x !== y) return x < y ? 1 : -1;
-      return b.pop - a.pop || ord(a) - ord(b) || cmpName(a.item.name, b.item.name);
+      return byPopular(a, b);
     });
-  } else out.sort((a, b) => b.pop - a.pop || metricValue(b) - metricValue(a) || ord(a) - ord(b) || cmpName(a.item.name, b.item.name) || cmpText(a.item.id, b.item.id));
+  } else out.sort(byPopular);
+  return out;
+}
+
+/** 인기순으로 놓인 카드 몇 장을 이름순·최근 갱신순으로 (sortRanked와 같은 차례). 한 쪽에 다 드는 결과는 순서 파일 없이 이것으로 정렬한다 (D167) */
+export function sortCards(cards: readonly Card[], sort: SortKey): Card[] {
+  const out = [...cards];
+  if (sort === 'name') out.sort((a, b) => cmpName(a.name, b.name) || cmpText(a.id, b.id));
+  else if (sort === 'recent') out.sort((a, b) => ((a.updatedAt ?? '') === (b.updatedAt ?? '') ? 0 : (a.updatedAt ?? '') < (b.updatedAt ?? '') ? 1 : -1));
   return out;
 }
 

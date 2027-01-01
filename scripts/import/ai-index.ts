@@ -1,7 +1,8 @@
 // AI 확장 진열대 색인 만들기: data/catalog/ai/*.json을 읽어 소분류별 개수와 출처를 index.json에 적는다.
 // 네트워크를 쓰지 않는다. 실행: node scripts/import/ai-index.ts
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { readSource, sourceEntries } from '../lib/catalog-files.ts';
 import { type CatalogFile, FETCHED_AT, OUT_DIR, ROOT, isMain, sortKeys } from './ai-lib.ts';
 
 export const SUBCATEGORIES: { id: string; nameKo: string; descKo: string }[] = [
@@ -43,8 +44,7 @@ export function buildIndex(files: { file: string; data: CatalogFile }[], fetched
 }
 
 export function main(): IndexFile {
-  const names = readdirSync(OUT_DIR).filter((f) => f.endsWith('.json') && f !== 'index.json').sort();
-  const files = names.map((file) => ({ file, data: JSON.parse(readFileSync(join(OUT_DIR, file), 'utf8')) as CatalogFile }));
+  const files = sourceEntries(OUT_DIR).map((e) => ({ file: e.name, data: readSource<CatalogFile>(OUT_DIR, e) }));
   const dates = files.map((f) => f.data.fetchedAt).sort();
   const index = buildIndex(files, dates[dates.length - 1] ?? FETCHED_AT);
   const path = join(OUT_DIR, 'index.json');

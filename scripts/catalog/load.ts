@@ -9,6 +9,7 @@ import type { ModelsFile } from '../../src/lib/catalog/models.ts';
 import type { Card, CatalogItem, CategoryId, CategoryMeta, DetailRecord, KitData, NavCategory, Row, Shard, SortKey, SourceFile, SubMeta } from '../../src/lib/catalog/types.ts';
 import { CATEGORY_ORDER, SHARDS, isCategoryId } from '../../src/lib/catalog/types.ts';
 import { isKitTheme } from '../../src/lib/kits.ts';
+import { readSource, sourceEntries } from '../lib/catalog-files.ts';
 import { koLineFor } from '../lib/ko-rule.ts';
 import { isGarbled, repairMojibake } from '../lib/text-repair.ts';
 
@@ -121,9 +122,8 @@ export function rawItems(dir: string = DIR): Ranked[] {
   const entries: { raw: CatalogItem; r: Ranked }[] = [];
   for (const cat of CATEGORY_ORDER) {
     const catDir = join(dir, cat);
-    if (!existsSync(catDir)) continue;
-    for (const name of readdirSync(catDir).filter((n) => n.endsWith('.json') && n !== 'index.json').sort()) {
-      const file = readJson<{ items?: CatalogItem[] }>(join(catDir, name));
+    for (const entry of sourceEntries(catDir)) {
+      const file = readSource<{ items?: CatalogItem[] }>(catDir, entry);
       if (!Array.isArray(file.items)) continue;
       for (const raw of file.items) {
         const item = repaired(raw);
@@ -148,8 +148,9 @@ function load(): Loaded {
     const dir = join(DIR, cat);
     const index = readJson<IndexFile>(join(dir, 'index.json'));
     const subs = new Map<string, Ranked[]>(index.subcategories.map((s) => [s.id, []]));
-    for (const name of readdirSync(dir).filter((n) => n.endsWith('.json') && n !== 'index.json').sort()) {
-      const file = readJson<{ source?: { name?: string; url?: string; license?: string }; items?: CatalogItem[] }>(join(dir, name));
+    for (const entry of sourceEntries(dir)) {
+      const name = entry.name;
+      const file = readSource<{ source?: { name?: string; url?: string; license?: string }; items?: CatalogItem[] }>(dir, entry);
       if (!Array.isArray(file.items)) continue; // 가져오기 보조 파일 (예: github-topics-snapshot.json)
       sources.push({ category: cat, file: name, name: file.source?.name ?? name, url: file.source?.url ?? '', license: file.source?.license ?? '', count: file.items.length });
       file.items.forEach((raw) => {

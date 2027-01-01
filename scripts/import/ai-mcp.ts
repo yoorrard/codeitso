@@ -187,7 +187,9 @@ export async function fromOfficialRegistry(): Promise<{ items: Item[]; available
   let cursor: string | undefined;
   let available = 0;
   let pages = 0;
+  const started = Date.now();
   do {
+    if (Date.now() - started > REGISTRY_TIME_MS) throw new Error(`전체 받기가 ${REGISTRY_TIME_MS / 60_000}분을 넘었다 (${available}개까지 받음)`);
     const url = `https://registry.modelcontextprotocol.io/v0.1/servers?limit=100&version=latest${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ''}`;
     const d = await fetchJson<{ servers: RegServer[]; metadata: { nextCursor?: string } }>(url);
     for (const s of d.servers) {
@@ -209,6 +211,22 @@ const REGISTRY_SOURCE: CatalogFile['source'] = {
   license: '공개 등록소 API (게시자가 올린 server.json 메타데이터, 재배포를 위한 공개 API)', note: 'version=latest, status=active만 싣는다',
 };
 const REGISTRY_CUT = '활성(active) 최신판만';
+/**
+ * 공식 등록소에서 싣는 수의 위끝 (D167). 등록소는 누구나 올릴 수 있어 한 달에 4만 개씩 늘고(2026-12), 인기 지표를 주지 않는다.
+ * 위끝이 없으면 언젠가 무료 한도(Cloudflare 정적 파일 2만 개·빌드 메모리 8GB) 어느 하나에 닿아 매일 갱신이 통째로 멈춘다.
+ * 넘으면 가장 오래 고치지 않은 것부터 뺀다. 이 수까지 부풀린 자료로 빌드·성능 예산이 통과하는 것을 확인했다 (docs/DECISIONS.md D167).
+ */
+export const REGISTRY_MAX = 300_000;
+/** 전체 받기에 쓰는 시간의 위끝. 넘으면 지난 자료로 두고(fetchOrKeep) 다른 출처를 마저 받는다. 바뀐 것만 받기(--since)는 다른 날 그대로 돈다 */
+const REGISTRY_TIME_MS = 30 * 60_000;
+
+/** 최근에 고친 순으로 max개까지. 넘지 않으면 그대로 */
+export function newestOf(items: readonly Item[], max: number = REGISTRY_MAX): { items: Item[]; cut: string } {
+  if (items.length <= max) return { items: [...items], cut: REGISTRY_CUT };
+  const date = (it: Item): string => it.metrics?.updatedAt ?? '';
+  const sorted = [...items].sort((a, b) => (date(a) !== date(b) ? (date(a) < date(b) ? 1 : -1) : a.id < b.id ? -1 : 1));
+  return { items: sorted.slice(0, max), cut: `${REGISTRY_CUT}, 최근에 고친 순 ${max.toLocaleString('en-US')}개까지` };
+}
 
 // 공식 등록소에서 since(ISO 시각) 뒤에 바뀐 서버 (상태가 바뀐 것 포함). 등록소 API의 updated_since를 쓴다.
 export async function officialSince(since: string): Promise<RegServer[]> {
@@ -280,7 +298,7 @@ export async function mainSince(): Promise<void> {
     added++;
   }
   log(`  바뀐 서버 ${servers.length}개: 새 ${added} · 고침 ${updated} · 뺌 ${removed} · 앞 출처와 겹쳐 건너뜀 ${skipped}`);
-  writeCatalog({ source: REGISTRY_SOURCE, available: sinceAvailable(prev.available, added, items.size), cut: prev.cut ?? REGISTRY_CUT, items: [...items.values()] });
+  writeCatalog({ source: REGISTRY_SOURCE, available: sinceAvailable(prev.available, added, items.size), ...newestOf([...items.values()]) });
   log(`(받은 날 ${FETCHED_AT})`);
 }
 
@@ -674,7 +692,7 @@ export async function main(): Promise<void> {
 
   const files: Omit<CatalogFile, 'count' | 'fetchedAt'>[] = [
     { source: { id: 'mcp-reference', name: 'MCP Reference Servers', url: 'https://github.com/modelcontextprotocol/servers', kind: KIND, license: 'MIT (저장소 README·패키지 정보)', note: 'metrics.stars = 저장소(모노레포) 스타, metrics.downloads = 서버 꾸러미의 지난 한 주 내려받기(npm 또는 pypistats.org, preview.downloadsOf)' }, available: ref.available, items: r1 ?? [] },
-    { source: REGISTRY_SOURCE, available: off.available, cut: REGISTRY_CUT, items: r2 ?? [] },
+    { source: REGISTRY_SOURCE, available: off.available, ...newestOf(r2 ?? []) },
     { source: { id: 'mcp-github', name: 'GitHub MCP Registry', url: 'https://github.com/mcp', kind: KIND, license: '공개 API (api.mcp.github.com) 메타데이터, 원문은 각 저장소 라이선스' }, available: ghr.available, items: r3 ?? [] },
     { source: { id: 'mcp-docker', name: 'Docker MCP Catalog', url: 'https://github.com/docker/mcp-registry', kind: KIND, license: 'MIT (docker/mcp-registry)' }, available: dock.available, cut: '보관(Archived) 표시 서버 제외', items: r4 ?? [] },
     { source: { id: 'mcp-toolhive', name: 'ToolHive Registry', url: 'https://github.com/stacklok/toolhive-registry', kind: KIND, license: 'Apache-2.0' }, available: tool.available, items: r5 ?? [] },

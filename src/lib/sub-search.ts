@@ -32,6 +32,21 @@ async function positions(cat: string, sub: string): Promise<Map<number, number>>
   return map;
 }
 
+const reversed = new Map<string, Int32Array>();
+
+/** 소분류 인기순 자리 → 검색 문서 번호와 검색 메타. 흩어진 카드를 작은 블록에서 꺼낼 때 쓴다 (D167) */
+export async function docsInSub(cat: string, sub: string): Promise<{ meta: SearchMeta; docs: Int32Array }> {
+  const url = searchSubPath(cat, sub);
+  const [meta, posOf] = await Promise.all([cached(metaFiles, FILES.searchMeta), positions(cat, sub)]);
+  let docs = reversed.get(url);
+  if (!docs) {
+    docs = new Int32Array((await cached(subFiles, url)).total).fill(-1);
+    for (const [doc, pos] of posOf) docs[pos] = doc;
+    reversed.set(url, docs);
+  }
+  return { meta, docs };
+}
+
 export interface SubSearch {
   /** 점수 높은 순 → 인기순 */
   hits: PosHit[];
@@ -45,7 +60,7 @@ export async function findInSub(q: string, cat: string, sub: string): Promise<Su
   const terms = queryTerms(q, synonymMap(meta.syn), new Set(meta.common));
   if (terms.length === 0) return { hits: [], loose: false };
   const loaded = new Map<number, TokenShard>();
-  await Promise.all(shardsFor(terms, meta.shards).map(async (n) => loaded.set(n, await cached(shardFiles, searchShardPath(n)))));
-  const res = runQuery(terms, (n) => loaded.get(n), meta.shards, (doc) => posOf.has(doc));
+  await Promise.all(shardsFor(terms, meta).map(async (n) => loaded.set(n, await cached(shardFiles, searchShardPath(n)))));
+  const res = runQuery(terms, (n) => loaded.get(n), meta, (doc) => posOf.has(doc));
   return { hits: hitsInSub(res.hits, posOf), loose: res.loose };
 }

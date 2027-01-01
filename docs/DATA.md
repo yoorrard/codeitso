@@ -8,6 +8,7 @@
 |---|---|
 | `data/catalog/<대분류>/index.json` | 대분류 이름(`nameKo`), 받은 날, 소분류 목록(id·이름·설명·출처별 개수), 뺀 출처와 이유(`rejected`) |
 | `data/catalog/<대분류>/<출처>.json` | `{ source, fetchedAt, count, available?, cut?, note?, items[] }`. `source.license`는 이 목록을 실어도 되는 이유, `cut`은 너무 큰 출처의 상위 기준 |
+| `data/catalog/ai/<출처>.<k>.json` | 상품이 2만 개를 넘는 출처를 나눈 파일 (D167, 지금은 공식 MCP 등록소 8개). 저마다 위와 같은 모양이고, 상품은 id 해시로 늘 같은 파일에 있다. `scripts/import/ai-lib.ts` `writeCatalog`가 나누고 `scripts/lib/catalog-files.ts`가 하나로 합쳐 읽는다. GitHub가 100MB 넘는 파일을 받지 않기 때문이다 |
 | `data/glossary.json` | 어려운 말 풀이·용어 사전 (216개, D141에 AI API 요금 말 9개) |
 | `data/kits.json` | 스타터 키트 (홈에서 한 번에 담는 재료 묶음 4개, 손으로 고른 진열대 id). 키트 id는 `src/lib/kits.ts` `KIT_IDS`(집계 구간)와 같아야 하고, 진열대에 없는 id가 있으면 진열대 빌드가 멈춘다 (`tests/lib/kits.test.ts`). 자료를 다시 받아 재료가 빠지면 여기를 고친다 |
 | `data/catalog-media/readme-images.json` | 저장소 README의 첫 그림 (v5.1 D126): `images`(상품 id → 그림 주소), `stills`(그림이 GIF일 때 카드에 쓸 멈춘 그림), `none`(README에 쓸 그림이 없던 id), `fetchedAt`. `npm run import:media`(`scripts/import/media-readme.ts`, 처음 약 6분, 다음부터는 새 상품만, `--refresh`면 모두)가 쓴다. 진열대 빌드가 미리 보기 자료에 `readmeImage`·`readmeStill`로 붙인다 |

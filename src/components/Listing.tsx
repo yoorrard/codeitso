@@ -117,12 +117,13 @@ async function facetIndex(cat: string, sub: string): Promise<FacetIndex> {
 
 /**
  * 한 쪽의 카드. 보통은 정렬 순위가 든 목록 묶음(480장)에서 꺼내고, 큰 소분류에서 결과가 여러 묶음에 흩어졌으면
- * 더 작은 결과 카드 블록(100장)에서 꺼내는 쪽이 적게 받는지 견줘 고른다 (D167: MCP 안 검색 한 쪽 1.4MB → 0.4MB)
+ * 더 작은 결과 카드 블록(100장)에서 꺼내는 쪽이 적게 받는지 견줘 고른다 (D167: MCP 안 검색 한 쪽 1.4MB → 0.4MB).
+ * 블록은 무거운 아이콘·패턴 견본을 머리글자로 줄여 담으므로(searchCard) 그런 상품이 있는 디자인은 늘 목록 묶음에서 꺼낸다
  */
 async function cardsOf(cat: string, sub: string, sort: SortKey, spots: readonly Spot[]): Promise<Card[]> {
   const per = CHUNK_PAGES * PAGE_SIZE;
   const chunks = new Set(spots.map((s) => Math.floor(s.rank / per))).size;
-  if (chunks > 2) {
+  if (chunks > 2 && cat !== 'design') {
     const { meta, docs } = await docsInSub(cat, sub);
     const at = spots.map((s) => docs[s.pos] ?? -1);
     if (!at.includes(-1) && blockCount(at, meta) * meta.block < chunks * per) return cardsByDoc(at, meta);

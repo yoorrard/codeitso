@@ -22,10 +22,10 @@ export type SortKey = (typeof SORTS)[number];
 export const PAGE_SIZE = 60;
 /** 목록 자료 파일 하나에 담는 쪽 수 (D103): 8쪽 = 카드 480장. 파일 수를 줄이고, 이웃 쪽은 다시 받지 않는다 */
 export const CHUNK_PAGES = 8;
-/** 상세 자료 조각 수 (D103): id 해시로 나눈다. 조각 하나 평균 상품 약 130개 (상세 하나를 열 때 받는 양) */
-export const SHARDS = 1024;
-/** 진열대 빌드가 만드는 JSON 파일 수 한도 (D103). Cloudflare Workers 정적 파일은 한 판 2만 개까지라 그 4분의 1 아래로 */
-export const MAX_CATALOG_FILES = 5000;
+/** 상세 자료 조각 수 (D103·D165): id 해시로 나눈다. 상품 22만 개에서 조각 하나 평균 약 110개 (상세 하나를 열 때 받는 양) */
+export const SHARDS = 2048;
+/** 진열대 빌드가 만드는 JSON 파일 수 한도 (D103·D165). Cloudflare Workers 정적 파일은 한 판 2만 개까지라 그 40% 아래로 */
+export const MAX_CATALOG_FILES = 8000;
 /** 관련 상품 수 */
 export const RELATED_MAX = 6;
 

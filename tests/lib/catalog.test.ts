@@ -357,7 +357,7 @@ describe('실제 자료 (data/catalog/**)', { timeout: 120_000 }, () => {
     expect(sample?.rel.length).toBeGreaterThan(0);
   });
 
-  it('배포 파일 수가 5천 개 아래다 (Cloudflare 한 판 2만 개, D103·D114·D115): 목록 묶음 + 상세 조각 + 검색 + 거르기 + 쪽 + 정적 파일', () => {
+  it('배포 파일 수가 8천 개 아래다 (Cloudflare 한 판 2만 개, D103·D114·D115·D165): 목록 묶음 + 상세 조각 + 검색 + 거르기 + 쪽 + 정적 파일', () => {
     let listFiles = 0;
     for (const c of categories()) for (const s of c.subcategories) listFiles += chunkCount(s.count) * SORTS.length;
     const subs = categories().reduce((n, c) => n + c.subcategories.length, 0);

@@ -462,9 +462,13 @@ async function importCharts(): Promise<void> {
   }
   const d3 = await npmLatest('d3-scale-chromatic');
   const d3Meta = await siteMeta('https://d3js.org/d3-scale-chromatic');
+  // 3.1.1부터 npm 꾸러미에 src/가 없고 dist 묶음만 있다(2026-12, 옛 src/ 파일을 찾다 404로 색 전체가 멈췄다).
+  // 묶음의 `var 이름 = colors("…")`·`var 이름 = ramp(colors("…"))`를 읽는다. 옛 판 묶음도 같은 모양이다
+  const bundle = await npmFile('d3-scale-chromatic', d3.version, 'dist/d3-scale-chromatic.mjs');
+  const d3Hex = (name: string, ramp = false): string | undefined =>
+    bundle.match(new RegExp(`var ${name} = ${ramp ? 'ramp\\(' : ''}colors\\("([0-9a-f]+)"\\)`, 'i'))?.[1];
   for (const name of ['category10', 'Tableau10', 'observable10']) {
-    const src = await npmFile('d3-scale-chromatic', d3.version, `src/categorical/${name}.js`).catch(() => '');
-    const hex = src.match(/colors\("([0-9a-f]+)"\)/i)?.[1];
+    const hex = d3Hex(name);
     if (!hex) continue;
     items.push(makeItem({
       id: `chart-colors:d3-${slugify(name)}`,
@@ -479,11 +483,12 @@ async function importCharts(): Promise<void> {
       use: { install: 'npm install d3-scale-chromatic', snippet: `import { scheme${name[0]?.toUpperCase()}${name.slice(1)} } from 'd3-scale-chromatic';`, docs: 'https://d3js.org/d3-scale-chromatic/categorical' },
     }));
   }
-  const viridis = await npmFile('d3-scale-chromatic', d3.version, 'src/sequential-multi/viridis.js');
   const ramps: [string, string][] = [];
-  const first = viridis.match(/export default ramp\(colors\("([0-9a-f]+)"\)\)/i)?.[1];
-  if (first) ramps.push(['viridis', first]);
-  for (const m of viridis.matchAll(/export var (\w+) = ramp\(colors\("([0-9a-f]+)"\)\)/gi)) ramps.push([m[1] as string, m[2] as string]);
+  for (const name of ['viridis', 'magma', 'inferno', 'plasma']) {
+    const hex = d3Hex(name, true);
+    if (hex) ramps.push([name, hex]);
+  }
+  if (ramps.length === 0) throw new Error('d3-scale-chromatic 묶음에서 viridis 색을 찾지 못했다 (묶음 모양이 바뀌었다)');
   for (const [name, hex] of ramps) {
     const all = (hex.match(/.{6}/g) ?? []).map((c) => `#${c}`);
     const stops = Array.from({ length: 11 }, (_, i) => all[Math.round((i * (all.length - 1)) / 10)] as string);

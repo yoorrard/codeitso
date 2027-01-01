@@ -5,6 +5,7 @@
 // - Codeberg: Gitea 공개 API /api/v1/repos/search?sort=stars. 전체 45만 개라 별 CODEBERG_MIN_STARS개 이상만 (정렬된 목록을 기준 밑에서 멈춘다).
 // 소분류는 설명·주제 낱말로 고른다.
 import { type Item, type OssKind, cached, cleanLicense, fetchJson, isAdult, main, makeId, makeItem, sleep, summaryOf, tagify, toDate, writeCatalog } from './oss-lib.ts';
+import { KEPT_MARK } from '../lib/refresh-plan.ts';
 
 export const GITLAB_MIN_STARS = 20;
 export const CODEBERG_MIN_STARS = 50;
@@ -143,8 +144,14 @@ async function codeberg(): Promise<void> {
   }, items);
 }
 
+// 한 곳이 막혀도 다른 곳은 받는다. 막힌 곳은 지난 자료 그대로 두고 실행 기록에 남긴다(refresh-all이 경고로 올린다, D164·D166).
+// 2026-12부터 Codeberg가 데이터센터 IP(GitHub Actions 포함)를 막는다("Your IP address has been blocked", HTTP 429). 막기를 피해 가지 않는다
+async function orKeep(id: string, run: () => Promise<void>): Promise<void> {
+  await run().catch((err: unknown) => console.log(`${KEPT_MARK} ${id} — ${err instanceof Error ? err.message : String(err)}`));
+}
+
 main(async () => {
   const only = process.argv[2];
-  if (!only || only === 'gitlab') await gitlab();
-  if (!only || only === 'codeberg') await codeberg();
+  if (!only || only === 'gitlab') await orKeep('gitlab', gitlab);
+  if (!only || only === 'codeberg') await orKeep('codeberg', codeberg);
 });

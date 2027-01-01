@@ -5,7 +5,7 @@
 // 실행: node scripts/import/ai-mcp.ts          모든 출처를 끝까지 (월요일, 약 25분)
 //       node scripts/import/ai-mcp.ts --since  공식 등록소에서 바뀐 서버만 받아 mcp-registry.json을 고친다 (다른 날, 약 1분, D143)
 import {
-  type Item, type Preview, type CatalogFile, CATEGORY, checkout, cloneRepo, dedupeAcross, dedupeKey, ensureProxy, fetchJson,
+  type Item, type Preview, type CatalogFile, CATEGORY, checkout, cloneRepo, dedupeAcross, dedupeKey, ensureProxy, fetchJson, fetchOrKeep, freshFiles,
   FETCHED_AT, githubSlug, isMain, isoDate, log, makeItem, mapLimit, parseYaml, readCatalog, readRepoFile, repoMeta, repoTreeUrl, slugify, str, strList, textKey, writeCatalog, type Yaml,
 } from './ai-lib.ts';
 import { AITMPL_LICENSE, aitmplItems } from './ai-aitmpl.ts';
@@ -625,18 +625,25 @@ export async function withRepoStars(items: Item[]): Promise<number> {
 // ---------- 모으기 ----------
 
 export async function main(): Promise<void> {
-  const ref = await fromReference();
-  const off = await fromOfficialRegistry();
-  const ghr = await fromGithubRegistry();
-  const dock = await fromDocker();
-  const tool = await fromToolhive();
-  const mcpm = await fromMcpm();
-  const smith = await fromSmithery();
-  const remote = await fromRemoteList();
-  const awe = await fromAwesome();
-  const wong = await fromWong2();
+  // 출처마다 따로 받는다: 하나가 막혀도(예: 2026-12 GitHub MCP 등록소가 다음 쪽 cursor에 400) 나머지는 새로 받고,
+  // 막힌 출처는 지난 자료 그대로 (D164·D166)
+  const ref = await fetchOrKeep('mcp-reference', fromReference);
+  const off = await fetchOrKeep('mcp-registry', fromOfficialRegistry);
+  const ghr = await fetchOrKeep('mcp-github', fromGithubRegistry);
+  const dock = await fetchOrKeep('mcp-docker', fromDocker);
+  const tool = await fetchOrKeep('mcp-toolhive', fromToolhive);
+  const mcpm = await fetchOrKeep('mcp-mcpm', fromMcpm);
+  let smithExposed = 0;
+  const smith = await fetchOrKeep('mcp-smithery', async () => {
+    const r = await fromSmithery();
+    smithExposed = r.exposed;
+    return r;
+  });
+  const remote = await fetchOrKeep('mcp-remote', fromRemoteList);
+  const awe = await fetchOrKeep('mcp-awesome', fromAwesome);
+  const wong = await fetchOrKeep('mcp-wong2', fromWong2);
 
-  const tmpl = await aitmplItems('mcps', KIND, 'mcp-aitmpl', 'mcp');
+  const tmpl = await fetchOrKeep('mcp-aitmpl', () => aitmplItems('mcps', KIND, 'mcp-aitmpl', 'mcp'));
   const keyOf = (keys?: Map<string, string>) => (it: Item): (string | undefined)[] => [keys?.get(it.id) ?? dedupeKey(
     it.url.includes('github.com') ? it.url : (it.preview?.repo as string | undefined) ?? it.url,
     // github.com/a/b/tree/<branch>/<path> 꼴이면 하위 경로까지 본다
@@ -672,15 +679,21 @@ export async function main(): Promise<void> {
     { source: { id: 'mcp-docker', name: 'Docker MCP Catalog', url: 'https://github.com/docker/mcp-registry', kind: KIND, license: 'MIT (docker/mcp-registry)' }, available: dock.available, cut: '보관(Archived) 표시 서버 제외', items: r4 ?? [] },
     { source: { id: 'mcp-toolhive', name: 'ToolHive Registry', url: 'https://github.com/stacklok/toolhive-registry', kind: KIND, license: 'Apache-2.0' }, available: tool.available, items: r5 ?? [] },
     { source: { id: 'mcp-mcpm', name: 'MCPM registry', url: 'https://github.com/pathintegral-institute/mcpm.sh', kind: KIND, license: 'MIT' }, available: mcpm.available, items: r7 ?? [] },
-    { source: { id: 'mcp-smithery', name: 'Smithery', url: 'https://smithery.ai', kind: KIND, license: '공개 등록소 API (registry.smithery.ai) 메타데이터', note: `등록 ${smith.available}개 중 API가 사용량 순 상위 ${smith.exposed}개만 내준다. preview.useCount = Smithery에서 부른 횟수(인기순에는 쓰지 않음). metrics.stars = 저장소 스타(GitHub, 없으면 repos.ecosyste.ms)` }, available: smith.available, cut: `API가 내주는 사용량 순 상위 ${smith.exposed}개`, items: r8 ?? [] },
+    { source: { id: 'mcp-smithery', name: 'Smithery', url: 'https://smithery.ai', kind: KIND, license: '공개 등록소 API (registry.smithery.ai) 메타데이터', note: `등록 ${smith.available}개 중 API가 사용량 순 상위 ${smithExposed}개만 내준다. preview.useCount = Smithery에서 부른 횟수(인기순에는 쓰지 않음). metrics.stars = 저장소 스타(GitHub, 없으면 repos.ecosyste.ms)` }, available: smith.available, cut: `API가 내주는 사용량 순 상위 ${smithExposed}개`, items: r8 ?? [] },
     { source: { id: 'mcp-remote', name: 'Awesome Remote MCP Servers', url: 'https://github.com/jaw9c/awesome-remote-mcp-servers', kind: KIND, license: 'MIT' }, available: remote.available, items: r9b },
     { source: { id: 'mcp-awesome', name: 'awesome-mcp-servers', url: 'https://github.com/punkpeye/awesome-mcp-servers', kind: KIND, license: 'MIT' }, available: awe.available, items: r10 ?? [] },
     { source: { id: 'mcp-wong2', name: 'mcpservers.org (awesome-mcp-servers)', url: 'https://github.com/wong2/awesome-mcp-servers', kind: KIND, license: 'MIT' }, available: wong.available, items: r11 ?? [] },
     { source: { id: 'mcp-aitmpl', name: 'Claude Code Templates (MCP)', url: 'https://www.aitmpl.com', kind: KIND, license: AITMPL_LICENSE }, available: tmpl.available, items: r12 ?? [] },
   ];
-  const curated = files.filter((f) => f.source.id !== 'mcp-registry').flatMap((f) => f.items);
+  const got = {
+    'mcp-reference': ref, 'mcp-registry': off, 'mcp-github': ghr, 'mcp-docker': dock, 'mcp-toolhive': tool, 'mcp-mcpm': mcpm,
+    'mcp-smithery': smith, 'mcp-remote': remote, 'mcp-awesome': awe, 'mcp-wong2': wong, 'mcp-aitmpl': tmpl,
+  };
+  const fresh = freshFiles(files, got);
+  // 지난 자료로 둔 출처는 파일을 다시 쓰지 않으므로 스타도 다시 붙이지 않는다
+  const curated = fresh.filter((f) => f.source.id !== 'mcp-registry').flatMap((f) => f.items);
   log(`· 저장소 스타 붙이기: ${await withRepoStars(curated)}개`);
-  for (const f of files) {
+  for (const f of fresh) {
     f.items.forEach((it) => { it.category = CATEGORY; });
     writeCatalog(f);
   }

@@ -4,7 +4,7 @@
 // 출처: Iconify API(모든 공개 묶음 + 묶음마다 대표 아이콘 8개의 SVG 본문), npm 내려받기 수(@iconify-json/*),
 // svgl API(브랜드 로고 전체), Iconify 밖 아이콘 묶음(손으로 고름, design-icons-extra 부분).
 import {
-  type Item, CURATED_AT, fetchJson, fetchRaw, main, makeItem, mapLimit, npmMonthlyDownloads, progress, repoMeta, siteMeta, siteSummary, slugify, writeCatalog,
+  type Item, CURATED_AT, fetchJson, fetchRaw, main, makeItem, mapLimit, npmMonthlyDownloads, progress, readCatalog, repoMeta, siteMeta, siteSummary, slugify, writeCatalog,
 } from './design-lib.ts';
 import { cruxList, npmDownloads, siteRankNote, withSiteRank } from './signals.ts';
 
@@ -59,10 +59,17 @@ async function importIconify(): Promise<void> {
   const visible = prefixes.filter((p) => !all[p]?.hidden);
   console.log(`  묶음 ${prefixes.length}개 (숨김 ${hidden.length}개는 뺀다: Iconify가 목록에서 감춘 옛 묶음)`);
   const official = await npmDownloads(Object.values(OFFICIAL_ICON_PACKAGES), 'last-month');
+  // 아이콘 수가 지난번과 같은 묶음은 대표 아이콘도 지난 것을 그대로 쓴다 (D166).
+  // Iconify가 GitHub Actions에 한 시간짜리 429를 자주 주어, 묶음마다 두 번씩 묻다 매주 50분 한도를 넘겼다. 바뀐 묶음만 묻는다
+  const before = new Map((readCatalog('iconify')?.items ?? []).map((it) => [String(it.preview?.prefix ?? ''), it.preview]));
   let done = 0;
+  let reused = 0;
   const rows = await mapLimit(visible, 3, async (prefix) => {
     const info = all[prefix] as IconifyInfo;
-    const coll = await iconifyJson<IconifyCollection>(`/collection?prefix=${prefix}`).catch(() => ({}) as IconifyCollection);
+    const old = before.get(prefix);
+    const oldIcons = old && old.total === info.total && Array.isArray(old.icons) && old.icons.length > 0 ? (old.icons as { name: string; body: string; width?: number; height?: number }[]) : undefined;
+    if (oldIcons) reused += 1;
+    const coll = oldIcons ? ({} as IconifyCollection) : await iconifyJson<IconifyCollection>(`/collection?prefix=${prefix}`).catch(() => ({}) as IconifyCollection);
     const pool = [
       ...(info.samples ?? []),
       ...(coll.uncategorized ?? []),
@@ -70,11 +77,11 @@ async function importIconify(): Promise<void> {
     ];
     const hiddenSet = new Set(coll.hidden ?? []);
     const names = [...new Set(pool)].filter((n) => !hiddenSet.has(n)).slice(0, 40);
-    const data = names.length
+    const data = !oldIcons && names.length
       ? await iconifyJson<IconifyIcons>(`/${prefix}.json?icons=${names.join(',')}`).catch(() => undefined)
       : undefined;
-    const picked: { name: string; body: string; width?: number; height?: number }[] = [];
-    for (const n of names) {
+    const picked: { name: string; body: string; width?: number; height?: number }[] = oldIcons ? [...oldIcons] : [];
+    for (const n of oldIcons ? [] : names) {
       if (picked.length >= SAMPLE_COUNT) break;
       const ic = data?.icons[n];
       if (!ic || ic.body.length > MAX_BODY) continue;
@@ -96,8 +103,11 @@ async function importIconify(): Promise<void> {
     const downloadsOf = officialDownloads !== undefined ? `npm:${pkg}` : iconifyDownloads !== undefined ? `npm:@iconify-json/${prefix}` : undefined;
     if (picked.length < SAMPLE_COUNT) console.log(`  · ${prefix}: 대표 아이콘 ${picked.length}개`);
     progress('묶음', ++done, visible.length);
-    return { prefix, info, picked, width: data?.width ?? 16, height: data?.height ?? 16, downloads, downloadsOf, repo };
+    const width = oldIcons ? Number(old?.width ?? 16) : data?.width ?? 16;
+    const height = oldIcons ? Number(old?.height ?? 16) : data?.height ?? 16;
+    return { prefix, info, picked, width, height, downloads, downloadsOf, repo };
   });
+  console.log(`  대표 아이콘: 지난 것 그대로 ${reused}개, 새로 받은 묶음 ${visible.length - reused}개`);
 
   const items: Item[] = rows.map(({ prefix, info, picked, width, height, downloads, downloadsOf, repo }) => {
     const cat = info.category ?? 'Other';

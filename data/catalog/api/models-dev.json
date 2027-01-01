@@ -1416,7 +1416,7 @@
       "name": "AMD Token Factory (China)",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "AMD Token Factory (China): 13 models listed on models.dev (newest: Qwen4 35B-A3B, Hy4 flash, DeepSeek V4.1 Flash).",
+      "summary": "AMD Token Factory (China): 12 models listed on models.dev (newest: Hy4.1 flash, Qwen4 35B-A3B, DeepSeek V4.1 Flash).",
       "url": "https://developer.amd.com.cn/radeon/tokenfactory",
       "source": {
         "name": "models.dev",
@@ -1438,18 +1438,18 @@
           "AMD_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 13,
+        "modelCount": 12,
         "models": [
+          "Hy4.1 flash",
           "Qwen4 35B-A3B",
-          "Hy4 flash",
           "DeepSeek V4.1 Flash",
           "MiniCPM-V 4.7 35B-A3B",
           "MiniCPM-V 4.7 1B",
           "MiMo-V2.6-Flash",
           "MiniCPM5-2B",
-          "DeepSeek V4 Flash Vision Exp"
+          "Qwen3.8 Flash Next"
         ],
-        "openWeightModels": 13,
+        "openWeightModels": 12,
         "outputs": [
           "text"
         ],
@@ -1460,7 +1460,7 @@
         "snippet": "AMD_API_KEY=",
         "docs": "https://developer.amd.com.cn/radeon/tokenfactory"
       },
-      "fetchedAt": "2026-12-17",
+      "fetchedAt": "2027-01-01",
       "metrics": {
         "siteRank": 500000
       }
@@ -2321,7 +2321,7 @@
       "name": "Bothub",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Текстовые, графические, видео-, аудиомодели и эмбеддинги в одном сервисе.",
+      "summary": "Bothub: 8 models listed on models.dev (newest: Muse Spark 1.3 Contributor, GLM-5.3-Flash, DeepSeek V4 Pro 0813).",
       "url": "https://bothub.ru/models",
       "source": {
         "name": "models.dev",
@@ -2357,14 +2357,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "official page meta description"
+        "summarySource": "models.dev data"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "BOTHUB_API_KEY=",
         "docs": "https://bothub.ru/models"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:boundless",
@@ -3371,7 +3371,7 @@
       "name": "Cortecs",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "Cortecs: 116 models listed on models.dev (newest: Hy4.1 flash, Orion Plus 27.1, DeepSeek V4.1 Flash 1214).",
+      "summary": "Cortecs: 117 models listed on models.dev (newest: Hy4.1 flash, Kimi K3.2 Flash, Orion Plus 27.1).",
       "url": "https://api.cortecs.ai/v1/models",
       "source": {
         "name": "models.dev",
@@ -3392,16 +3392,16 @@
           "CORTECS_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 116,
+        "modelCount": 117,
         "models": [
           "Hy4.1 flash",
+          "Kimi K3.2 Flash",
           "Orion Plus 27.1",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Qwen4 35B-A3B",
           "Ergo 1.0",
-          "Bienenelfe 1.1",
-          "GLM-5.4"
+          "Bienenelfe 1.1"
         ],
         "openWeightModels": 59,
         "outputs": [
@@ -3637,7 +3637,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 414090
+        "downloads": 407904
       },
       "tags": [
         "ai",
@@ -3655,7 +3655,7 @@
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://docs.deepinfra.com/account/rate-limits",
-        "modelCount": 82,
+        "modelCount": 79,
         "models": [
           "Ling 3.3 Flash",
           "Hy4.1 flash",
@@ -3666,7 +3666,7 @@
           "GLM-5.4",
           "Inkling 2 Mini"
         ],
-        "openWeightModels": 75,
+        "openWeightModels": 72,
         "outputs": [
           "text"
         ],
@@ -5313,9 +5313,6 @@
         "name": "models.dev",
         "url": "https://models.dev"
       },
-      "metrics": {
-        "downloads": 2431023
-      },
       "tags": [
         "ai",
         "inference",
@@ -5326,7 +5323,6 @@
         "type": "api",
         "aiSdk": "@ai-sdk/groq",
         "auth": "apiKey",
-        "downloadsOf": "npm:@ai-sdk/groq",
         "env": [
           "GROQ_API_KEY"
         ],
@@ -5358,7 +5354,10 @@
         "snippet": "GROQ_API_KEY=",
         "docs": "https://console.groq.com/docs"
       },
-      "fetchedAt": "2027-01-01"
+      "fetchedAt": "2027-01-01",
+      "metrics": {
+        "siteRank": 500000
+      }
     },
     {
       "id": "models-dev:helicone",
@@ -5662,7 +5661,7 @@
       "name": "Hubris",
       "kind": "ai-inference",
       "category": "api",
-      "summary": "600+ LLM через единый OpenAI-совместимый API. Цены в рублях.",
+      "summary": "Hubris: 16 models listed on models.dev (newest: Claude Fable 5.2, Claude Haiku 5.5, Claude Sonnet 5.5).",
       "url": "https://hubris.pro/models",
       "source": {
         "name": "models.dev",
@@ -5697,14 +5696,14 @@
         "outputs": [
           "text"
         ],
-        "summarySource": "official page meta description"
+        "summarySource": "models.dev data"
       },
       "use": {
         "install": "npm install @ai-sdk/openai-compatible",
         "snippet": "HUBRIS_API_KEY=",
         "docs": "https://hubris.pro/models"
       },
-      "fetchedAt": "2026-12-01"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:huggingface",
@@ -5720,7 +5719,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 579125
+        "downloads": 605065
       },
       "tags": [
         "ai",
@@ -5738,7 +5737,7 @@
           "HF_TOKEN"
         ],
         "keyServerSide": true,
-        "modelCount": 111,
+        "modelCount": 110,
         "models": [
           "Hy4.1 flash",
           "INTELLECT-4",
@@ -5749,7 +5748,7 @@
           "Qwen4 35B-A3B",
           "Ergo 1.0"
         ],
-        "openWeightModels": 111,
+        "openWeightModels": 110,
         "outputs": [
           "text"
         ],
@@ -5920,7 +5919,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 48
+        "downloads": 43
       },
       "tags": [
         "ai",
@@ -6966,18 +6965,18 @@
           "KILO_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 477,
+        "modelCount": 479,
         "models": [
+          "River: River-1 Base (new)",
           "Tencent: Hy4.1 flash",
           "Tencent: Hy4.1 flash (TEE)",
-          "MoonshotAI: Kimi K3.2 Flash (new)",
+          "MoonshotAI: Kimi K3.2 Flash",
           "Anthropic: Claude Opus 5.6",
           "Anthropic: Claude Sonnet 5.6",
           "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast",
-          "Subquadratic: SubQ Savant 1.5",
-          "Prime Intellect: INTELLECT-4"
+          "Subquadratic: SubQ Savant 1.5"
         ],
-        "openWeightModels": 193,
+        "openWeightModels": 194,
         "outputs": [
           "audio",
           "image",
@@ -7453,16 +7452,16 @@
           "KUNAVO_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 23,
+        "modelCount": 26,
         "models": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "GPT-6.3 Astra",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
           "Claude Fable 5.2",
           "GPT-6.1 Terra",
-          "Claude Haiku 5.5",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5"
+          "Claude Haiku 5.5"
         ],
         "outputs": [
           "text"
@@ -7474,7 +7473,7 @@
         "snippet": "KUNAVO_API_KEY=",
         "docs": "https://kunavo.com/docs/quickstart?utm_source=models.dev&utm_medium=directory"
       },
-      "fetchedAt": "2026-12-09"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:liquid",
@@ -7605,7 +7604,7 @@
           "LLMGATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 246,
+        "modelCount": 244,
         "models": [
           "Ling 3.3 Flash",
           "Hy4.1 Flash",
@@ -7616,7 +7615,7 @@
           "INTELLECT-4",
           "Muse Glimmer 1.5"
         ],
-        "openWeightModels": 103,
+        "openWeightModels": 101,
         "outputs": [
           "image",
           "text"
@@ -7657,7 +7656,7 @@
           "LLMGATEWAY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 592,
+        "modelCount": 588,
         "models": [
           "Ling 3.3 Flash (DeepInfra)",
           "Hy4.1 Flash (DeepInfra)",
@@ -7668,7 +7667,7 @@
           "Claude Opus 5.6 (AWS Bedrock)",
           "Claude Opus 5.6 (Anthropic)"
         ],
-        "openWeightModels": 314,
+        "openWeightModels": 311,
         "outputs": [
           "image",
           "text"
@@ -9364,7 +9363,7 @@
           "NANO_GPT_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 611,
+        "modelCount": 608,
         "models": [
           "Doubao Seed 2.1 Pro",
           "Qwen4 35B A3B FP8 Abliterated",
@@ -9375,7 +9374,7 @@
           "Inkling 2 Mini Uncensored (non-TEE)",
           "Inkling 2 Small Uncensored"
         ],
-        "openWeightModels": 331,
+        "openWeightModels": 329,
         "outputs": [
           "image",
           "text"
@@ -9674,7 +9673,6 @@
         "models": [
           "Cyber v1"
         ],
-        "openWeightModels": 1,
         "outputs": [
           "text"
         ],
@@ -9685,7 +9683,7 @@
         "snippet": "NODECODE_API_KEY=",
         "docs": "https://nodecode.ai/docs/cyber"
       },
-      "fetchedAt": "2026-12-23"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:nokeep",
@@ -10162,7 +10160,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 24384358
+        "downloads": 58542678
       },
       "tags": [
         "ai",
@@ -10174,7 +10172,7 @@
         "type": "api",
         "aiSdk": "@ai-sdk/openai",
         "auth": "apiKey",
-        "downloadsOf": "npm:@ai-sdk/openai",
+        "downloadsOf": "npm:openai",
         "env": [
           "OPENAI_API_KEY"
         ],
@@ -10205,7 +10203,7 @@
         "snippet": "OPENAI_API_KEY=",
         "docs": "https://platform.openai.com/docs"
       },
-      "fetchedAt": "2026-12-27"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:opencode",
@@ -10372,7 +10370,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 4403122
+        "downloads": 4277185
       },
       "tags": [
         "ai",
@@ -10396,18 +10394,18 @@
         "keyServerSide": true,
         "limitsCheckedAt": "2026-10-20",
         "limitsUrl": "https://openrouter.ai/docs/api_reference/limits",
-        "modelCount": 383,
+        "modelCount": 384,
         "models": [
+          "River-1 Base",
           "Hy4.1 flash",
           "Hy4.1 flash (TEE)",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "SubQ Savant 1.5",
-          "INTELLECT-4",
-          "INTELLECT-4 (free)"
+          "INTELLECT-4"
         ],
-        "openWeightModels": 179,
+        "openWeightModels": 180,
         "outputs": [
           "audio",
           "image",
@@ -10769,7 +10767,7 @@
       "name": "Perplexity",
       "kind": "ai-llm",
       "category": "api",
-      "summary": "Build with the best AI answer engine API, created by Perplexity. Power your products with the fastest, cheapest offering out there. Delivering unparalleled real-time, web-wide research and Q&A capabilities. Get started in minutes.",
+      "summary": "Perplexity API Platform - build with the Orchestrator, Agent, Search, Embeddings, Decisions, Monitor, and Context APIs. Real-time, web-wide research and Q&A capabilities for your products.",
       "summaryKo": "웹 검색을 곁들여 답하는 Perplexity Sonar API",
       "written": "codeshopper",
       "url": "https://www.perplexity.ai/api-platform",
@@ -10778,7 +10776,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1575674
+        "downloads": 1583414
       },
       "tags": [
         "ai",
@@ -11473,7 +11471,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 2400
+        "downloads": 1784
       },
       "tags": [
         "ai",
@@ -11727,16 +11725,16 @@
           "REQUESTY_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 242,
+        "modelCount": 214,
         "models": [
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Opus 5.6 (EU)",
-          "Claude Opus 5.6 (Vertex)",
           "Claude Sonnet 5.6",
           "Claude Sonnet 5.6 (EU)",
-          "Claude Sonnet 5.6 (Vertex)",
-          "DeepSeek V4.1 Flash 1214"
+          "DeepSeek V4.1 Flash 1214",
+          "DeepSeek V4.1 Flash 1214 (EU)",
+          "GPT-6.3 Astra"
         ],
         "openWeightModels": 67,
         "outputs": [
@@ -12821,18 +12819,18 @@
           "SPARROWCODES_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 19,
+        "modelCount": 74,
         "models": [
-          "Sparrow Auto",
-          "GPT-6.1 Terra",
-          "Gemini 4 Argon",
-          "Claude Haiku 5.5",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Luna"
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "GPT-6.3 Astra",
+          "Qwen4 35B-A3B",
+          "MiniMax-M4",
+          "Step 5",
+          "GPT-6.2 Sol",
+          "Hy4 flash"
         ],
-        "openWeightModels": 4,
+        "openWeightModels": 36,
         "outputs": [
           "text"
         ],
@@ -12843,7 +12841,7 @@
         "snippet": "SPARROWCODES_API_KEY=",
         "docs": "https://sparrowcodes.com/models"
       },
-      "fetchedAt": "2026-11-14"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:stackit",
@@ -13613,15 +13611,16 @@
           "TEAPOT_ROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 7,
+        "modelCount": 13,
         "models": [
+          "GPT-6.3 Astra",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "Claude Fable 5.2",
+          "GPT-6.1 Terra",
           "GPT-6.1 Sol",
           "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Astra",
-          "Claude Opus 5",
-          "Claude Sonnet 5",
-          "Claude Haiku 4.5 (latest)"
+          "Claude Opus 5.5"
         ],
         "outputs": [
           "text"
@@ -13633,7 +13632,7 @@
         "snippet": "TEAPOT_ROUTER_API_KEY=",
         "docs": "https://teapotrouter.com/docs"
       },
-      "fetchedAt": "2026-11-14"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:tencent-coding-plan",
@@ -14011,8 +14010,13 @@
           "THEROUTER_API_KEY"
         ],
         "keyServerSide": true,
-        "modelCount": 2,
+        "modelCount": 7,
         "models": [
+          "GPT-5.5",
+          "Claude Opus 4.7",
+          "Claude Opus 4.6",
+          "Claude Sonnet 4.6",
+          "GPT-5.4",
           "Claude Haiku 4.5",
           "GPT-4o mini"
         ],
@@ -14026,7 +14030,7 @@
         "snippet": "THEROUTER_API_KEY=",
         "docs": "https://therouter.ai/docs/quickstart/"
       },
-      "fetchedAt": "2026-12-17"
+      "fetchedAt": "2027-01-01"
     },
     {
       "id": "models-dev:thinkingmachines",
@@ -15672,7 +15676,7 @@
         "url": "https://models.dev"
       },
       "metrics": {
-        "downloads": 1488
+        "downloads": 1176
       },
       "tags": [
         "ai",

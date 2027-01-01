@@ -17,6 +17,7 @@ import {
   queryTerms,
   runQuery,
   shardsFor,
+  splitHeavy,
   synonymMap,
   termMatches,
   termWeight,
@@ -231,14 +232,14 @@ describe('색인 만들기 (빌드)', () => {
     const syn = synonymMap(built.meta.syn);
     const common = new Set(built.meta.common);
     // 0 = 날씨체(이름에 '날씨'), 1 = Weather Now(이름), 2 = Map Tiles(설명에만)
-    const r = runQuery(queryTerms('weather', syn, common), get, built.meta.shards);
+    const r = runQuery(queryTerms('weather', syn, common), get, built.meta);
     expect(r.hits).toEqual([
       { doc: 0, score: 6 },
       { doc: 1, score: 6 },
       { doc: 2, score: 2 },
     ]);
-    expect(runQuery(queryTerms('날씨', syn, common), get, built.meta.shards).hits.map((h) => h.doc)).toEqual([0, 1, 2]);
-    expect(runQuery(queryTerms('tiles', syn, common), get, built.meta.shards).hits.map((h) => h.doc)).toEqual([2]);
+    expect(runQuery(queryTerms('날씨', syn, common), get, built.meta).hits.map((h) => h.doc)).toEqual([0, 1, 2]);
+    expect(runQuery(queryTerms('tiles', syn, common), get, built.meta).hits.map((h) => h.doc)).toEqual([2]);
   });
 
   it('소분류마다 인기순 자리 → 문서 번호 파일을 만든다 (소분류 안 검색)', () => {
@@ -250,9 +251,35 @@ describe('색인 만들기 (빌드)', () => {
   it('흔한 말(이름 밖 문서가 너무 많은 낱말)은 이름 밖 목록을 싣지 않는다', () => {
     const tight = buildSearch(cats, lists, byId, (r) => cardOf(r.item), [], 16, 1, 0);
     expect(tight.meta.common).toContain('weather');
-    const lists2 = tight.shards[tokenShard('weather', 16)]?.['weather'];
+    const lists2 = tight.shards[tokenShard('weather', { shards: 16 })]?.['weather'];
     expect(lists2?.[1]).toBe('');
     expect(decodePostings(lists2?.[0] ?? '')).toEqual([1]);
+  });
+
+  it('한 앞부분에 몰린 낱말은 네 번째 글자로 나눠도 결과가 같다 (D167)', () => {
+    const words = ['pro', 'prod', 'product', 'project', 'prompt', 'prove', 'profile', 'weather', '프로'];
+    const plain: TokenShard[] = Array.from({ length: 4 }, () => ({}));
+    words.forEach((w, doc) => {
+      const s = plain[tokenShard(w, { shards: 4 })];
+      if (s) s[w] = [encodePostings([doc]), ''];
+    });
+    const cut = structuredClone(plain);
+    const split = splitHeavy(cut, 60);
+    expect(Object.keys(split)).toEqual(['pro']);
+    const map = { shards: 4, split };
+    expect(cut.length).toBe(4 + (split['pro']?.[1] ?? 0));
+    expect(cut.flatMap((s) => Object.keys(s)).sort()).toEqual([...words].sort());
+    for (const w of words) expect(cut[tokenShard(w, map)]?.[w], w).toBeDefined();
+    const none = synonymMap([]);
+    for (const q of ['pro', 'prod', 'prom', 'project', 'pr', 'weather', 'product prompt']) {
+      const terms = queryTerms(q, none);
+      const ids = shardsFor(terms, map);
+      // 받은 조각만으로 찾는다: 안 받은 조각을 봐야 하면 결과가 달라져 드러난다
+      const got = runQuery(terms, (n) => (ids.includes(n) ? cut[n] : undefined), map);
+      expect(got, q).toEqual(runQuery(terms, (n) => plain[n], { shards: 4 }));
+      if (q.length > 3 && !q.includes(' ')) expect(ids).toHaveLength(1);
+    }
+    expect(splitHeavy(structuredClone(plain), 1e6)).toEqual({});
   });
 
   it('결과 카드의 무거운 아이콘 견본은 머리글자로 줄인다', () => {

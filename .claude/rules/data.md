@@ -7,7 +7,7 @@ paths:
 
 # 자료 규칙 (data/, schemas/, scripts/import/)
 
-v5 진열대 자료는 `data/catalog/<대분류>/<출처>.json`에 있고, 가져오기 스크립트(`scripts/import/`, `npm run import`)가 공개 목록·API에서 받아 쓴다. 자세한 안내는 `docs/DATA.md`.
+v5 진열대 자료는 `data/catalog/<대분류>/<출처>.json`(상품이 2만 개를 넘는 AI 확장 출처는 `<출처>.0.json`…으로 나눔, `scripts/lib/catalog-files.ts`로 읽는다, D167)에 있고, 가져오기 스크립트(`scripts/import/`, `npm run import`)가 공개 목록·API에서 받아 쓴다. 자세한 안내는 `docs/DATA.md`.
 
 ## 꼭 지킬 것
 

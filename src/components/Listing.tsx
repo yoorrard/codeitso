@@ -2,7 +2,7 @@
 // 주소의 ?sort=&page=&<거르기 칸>=가 다르면 진열대 빌드가 만든 JSON을 받아 같은 카드 모양으로 다시 그린다.
 // - 거르기 없음: 목록 묶음(/catalog/list/…, 8쪽씩)에서 그 쪽을 꺼낸다.
 // - 거르기 있음: 거르기 파일(/catalog/facet/<대분류>/<소분류>.json, 값마다 인기순 자리 목록)로 맞는 자리를 고르고,
-//   이름순·최근 갱신순이면 정렬 순서 파일로 그 정렬의 순위를 얻어, 그 순위가 든 목록 묶음만 받아 카드를 꺼낸다.
+//   이름순·최근 갱신순이면 정렬 순서 묶음(D167)을 그 쪽이 찰 때까지만 받아, 그 순위가 든 목록 묶음에서 카드를 꺼낸다.
 // 받은 파일은 기억해 두어 다시 받지 않는다. 쪽·정렬 링크는 진짜 주소(새 탭·공유)이고, 그냥 누르면 쪽을 다시 읽지 않고 바꾼다(pushState).
 // 거르기 칸은 넓은 화면에서 왼쪽 칸, 좁은 화면에서 [거르기] 단추가 여는 시트(<dialog>)에 같은 모양으로 있다.
 // 시트의 바깥 누르기는 바탕에서 누르고 뗀 때만이다 (src/lib/overlay.ts, D127).
@@ -13,16 +13,17 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { ko } from '../copy/ko.ts';
 import { announce } from '../lib/announce.ts';
 import { CARDS_EVENT } from '../lib/cart-ui.ts';
-import { pageCount, withCommas } from '../lib/catalog/core.ts';
-import type { FacetFile, FacetIndex, FacetKey, FacetMeta, OrderFile, Selection } from '../lib/catalog/facets.ts';
-import { applySelection, decodeOrder, liveCounts, openFacets, rankOf, readSelection, selectionSize } from '../lib/catalog/facets.ts';
+import { pageCount, sortCards, withCommas } from '../lib/catalog/core.ts';
+import type { FacetFile, FacetIndex, FacetKey, FacetMeta, OrderFile, Selection, Spot } from '../lib/catalog/facets.ts';
+import { applySelection, decodeOrder, liveCounts, openFacets, orderedPage, readSelection, selectionSize } from '../lib/catalog/facets.ts';
 import type { Card, CategoryId, ListChunk, SortKey } from '../lib/catalog/types.ts';
 import { CHUNK_PAGES, PAGE_SIZE, SORTS } from '../lib/catalog/types.ts';
 import { facetValueLabel } from '../lib/labels.ts';
 import { backdropPress } from '../lib/overlay.ts';
 import type { ListSort } from '../lib/routes.ts';
 import { facetDataPath, facetOrderPath, listDataPath, listPath, searchPath } from '../lib/routes.ts';
-import { findInSub } from '../lib/sub-search.ts';
+import { blockCount, cardsByDoc } from '../lib/search-cards.ts';
+import { docsInSub, findInSub } from '../lib/sub-search.ts';
 import { fill } from '../lib/text.ts';
 import { useHeld } from '../lib/wait.ts';
 import { Icon } from './Icon.tsx';
@@ -103,7 +104,6 @@ const chunkFiles = new Map<string, Promise<ListChunk>>();
 const facetFiles = new Map<string, Promise<FacetFile>>();
 const orderFiles = new Map<string, Promise<OrderFile>>();
 const opened = new Map<string, FacetIndex>();
-const ranks = new Map<string, Int32Array>();
 
 async function facetIndex(cat: string, sub: string): Promise<FacetIndex> {
   const url = facetDataPath(cat, sub);
@@ -114,13 +114,20 @@ async function facetIndex(cat: string, sub: string): Promise<FacetIndex> {
   return idx;
 }
 
-async function rankFor(cat: string, sub: string, sort: Exclude<SortKey, 'popular'>, total: number): Promise<Int32Array> {
-  const url = facetOrderPath(cat, sub, sort);
-  const have = ranks.get(url);
-  if (have) return have;
-  const r = rankOf(decodeOrder((await cached(orderFiles, url)).order), total);
-  ranks.set(url, r);
-  return r;
+
+/**
+ * 한 쪽의 카드. 보통은 정렬 순위가 든 목록 묶음(480장)에서 꺼내고, 큰 소분류에서 결과가 여러 묶음에 흩어졌으면
+ * 더 작은 결과 카드 블록(100장)에서 꺼내는 쪽이 적게 받는지 견줘 고른다 (D167: MCP 안 검색 한 쪽 1.4MB → 0.4MB)
+ */
+async function cardsOf(cat: string, sub: string, sort: SortKey, spots: readonly Spot[]): Promise<Card[]> {
+  const per = CHUNK_PAGES * PAGE_SIZE;
+  const chunks = new Set(spots.map((s) => Math.floor(s.rank / per))).size;
+  if (chunks > 2) {
+    const { meta, docs } = await docsInSub(cat, sub);
+    const at = spots.map((s) => docs[s.pos] ?? -1);
+    if (!at.includes(-1) && blockCount(at, meta) * meta.block < chunks * per) return cardsByDoc(at, meta);
+  }
+  return cardsAt(cat, sub, sort, spots.map((s) => s.rank));
 }
 
 /** 정렬 순위 목록 → 카드 (순위가 든 목록 묶음만 받는다) */
@@ -187,17 +194,17 @@ export default function Listing({ cat, catName, sub, subName, total, pages, init
         } else hits = [...(score?.keys() ?? [])].sort((a, b) => a - b);
         found = hits.length;
         at = Math.min(w.page, pageCount(found));
-        let positions = hits;
-        let from: SortKey = 'popular';
+        const first = (at - 1) * PAGE_SIZE;
+        const popular = (list: readonly number[]): Promise<Card[]> => cardsOf(cat, sub, 'popular', list.slice(first, first + PAGE_SIZE).map((p) => ({ pos: p, rank: p })));
         if (sort === 'match' && score) {
           const sc = score;
-          positions = [...hits].sort((a, b) => (sc.get(b) ?? 0) - (sc.get(a) ?? 0) || a - b);
-        } else if (sort === 'name' || sort === 'recent') {
-          const r = await rankFor(cat, sub, sort, total);
-          positions = hits.map((p) => r[p] ?? p).sort((a, b) => a - b);
-          from = sort;
+          cards = await popular([...hits].sort((a, b) => (sc.get(b) ?? 0) - (sc.get(a) ?? 0) || a - b));
+        } else if (sort !== 'name' && sort !== 'recent') cards = await popular(hits);
+        else if (found <= PAGE_SIZE) cards = sortCards(await popular(hits), sort);
+        else {
+          const load = async (k: number): Promise<number[]> => decodeOrder((await cached(orderFiles, facetOrderPath(cat, sub, sort, k))).order);
+          cards = await cardsOf(cat, sub, sort, await orderedPage(hits, total, first, PAGE_SIZE, load));
         }
-        cards = await cardsAt(cat, sub, from, positions.slice((at - 1) * PAGE_SIZE, at * PAGE_SIZE));
       } else if (sort !== 'popular' || at !== 1) {
         const first = (at - 1) * PAGE_SIZE;
         const range = Array.from({ length: Math.max(0, Math.min(PAGE_SIZE, total - first)) }, (_, i) => first + i);

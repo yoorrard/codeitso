@@ -3,7 +3,7 @@
 //  - 처음 불러오는 CSS 합계(gzip): 30KB 이하 (CSS는 첫 화면 그리기를 막는다)
 //  - 그림 파일 합계: 300KB 이하 (사이트 안 파일만. 상품 미리 보기 그림은 출처에서 지연 로드한다, brief 5절)
 // 나중에 받는 것은 따로 본다: 풀이 섬·풀이 자료, 임시 검색 색인, 목록 묶음(8쪽)·상세 조각 중 가장 큰 것 (scripts/catalog/build.ts).
-// 배포 한 판의 파일 수(Cloudflare 2만 개 한도, 진열대 자료 5천 개 아래 + 쪽·정적 파일)와 파일 하나 크기(25MiB 한도)도 본다.
+// 배포 한 판의 파일 수(Cloudflare 2만 개 한도, 진열대 자료 1만 8천 개 아래 + 쪽·정적 파일)와 파일 하나 크기(25MiB 한도)도 본다.
 //   npm run qa:budget
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { extname, join, relative } from 'node:path';
@@ -169,19 +169,18 @@ const lazyRows: [string, number, number][] = [
   ['풀이 자료 + 매처 /glossary.json + term-engine', gzSize(join(DIST, 'glossary.json')) + chunk(/[\\/]term-engine\.[^\\/]+\.js$/), 17 * KB],
   // 전체 검색 (D114): 메타는 검색 쪽마다, 낱말 조각·결과 블록은 질의마다 몇 개씩 받는다
   ['검색 메타 /catalog/search/meta.json', gzSize(join(DIST, 'catalog', 'search', 'meta.json')), 10 * KB],
-  // 낱말 조각은 앞 세 글자로 묶여(앞부분 찾기) 'pro…' 같은 큰 묶음은 조각 수를 늘려도 나뉘지 않는다.
-  // 상품 22만 개에서 88KB라 임시로 100KB, 큰 앞부분 묶음을 나누는 방식으로 다시 짠다 (D165)
-  [`가장 큰 검색 조각·블록 ${relative(DIST, bigShard.f)}`, bigShard.n, 100 * KB],
-  // 거르기 (D115): 거르기를 켤 때만 받는다. MCP 서버(5만 개)가 가장 크다. 정렬 순서 파일은 상품 수만큼의 순열이라
-  // (5만 개 117KB, 이론 바닥 약 88KB) MCP가 날마다 늘면 같이 큰다 → 200KB (D143).
-  // 공식 MCP 레지스트리가 급히 늘어(2026-12 약 11만 개, 283KB) 순열로는 200KB 아래가 안 된다 → 임시로 400KB, 순서 파일을 다시 짠다 (D165)
-  [`가장 큰 거르기 파일 ${relative(DIST, bigFacet.f)}`, bigFacet.n, 400 * KB],
+  // 낱말 조각은 앞 세 글자로 묶고, 'pro…' 같은 큰 묶음은 네 번째 글자로 다시 나눈다. 상품 23만 개에서 43KB, 42만 개에서 47KB (D167)
+  [`가장 큰 검색 조각·블록 ${relative(DIST, bigShard.f)}`, bigShard.n, 60 * KB],
+  // 거르기 (D115): 거르기를 켤 때만 받는다. 값마다의 자리 목록은 MCP 서버가 가장 크다: 11만 개에서 85KB, 등록소가 위끝(30만 개)까지 차면 127KB.
+  // 정렬 순서는 8,192개씩 나눠 묶음 하나 22KB로 늘 같다 (D167)
+  [`가장 큰 거르기 파일 ${relative(DIST, bigFacet.f)}`, bigFacet.n, 150 * KB],
   // 묶음 하나는 보통 30KB 안팎이다. 배경 패턴처럼 SVG 조각을 싣는 소분류만 크다 (D103)
   [`가장 큰 목록 묶음 ${relative(DIST, bigList.f)}`, bigList.n, 160 * KB],
   [`가장 큰 상세 조각 ${relative(DIST, bigItem.f)}`, bigItem.n, 100 * KB],
   // AI 모델·요금 (D141): 상세 표·담기 창은 제공자 파일 하나, /models는 처음에 direct.json, 호스팅·라우터까지 볼 때만 hosts.json
   [`가장 큰 제공자 모델 파일 ${relative(DIST, bigModel.f)}`, bigModel.n, 40 * KB],
   ['비교 쪽 처음 묶음 /catalog/models/direct.json', gzSize(join(DIST, 'catalog', 'models', 'direct.json')), 30 * KB],
+  // 모델 1만 개에서 약 120KB (칸마다 모아 담는다, D167). 두 달에 20%쯤 는다
   ['비교 쪽 호스팅 묶음 /catalog/models/hosts.json (고를 때만)', gzSize(join(DIST, 'catalog', 'models', 'hosts.json')), 220 * KB],
 ];
 for (const [name, n, limit] of lazyRows) {
@@ -205,8 +204,8 @@ const countAll = (d: string): void => {
   }
 };
 countAll(DIST);
-// 진열대 자료 8천 개 아래(D165) + 쪽·정적 파일. Cloudflare 한 판 2만 개의 절반 아래
-const FILE_LIMIT = 9_000;
+// 진열대 자료 1만 8천 개 아래(D167) + 쪽·정적 파일. Cloudflare 무료 한도는 한 판 2만 개
+const FILE_LIMIT = 19_000;
 const SIZE_LIMIT = 25 * KB * KB;
 const filesOk = files <= FILE_LIMIT && biggest.n <= SIZE_LIMIT;
 if (!filesOk) failed += 1;

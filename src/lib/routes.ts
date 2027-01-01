@@ -200,9 +200,9 @@ export function facetDataPath(cat: string, sub: string): string {
   return withBase(`/catalog/facet/${cat}/${sub}.json`);
 }
 
-/** 거르기용 정렬 순서 파일 (이름순·최근 갱신순) */
-export function facetOrderPath(cat: string, sub: string, sort: Exclude<SortKey, 'popular'>): string {
-  return withBase(`/catalog/facet/${cat}/${sub}-${sort}.json`);
+/** 거르기용 정렬 순서 파일 (이름순·최근 갱신순), k = 묶음 (facets.ts ORDER_CHUNK) */
+export function facetOrderPath(cat: string, sub: string, sort: Exclude<SortKey, 'popular'>, k: number): string {
+  return withBase(`/catalog/facet/${cat}/${sub}-${sort}-${k}.json`);
 }
 
 /** 스타터 키트 쪽의 한 키트 (K1) */

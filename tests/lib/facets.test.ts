@@ -1,6 +1,7 @@
 // 목록 거르기 (src/lib/catalog/facets.ts, D115): 값 뽑기, 칸 고르기, 주소, 거르기·개수, 정렬 순서.
 import { describe, expect, it } from 'vitest';
 import {
+  ORDER_CHUNK,
   applySelection,
   authValue,
   buildFacets,
@@ -9,7 +10,7 @@ import {
   facetValues,
   liveCounts,
   openFacets,
-  rankOf,
+  orderedPage,
   readSelection,
   selectionSize,
   writeSelection,
@@ -102,10 +103,40 @@ describe('칸 고르기 (빌드)', () => {
 });
 
 describe('정렬 순서 파일', () => {
-  it('인기순 자리의 나열을 줄였다 되돌리고, 자리별 순위를 셈한다', () => {
+  it('인기순 자리의 나열을 줄였다 되돌린다', () => {
     const order = [3, 0, 2, 1, 40000];
     expect(decodeOrder(encodeOrder(order))).toEqual(order);
     expect(decodeOrder('')).toEqual([]);
-    expect([...rankOf([2, 0, 1], 3)]).toEqual([1, 2, 0]);
+  });
+
+  it('거른 상품의 한 쪽은 전체를 정렬해 자른 것과 같고, 많이 남을수록 순서 묶음을 적게 받는다 (D167)', async () => {
+    const total = ORDER_CHUNK * 5 + 100;
+    // 37과 서로소인 곱으로 섞은 순열
+    const order = Array.from({ length: total }, (_, i) => (i * 7919) % total);
+    expect(new Set(order).size).toBe(total);
+    const rank = new Map(order.map((p, r) => [p, r]));
+    let loads = 0;
+    const load = (k: number): Promise<number[]> => {
+      loads += 1;
+      return Promise.resolve(order.slice(k * ORDER_CHUNK, (k + 1) * ORDER_CHUNK));
+    };
+    for (const step of [2, 97, 401]) {
+      const hits = Array.from({ length: total }, (_, p) => p).filter((p) => p % step === 0);
+      const all = [...hits].sort((a, b) => (rank.get(a) ?? 0) - (rank.get(b) ?? 0));
+      const last = Math.floor((hits.length - 1) / 60) * 60;
+      for (const first of [0, 60, last]) {
+        loads = 0;
+        const page = await orderedPage(hits, total, first, 60, load);
+        expect(page.map((s) => s.pos)).toEqual(all.slice(first, first + 60));
+        expect(page.every((s) => rank.get(s.pos) === s.rank)).toBe(true);
+        if (step === 2) expect(loads).toBe(1);
+        expect(loads).toBeLessThanOrEqual(6);
+      }
+    }
+    // 한쪽에 몰려 있어 어림이 빗나가도 찰 때까지 이어 받는다
+    const tail = order.slice(-70);
+    expect((await orderedPage(tail, total, 0, 60, load)).map((s) => s.pos)).toEqual(tail.slice(0, 60));
+    expect(await orderedPage([], total, 0, 60, load)).toEqual([]);
+    expect(await orderedPage([1, 2], total, 60, 60, load)).toEqual([]);
   });
 });

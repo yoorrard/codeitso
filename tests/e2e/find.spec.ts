@@ -114,6 +114,27 @@ test.describe('PC 1440', () => {
     await expect.poll(landsOnLast).not.toBe('');
   });
 
+  test('큰 소분류(MCP)도 조금만 받는다: 거르고 이름순은 순서 묶음 한둘, 흩어진 검색 결과는 작은 카드 블록에서 (D167)', async ({ page }) => {
+    const got: string[] = [];
+    page.on('response', (r) => got.push(new URL(r.url()).pathname));
+    const cards = page.locator('.listing-grid .card');
+    const count = (re: RegExp): number => got.filter((u) => re.test(u)).length;
+    await page.goto('/c/ai/mcp?transport=stdio&sort=name');
+    await islandsReady(page);
+    await expect(page.locator('html')).not.toHaveAttribute('data-list-pending', '');
+    await expect(cards).toHaveCount(60);
+    expect(count(/\/facet\/ai\/mcp-name-\d+\.json$/)).toBeGreaterThan(0);
+    expect(count(/\/facet\/ai\/mcp-name-\d+\.json$/)).toBeLessThanOrEqual(2);
+    got.length = 0;
+    await page.goto('/c/ai/mcp?q=postgres');
+    await islandsReady(page);
+    await expect(page.locator('html')).not.toHaveAttribute('data-list-pending', '');
+    await expect(cards).toHaveCount(60);
+    await expect(cards.first()).toContainText(/postgres/i);
+    expect(count(/\/search\/b-ai-\d+\.json$/)).toBeGreaterThan(2);
+    expect(count(/\/list\/ai\/mcp\/popular-\d+\.json$/)).toBeLessThanOrEqual(1);
+  });
+
   test('폰트 견본: 보일 때 출처 CSS를 받아 입히고, 못 받으면 기본 모양으로 둔다', async ({ page }) => {
     await page.route('https://fonts.googleapis.com/**', (route) =>
       route.fulfill({ contentType: 'text/css', body: "@font-face{font-family:'Roboto';src:local('Arial'),local('DejaVu Sans'),local('Liberation Sans');}" }),

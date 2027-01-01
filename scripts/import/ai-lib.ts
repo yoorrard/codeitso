@@ -7,6 +7,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, wri
 import { tmpdir } from 'node:os';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { partCount, partOf, readSource, sourceEntries } from '../lib/catalog-files.ts';
 import { KEPT_MARK } from '../lib/refresh-plan.ts';
 import { stabilizeFile, stableLine, writeIfChanged } from './stable-write.ts';
 
@@ -827,26 +828,36 @@ export function sortKeys(v: unknown): unknown {
 
 // 한 상품을 한 줄에 쓴다. 같은 입력이면 같은 파일이 나온다.
 // 뜻 있게 바뀌었을 때만 쓴다 (D143, stable-write.ts): 지표·날짜 흔들림은 지난 스냅숏을 두고, 그대로면 파일도 받은 날도 그대로.
+// 상품이 아주 많으면 파일을 나눠 쓴다 (D167, scripts/lib/catalog-files.ts): GitHub의 파일 하나 100MB 한도에 닿지 않게.
 export function writeCatalog(file: Omit<CatalogFile, 'count' | 'fetchedAt'>): string {
   const items = uniqueIds([...file.items].sort((a, b) => cmpStr(a.id, b.id))).sort((a, b) => cmpStr(a.id, b.id)).map((it) => sortKeys(it) as Item);
   const path = join(OUT_DIR, `${file.source.id}.json`);
   const next: CatalogFile = { ...file, fetchedAt: FETCHED_AT, count: items.length, items };
-  const s = stabilizeFile(path, next, FETCHED_AT);
+  const s = stabilizeFile(path, next, FETCHED_AT, readCatalog(file.source.id));
   const f = s.file;
-  const head = sortKeys({ source: f.source, fetchedAt: f.fetchedAt, count: f.items.length, available: f.available, ...(f.cut ? { cut: f.cut } : {}) }) as Record<string, unknown>;
-  const lines = Object.entries(head).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)},`);
-  const body = f.items.map((it) => `    ${JSON.stringify(sortKeys(it))}`).join(',\n');
-  const text = `{\n${lines.join('\n')}\n  "items": [\n${body}\n  ]\n}\n`;
-  const wrote = writeIfChanged(path, text);
-  log(`  → ${relative(ROOT, path)} (${f.items.length}/${f.available})`);
+  const old = entryOf(file.source.id)?.files ?? [];
+  const parts = partCount(f.items.length, old.length);
+  const names = parts === 1 ? [`${file.source.id}.json`] : Array.from({ length: parts }, (_, i) => `${file.source.id}.${i}.json`);
+  let wrote = false;
+  names.forEach((name, i) => {
+    const mine = parts === 1 ? f.items : f.items.filter((it) => partOf(it.id, parts) === i);
+    const head = sortKeys({ source: f.source, fetchedAt: f.fetchedAt, count: mine.length, available: f.available, ...(f.cut ? { cut: f.cut } : {}) }) as Record<string, unknown>;
+    const lines = Object.entries(head).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)},`);
+    const body = mine.map((it) => `    ${JSON.stringify(sortKeys(it))}`).join(',\n');
+    if (writeIfChanged(join(OUT_DIR, name), `{\n${lines.join('\n')}\n  "items": [\n${body}\n  ]\n}\n`)) wrote = true;
+  });
+  // 나누는 수가 바뀌면 앞서 쓰던 파일을 치운다 (같은 상품이 두 번 읽히지 않게)
+  for (const name of old) if (!names.includes(name)) rmSync(join(OUT_DIR, name));
+  log(`  → ${relative(ROOT, path)} (${f.items.length}/${f.available})${parts > 1 ? ` · 파일 ${parts}개로 나눔` : ''}`);
   log(stableLine(s, wrote));
   return path;
 }
 
+const entryOf = (id: string) => sourceEntries(OUT_DIR).find((e) => e.name === `${id}.json`);
+
 export function readCatalog(id: string): CatalogFile | undefined {
-  const path = join(OUT_DIR, `${id}.json`);
-  if (!existsSync(path)) return undefined;
-  return JSON.parse(readFileSync(path, 'utf8')) as CatalogFile;
+  const entry = entryOf(id);
+  return entry ? readSource<CatalogFile>(OUT_DIR, entry) : undefined;
 }
 
 /** 출처 하나에서 받은 것. 받지 못했으면 지난 자료로 채우고 fresh: false (D164) */

@@ -1,14 +1,14 @@
 // 진열대 빌드 (D103): data/catalog/**(약 13만 개)를 읽어 화면이 받아 그릴 작은 JSON을 public/catalog/에 쓴다.
 // npm run build·dev가 Astro보다 먼저 돌린다. 네트워크를 쓰지 않는다.
 //   public/catalog/list/<대분류>/<소분류>/<정렬>-<묶음>.json  카드 480장(8쪽)씩, 정렬(인기·이름·최근)마다
-//   public/catalog/item/<n>.json                              상세 조각 1024개 (id 해시 → 조각, 관련 상품 포함)
-//   public/catalog/search/meta.json · t-<n>.json · b-<대분류>-<k>.json   전체 검색 (D114: 낱말 조각 256개 + 결과 카드 블록)
+//   public/catalog/item/<n>.json                              상세 조각 4096개 (id 해시 → 조각, 관련 상품 포함)
+//   public/catalog/search/meta.json · t-<n>.json · b-<대분류>-<k>.json   전체 검색 (D114: 낱말 조각 512개 + 나눈 조각 D167 + 결과 카드 블록)
 //   public/catalog/search/s-<대분류>-<소분류>.json                         소분류 안 검색 (N1 D137: 인기순 자리 → 문서 번호)
-//   public/catalog/facet/<대분류>/<소분류>.json · -name.json · -recent.json  거르기 (D115: 값마다 자리 목록 + 정렬 순서)
+//   public/catalog/facet/<대분류>/<소분류>.json · -name-<k>.json · -recent-<k>.json  거르기 (D115: 값마다 자리 목록 + 정렬 순서 묶음 D167)
 //   public/catalog/models/p/<제공자>.json · direct.json · hosts.json      AI 모델·요금 (D141: 상세 표·담기 창 / 비교 쪽 /models)
 //   public/catalog/agent.json · agent-kits.json               AI 에이전트용 요약 (D154·D156: MCP 서버가 읽는 대분류·소분류·모델 제공자 / 키트)
 //   .cache/catalog/site.json                                  Astro 페이지 머리말이 읽는 요약 (메뉴·홈 기획전·스타터 키트·목록 1쪽·출처)
-// Cloudflare 정적 파일은 한 판 2만 개까지라(brief 5절) 쪽마다 HTML을 만들지 않고, 파일 수를 8천 개 아래로 지킨다(D165).
+// Cloudflare 정적 파일은 한 판 2만 개까지라(brief 5절) 쪽마다 HTML을 만들지 않고, 파일 수를 1만 8천 개 아래로 지킨다(D167).
 //   --if-stale  자료·빌드 코드가 지난번과 같고 결과가 있으면 건너뛴다
 //   --out <dir> 결과 폴더를 바꾼다 (시험용, 요약도 그 안에 쓴다)
 import { createHash } from 'node:crypto';
@@ -16,9 +16,9 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, wri
 import { dirname, join, relative } from 'node:path';
 import { chunkCount, pageCount } from '../../src/lib/catalog/core.ts';
 import type { FacetMeta, OrderFile } from '../../src/lib/catalog/facets.ts';
-import { buildFacets, encodeOrder } from '../../src/lib/catalog/facets.ts';
+import { ORDER_CHUNK, buildFacets, encodeOrder } from '../../src/lib/catalog/facets.ts';
 import type { BundleRow, ModelProvider, ModelsBundle, ModelsSummary, ProviderModels } from '../../src/lib/catalog/models.ts';
-import { MODEL_ITEM_PREFIX, isDeprecated, rowOf, slimRow, sortNewest } from '../../src/lib/catalog/models.ts';
+import { MODEL_ITEM_PREFIX, isDeprecated, packBundle, rowOf, slimRow, sortNewest } from '../../src/lib/catalog/models.ts';
 import { SITE_FILE } from '../../src/lib/catalog/site.ts';
 import { buildAgentKits, buildAgentSummary } from '../../src/lib/mcp/summary.ts';
 import type { ListChunk, SiteData } from '../../src/lib/catalog/types.ts';
@@ -123,10 +123,13 @@ for (const c of cats) {
     // 정렬 순서 파일은 거르기 칸이 없어도 쓴다: 소분류 안 검색 결과를 이름순·최근 갱신순으로 볼 때도 쓴다 (N1)
     const at = new Map(popular.map((r, i) => [r, i]));
     for (const sort of ['name', 'recent'] as const) {
-      const body: OrderFile = { v: 1, order: encodeOrder(listOf(c.id, s.id, sort).map((r) => at.get(r) ?? 0)) };
-      write(join(OUT, 'facet', c.id, `${s.id}-${sort}.json`), body);
+      const order = listOf(c.id, s.id, sort).map((r) => at.get(r) ?? 0);
+      for (let k = 0; k * ORDER_CHUNK < order.length; k += 1) {
+        const body: OrderFile = { v: 1, order: encodeOrder(order.slice(k * ORDER_CHUNK, (k + 1) * ORDER_CHUNK)) };
+        write(join(OUT, 'facet', c.id, `${s.id}-${sort}-${k}.json`), body);
+        facetFiles += 1;
+      }
     }
-    facetFiles += 2;
     if (file.facets.length === 0) continue;
     write(join(OUT, 'facet', c.id, `${s.id}.json`), file);
     facetFiles += 1;
@@ -152,7 +155,7 @@ if (modelsData) {
   }
   for (const k of ['direct', 'hosts'] as const) {
     const body: ModelsBundle = { v: 1, fetched: modelsData.fetchedAt, rows: bundles[k] };
-    write(join(OUT, 'models', `${k}.json`), body);
+    write(join(OUT, 'models', `${k}.json`), k === 'hosts' ? packBundle(body) : body);
     modelFiles += 1;
   }
 }

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   clip, dedupeAcross, dedupeKey, fetchOrKeep, freshFiles, githubSlug, makeItem, normalizeLicense, parseCsv, parseYaml, readCatalog, splitFrontMatter, textKey, uniqTags, uniqueIds,
 } from '../../scripts/import/ai-lib.ts';
-import { dockerItem, installFor, officialItem, parseAwesomeMcp, sinceAvailable, snippetFor } from '../../scripts/import/ai-mcp.ts';
+import { dockerItem, installFor, newestOf, officialItem, parseAwesomeMcp, sinceAvailable, snippetFor } from '../../scripts/import/ai-mcp.ts';
 import { licenseFromText, parseAwesomeSkills } from '../../scripts/import/ai-skills.ts';
 import { cursorrulesNames, FORMATS } from '../../scripts/import/ai-rules.ts';
 import { pluginUrl } from '../../scripts/import/ai-plugins.ts';
@@ -234,6 +234,15 @@ describe('MCP 등록소 바뀐 것만 받기 (D143)', () => {
     expect(sinceAvailable(46858, 1848, 47512)).toBe(48706);
     expect(sinceAvailable(100, 0, 120)).toBe(120);
     expect(sinceAvailable(100, 0, 90)).toBe(100);
+  });
+
+  it('등록소가 위끝을 넘으면 오래 고치지 않은 것부터 빼고 그 기준을 적는다 (D167)', () => {
+    const at = (id: string, updatedAt?: string) => ({ id, metrics: { updatedAt } }) as never;
+    const all = [at('a', '2026-01-01'), at('b', '2026-03-01'), at('c'), at('d', '2026-02-01')];
+    expect(newestOf(all, 4)).toEqual({ items: all, cut: '활성(active) 최신판만' });
+    const cut = newestOf(all, 2);
+    expect(cut.items.map((x) => x.id)).toEqual(['b', 'd']);
+    expect(cut.cut).toBe('활성(active) 최신판만, 최근에 고친 순 2개까지');
   });
 });
 

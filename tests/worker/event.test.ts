@@ -112,7 +112,7 @@ describe('방문 수 (D134)', () => {
     const res = await handleStats(new Request(`${SITE}/api/stats`), { DB: statsDb([{ day: '2026-10-12', count: 5 }, { day: 'all', count: 120 }]) }, NOW);
     expect(res.status).toBe(200);
     expect(await res.json()).toEqual({ today: 5, total: 120 });
-    expect(res.headers.get('Cache-Control')).toContain('max-age=60');
+    expect(res.headers.get('Cache-Control')).toContain('max-age=600');
   });
 
   it('처음 방문은 센 뒤의 숫자를 바로 돌려준다 (자기 방문 포함, 캐시하지 않음)', async () => {

@@ -13,6 +13,8 @@ import {
   readModelQuery,
   rowOf,
   scopeProviders,
+  openBundle,
+  packBundle,
   slimRow,
   sortNewest,
   sortRows,
@@ -76,6 +78,15 @@ describe('모델 줄', () => {
   it('비교 묶음 줄은 비교 표에 쓰는 칸만 싣는다', () => {
     const r: ModelRow = { id: 'a', name: 'A', mi: ['text'], mo: ['text'], in: 1, cw: 2, big: { in: 3 }, au: { in: 4 }, knowledge: '2025', updated: '2026-01-01', files: true, release: '2026-01-01' };
     expect(slimRow(r, 'x')).toEqual({ id: 'a', name: 'A', mi: ['text'], mo: ['text'], in: 1, release: '2026-01-01', p: 'x' });
+  });
+
+  it('호스팅 묶음을 칸마다 모았다 펼치면 줄이 그대로이고, 같은 모델의 제공자 차례도 그대로다 (D167)', () => {
+    const rows = [row('z', { p: 'a', in: 0 }), row('org/b', { p: 'a', status: 'beta' }), row('z', { p: 'b' }), row('b', { p: 'c', tools: true, ctx: 8 })];
+    const back = openBundle(JSON.parse(JSON.stringify(packBundle({ v: 1, fetched: '2027-01-01', rows }))));
+    expect(back.fetched).toBe('2027-01-01');
+    const key = (r: BundleRow) => `${r.id}|${r.p}`;
+    expect([...back.rows].sort((x, y) => (key(x) < key(y) ? -1 : 1))).toEqual([...rows].sort((x, y) => (key(x) < key(y) ? -1 : 1)));
+    expect(back.rows.filter((r) => r.id === 'z').map((r) => r.p)).toEqual(['a', 'b']);
   });
 
   it('새 모델이 앞 (출시일 → 고친 날 → 이름), 달만 있는 날짜도 견준다', () => {

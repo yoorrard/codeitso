@@ -13,7 +13,7 @@ paths:
 - 진열대 빌드(`scripts/catalog/build.ts`)와 화면 섬이 같은 함수를 쓴다: 정렬, 인기 점수, 쪽·묶음 나누기, 상세 조각 번호(FNV-1a), 카드 모양, 관련 상품.
 - 정렬은 `cmpText`(로캘과 무관). `localeCompare` 금지.
 - Node가 빌드 없이 바로 실행하므로 **지울 수 있는 타입 문법만**: `enum`·`namespace`·매개변수 속성 금지, 타입만 쓰는 import는 `import type`, 상대 경로 import에는 `.ts` 확장자.
-- 쪽 크기·묶음·조각 수(`types.ts`)를 바꾸면 배포 파일 수(5천 개 아래)와 `npm run qa:budget`을 다시 본다.
+- 쪽 크기·묶음·조각 수(`types.ts`)를 바꾸면 배포 파일 수(1만 8천 개 아래, D167)와 `npm run qa:budget`을 다시 본다.
 
 ## 스크립트 (`scripts/`)
 

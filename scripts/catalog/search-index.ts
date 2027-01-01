@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { monogram, sortRanked } from '../../src/lib/catalog/core.ts';
 import type { Ranked } from '../../src/lib/catalog/core.ts';
 import type { SearchCat, SearchMeta, SubDocsFile, TokenShard } from '../../src/lib/catalog/search.ts';
-import { COMMON_DF, INDEX_TEXT_MAX, SEARCH_BLOCK, SEARCH_SHARDS, encodePostings, encodeSubDocs, indexTokens, tokenShard } from '../../src/lib/catalog/search.ts';
+import { COMMON_DF, INDEX_TEXT_MAX, SEARCH_BLOCK, SEARCH_SHARDS, SHARD_CHARS, encodePostings, encodeSubDocs, indexTokens, splitHeavy, tokenShard } from '../../src/lib/catalog/search.ts';
 import type { Card, CategoryMeta } from '../../src/lib/catalog/types.ts';
 
 export const WORDS_FILE = join(import.meta.dirname, '..', '..', 'data', 'search-words.json');
@@ -47,6 +47,7 @@ export function buildSearch(
   shardCount: number = SEARCH_SHARDS,
   block: number = SEARCH_BLOCK,
   commonDf: number = COMMON_DF,
+  shardChars: number = SHARD_CHARS,
 ): SearchBuild {
   const cats: SearchCat[] = [];
   const subs: SearchMeta['subs'] = [];
@@ -93,6 +94,7 @@ export function buildSearch(
     return out;
   });
   common.sort();
+  const split = splitHeavy(shards, shardChars);
   // 소분류 안 검색 (N1): 소분류 인기순 자리마다 문서 번호. 같은 재료가 다른 소분류에 먼저 놓였으면 그 문서 번호
   const subDocs = new Map<string, SubDocsFile>();
   for (const c of categories) {
@@ -101,12 +103,12 @@ export function buildSearch(
       subDocs.set(`${c.id}-${s.id}`, encodeSubDocs(docs));
     }
   }
-  const meta: SearchMeta = { v: 1, docs: doc, shards: shardCount, block, cats, subs, syn: words, common };
+  const meta: SearchMeta = { v: 1, docs: doc, shards: shardCount, split, block, cats, subs, syn: words, common };
   return { meta, shards, blocks, subDocs };
 }
 
 function add(postings: Map<string, { n: number[]; o: number[] }>[], shardCount: number, token: string, field: 'n' | 'o', doc: number): void {
-  const m = postings[tokenShard(token, shardCount)];
+  const m = postings[tokenShard(token, { shards: shardCount })];
   if (!m) return;
   let p = m.get(token);
   if (!p) {

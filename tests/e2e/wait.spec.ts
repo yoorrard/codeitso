@@ -197,8 +197,10 @@ test.describe('상세의 모델·요금 (늦게 받는 묶음)', () => {
     page.on('response', (r) => {
       if (r.url().endsWith('.css')) css.push(`${r.status()} ${new URL(r.url()).pathname}`);
     });
-    await page.goto('/item?id=models-dev:openai');
-    expect(await page.locator('link[rel="stylesheet"][href*="models"]').count()).toBe(0);
+    const res = await page.goto('/item?id=models-dev:openai');
+    // 첫 화면 HTML(서버가 보낸 그대로)에 표 스타일이 없어야 한다. 살아 있는 DOM을 보면 빠른 기계에서는 섬이 이미 붙인 뒤라 흔들린다
+    const links = [...((await res?.text()) ?? '').matchAll(/<link\b[^>]*>/g)].map((m) => m[0]);
+    expect(links.filter((l) => l.includes('stylesheet') && l.includes('models'))).toEqual([]);
     await islandsReady(page);
     const box = page.locator('.models-sec .mt-scroll');
     await expect(box).toBeVisible({ timeout: 10_000 });
